@@ -1,0 +1,29 @@
+# Pester test results & summaries
+build/*_Results.xml
+build/*_Summary.md
+TestResults.xml
+TestResults/
+
+# Build output (ModuleBuilder writes build/<Module>/<Version>)
+build/Celerium.GitHub/
+
+# Files moved aside by the build scripts (git history keeps the originals)
+build/Archive/
+
+# Cached documentation crawl (Compare-GitHubSpec.ps1)
+build/Cache/
+
+# Local secrets & configuration (never commit tokens)
+.env
+*.secret
+config.psd1
+
+# Jekyll (GitHub Pages) local builds
+docs/_site/
+docs/.jekyll-cache/
+docs/.sass-cache/
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db

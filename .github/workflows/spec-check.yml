@@ -1,0 +1,88 @@
+name: Spec check
+
+# Weekly (and on demand) check that the pinned OpenAPI spec is current and that the public documentation agrees with it
+#
+#   1. Downloads the pinned spec and compares it with the committed copy (operations added / removed)
+#   2. Looks for newer dated API versions in github/rest-api-description
+#   3. Crawls docs.github.com (sequential and polite, ~175 pages) and compares its endpoints with the spec
+#
+# The job fails when something needs attention so that the failure notification is the alert.
+# Nothing is committed. The normal CI never crawls and never needs the network for validation
+
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: spec-check
+  cancel-in-progress: true
+
+jobs:
+
+  spec-check:
+    name: Compare the spec with GitHub
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Download the pinned spec & compare it with the committed spec
+        id: spec
+        run: |
+          # The downloaded file replaces the working copy so git shows the change, nothing is committed
+          $Result = ./build/Get-GitHubSpec.ps1
+          $Result | Format-List | Out-String | Write-Host
+          $Lines = @('## Spec check', '', "Pinned spec status: **$($Result.Status)** ($($Result.Operations) operations)")
+          if ($Result.Added.Count)   { $Lines += '', "Added operations ($($Result.Added.Count)):", '', ($Result.Added   | ForEach-Object { "- $_" }) }
+          if ($Result.Removed.Count) { $Lines += '', "Removed operations ($($Result.Removed.Count)):", '', ($Result.Removed | ForEach-Object { "- $_" }) }
+          $Lines -join "`n" | Add-Content -Path $env:GITHUB_STEP_SUMMARY
+          Add-Content -Path $env:GITHUB_OUTPUT -Value "changed=$($Result.Status -ne 'Unchanged')".ToLower()
+
+      - name: Look for newer API versions
+        id: versions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The pinned version is part of the spec file name in docs
+          $Pinned = @(Get-ChildItem -Path ./docs -Filter 'api.github.com.*.json' | ForEach-Object { $_.BaseName -replace '^api\.github\.com\.', '' } | Sort-Object)[-1]
+          $Files = gh api repos/github/rest-api-description/contents/descriptions/api.github.com | ConvertFrom-Json
+          $Versions = @($Files.name | Where-Object { $_ -match '^api\.github\.com\.(\d{4}-\d{2}-\d{2})\.json$' } | ForEach-Object { $Matches[1] } | Sort-Object)
+          $Newer = @($Versions | Where-Object { $_ -gt $Pinned })
+          $Text = if ($Newer) { "Newer API versions are available: **$($Newer -join ', ')** (pinned: $Pinned)" } else { "The pinned API version $Pinned is the newest" }
+          Add-Content -Path $env:GITHUB_STEP_SUMMARY -Value "`n$Text`n"
+          Add-Content -Path $env:GITHUB_OUTPUT -Value "newer=$([bool]$Newer)".ToLower()
+
+      - name: Crawl the documentation & compare
+        id: crawl
+        run: |
+          $Result = ./build/Compare-GitHubSpec.ps1 -MaxCacheAgeHours 24 -Verbose:$false
+          $Result | Format-List | Out-String | Write-Host
+          $Lines = @('', '### Spec vs documentation', '', '| Item | Value |', '|---|---|')
+          foreach ($Property in $Result.PSObject.Properties) { $Lines += "| $($Property.Name) | $($Property.Value) |" }
+          $Lines -join "`n" | Add-Content -Path $env:GITHUB_STEP_SUMMARY
+          Add-Content -Path $env:GITHUB_OUTPUT -Value "docsonly=$($Result.DocsOnly)"
+
+      - name: Upload the reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: spec-check-reports
+          path: |
+            docs/EndpointDiscrepancies.md
+            docs/DocumentationEndpoints.csv
+          if-no-files-found: warn
+
+      - name: Fail when something needs attention
+        if: steps.spec.outputs.changed == 'true' || steps.versions.outputs.newer == 'true' || steps.crawl.outputs.docsonly != '0'
+        run: |
+          Write-Host "::error::Spec changed: ${{ steps.spec.outputs.changed }}, newer API version: ${{ steps.versions.outputs.newer }}, documentation only endpoints: ${{ steps.crawl.outputs.docsonly }}"
+          exit 1

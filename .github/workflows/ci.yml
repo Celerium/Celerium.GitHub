@@ -1,0 +1,308 @@
+name: CI
+
+# Validates the repository, then builds the module & runs the Pester tests against the source & the built module on
+#   - Windows PowerShell 5.1
+#   - PowerShell 7+ on Windows, Linux, & macOS
+#
+# Jobs
+#   validate   syntax of every script, manifest, naming conventions, generated code is up to date, endpoints.csv vs the spec
+#   test       Pester (source & built) on the 4 platforms, NUnit XML is always uploaded
+#   report     one table of passed / failed / skipped per platform
+#   analyze    PSScriptAnalyzer with build/PSScriptAnalyzerSettings.psd1 (fails on errors)
+#   docs       regenerates the documentation & uploads it (nothing is committed from a pull request)
+#
+# No job uses network credentials or secrets, the tests mock every HTTP request
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+
+  validate:
+    name: Validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Cache PowerShell modules
+        uses: actions/cache@v6
+        with:
+          path: ~/.local/share/powershell/Modules
+          key: psmodules-validate-${{ runner.os }}-${{ hashFiles('build/Prerequisites.psd1') }}
+
+      - name: Install prerequisites
+        run: ./build/Install-Prerequisites.ps1 -Verbose
+
+      - name: Check the prerequisites
+        run: ./build/Install-Prerequisites.ps1 -CheckOnly
+
+      - name: Parse every script (syntax)
+        run: |
+          $Failures = foreach ($File in Get-ChildItem -Path . -Include *.ps1, *.psm1, *.psd1 -Recurse -File | Where-Object { $_.FullName -notmatch '[\\/](Archive|Cache|\.git)[\\/]' }) {
+            $ParseErrors = $null
+            $null = [System.Management.Automation.Language.Parser]::ParseFile($File.FullName, [ref]$null, [ref]$ParseErrors)
+            foreach ($ParseError in $ParseErrors) { "$($File.FullName):$($ParseError.Extent.StartLineNumber) $($ParseError.Message)" }
+          }
+          if ($Failures) { $Failures | ForEach-Object { Write-Host "::error::$_" }; throw "$(@($Failures).Count) syntax errors" }
+          Write-Output 'No syntax errors'
+
+      - name: Test the module manifest
+        run: |
+          $Manifest = Test-ModuleManifest -Path ./Celerium.GitHub/Celerium.GitHub.psd1 -ErrorAction Stop
+          "Version [ $($Manifest.Version) ], functions [ $(@($Manifest.ExportedFunctions.Keys).Count) ], aliases [ $(@($Manifest.ExportedAliases.Keys).Count) ]"
+          if ($Manifest.NestedModules.Count) { throw 'NestedModules must not be used' }
+          if ((Import-PowerShellDataFile -Path ./Celerium.GitHub/Celerium.GitHub.psd1).FunctionsToExport -contains '*') { throw 'FunctionsToExport must be an explicit list' }
+
+      - name: Naming conventions
+        run: ./build/Test-NamingConvention.ps1
+
+      - name: endpoints.csv & the manifest match the OpenAPI spec
+        run: ./build/Test-EndpointCoverage.ps1
+
+      - name: Regenerate the public functions from the OpenAPI spec
+        run: ./build/New-PublicFunctions.ps1 -Verbose:$false
+
+      - name: Generated code is up to date
+        run: |
+          # Intent-to-add makes new generated files part of the diff
+          git add --intent-to-add --all -- Celerium.GitHub docs/endpoints.csv
+          git status --short -- Celerium.GitHub docs/endpoints.csv
+          git diff --stat --exit-code -- Celerium.GitHub docs/endpoints.csv
+          if ($LASTEXITCODE -ne 0) { throw 'The generated files differ from the committed files. Run ./build/New-PublicFunctions.ps1 and commit the changes' }
+
+  test:
+    name: Test ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60   # measured locally: ~3 min (7+) & ~6.5 min (5.1) for the source + built runs, hosted runners are ~2x slower
+
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: 'Windows PowerShell 5.1', os: windows-latest, shell: powershell, id: windows-ps51,  modules: '~/Documents/WindowsPowerShell/Modules' }
+          - { name: 'Windows PowerShell 7+',  os: windows-latest, shell: pwsh,       id: windows-pwsh,  modules: '~/Documents/PowerShell/Modules' }
+          - { name: 'Linux PowerShell 7+',    os: ubuntu-latest,  shell: pwsh,       id: linux-pwsh,    modules: '~/.local/share/powershell/Modules' }
+          - { name: 'macOS PowerShell 7+',    os: macos-latest,   shell: pwsh,       id: macos-pwsh,    modules: '~/.local/share/powershell/Modules' }
+
+    defaults:
+      run:
+        shell: ${{ matrix.shell }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Show PowerShell version
+        run: $PSVersionTable | Out-String
+
+      - name: Get the module version
+        run: |
+          $Version = (Import-PowerShellDataFile -Path ./Celerium.GitHub/Celerium.GitHub.psd1).ModuleVersion
+          Add-Content -Path $env:GITHUB_ENV -Value "MODULE_VERSION=$Version"
+
+      - name: Cache PowerShell modules
+        uses: actions/cache@v6
+        with:
+          path: ${{ matrix.modules }}
+          key: psmodules-${{ matrix.id }}-${{ hashFiles('build/Prerequisites.psd1') }}
+
+      - name: Install prerequisites
+        run: ./build/Install-Prerequisites.ps1 -Verbose
+
+      - name: Check the prerequisites
+        run: ./build/Install-Prerequisites.ps1 -CheckOnly
+
+      # The source & built tests both run so one failure never hides the other, the job fails at the end
+      - name: Test the source module
+        id: source_tests
+        continue-on-error: true
+        run: ./build/Invoke-PesterTests.ps1 -Version $env:MODULE_VERSION -BuildTarget notBuilt -Output Minimal
+
+      - name: Build the module
+        id: build
+        run: ./build/Invoke-ModuleBuild.ps1 -Version $env:MODULE_VERSION
+
+      - name: Test the built module
+        id: built_tests
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        run: ./build/Invoke-PesterTests.ps1 -Version $env:MODULE_VERSION -BuildTarget built -Output Minimal
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-results-${{ matrix.id }}
+          path: |
+            build/*_Results.xml
+            build/*_Summary.md
+          if-no-files-found: warn
+
+      - name: Upload the built module
+        if: matrix.id == 'linux-pwsh' && steps.build.outcome == 'success'
+        uses: actions/upload-artifact@v7
+        with:
+          name: Celerium.GitHub-${{ env.MODULE_VERSION }}
+          path: build/Celerium.GitHub/${{ env.MODULE_VERSION }}
+          if-no-files-found: error
+
+      - name: Fail when any test run failed
+        if: steps.source_tests.outcome == 'failure' || steps.built_tests.outcome == 'failure'
+        run: |
+          Write-Host "::error::Source tests: ${{ steps.source_tests.outcome }}, built tests: ${{ steps.built_tests.outcome }} (see the step summary & the test-results-${{ matrix.id }} artifact)"
+          exit 1
+
+  report:
+    name: Test report
+    needs: test
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Download the test results
+        uses: actions/download-artifact@v8
+        with:
+          pattern: test-results-*
+          path: results
+
+      - name: Summarize passed, failed, & skipped per platform
+        run: |
+          $Rows = foreach ($File in Get-ChildItem -Path ./results -Filter '*_Results.xml' -Recurse -File | Sort-Object -Property FullName) {
+            $Xml    = [xml](Get-Content -Path $File.FullName -Raw)
+            $Result = $Xml.'test-results'
+            $Total  = [int]$Result.total
+            $Failed = [int]$Result.failures + [int]$Result.errors
+            $Skipped = [int]$Result.skipped + [int]$Result.ignored + [int]$Result.inconclusive + [int]$Result.'not-run'
+            [pscustomobject]@{
+              Platform = $File.Directory.Name -replace '^test-results-', ''
+              Target   = if ($File.Name -match '_built_') { 'built' } else { 'source' }
+              Passed   = $Total - $Failed - $Skipped
+              Failed   = $Failed
+              Skipped  = $Skipped
+              Total    = $Total
+            }
+          }
+          $Lines = @('## Test results', '', '| Platform | Module | Passed | Failed | Skipped | Total |', '|---|---|---:|---:|---:|---:|')
+          foreach ($Row in $Rows) { $Lines += "| $($Row.Platform) | $($Row.Target) | $($Row.Passed) | $($Row.Failed) | $($Row.Skipped) | $($Row.Total) |" }
+          if (-not $Rows) { $Lines += '| no results were found | | | | | |' }
+          $Lines -join "`n" | Add-Content -Path $env:GITHUB_STEP_SUMMARY
+          $Lines | ForEach-Object { Write-Host $_ }
+          if (@($Rows | Where-Object { $_.Failed -gt 0 }).Count -or -not $Rows) { exit 1 }
+
+  analyze:
+    name: Analyze (PSScriptAnalyzer)
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Cache PowerShell modules
+        uses: actions/cache@v6
+        with:
+          path: ~/.local/share/powershell/Modules
+          key: psmodules-analyze-${{ runner.os }}-${{ hashFiles('build/Prerequisites.psd1') }}
+
+      - name: Install prerequisites
+        run: ./build/Install-Prerequisites.ps1 -Modules PSScriptAnalyzer -Verbose
+
+      - name: Run PSScriptAnalyzer
+        run: |
+          # The build output (build/Celerium.GitHub/<version>), archives, & the cache are not analyzed
+          $BuildScripts = Get-ChildItem -Path ./build -Filter *.ps1 -Recurse -File | Where-Object { $_.FullName -notmatch '[\/](Archive|Cache|Celerium\.GitHub)[\/]' }
+          $Results = @(Invoke-ScriptAnalyzer -Path ./Celerium.GitHub -Recurse -Settings ./build/PSScriptAnalyzerSettings.psd1)
+          $Results += @(Invoke-ScriptAnalyzer -Path ./examples -Recurse -Settings ./build/PSScriptAnalyzerSettings.psd1)
+          foreach ($Script in $BuildScripts) { $Results += @(Invoke-ScriptAnalyzer -Path $Script.FullName -Settings ./build/PSScriptAnalyzerSettings.psd1) }
+          $Results = @($Results)
+          $Results | ConvertTo-Json -Depth 3 | Set-Content -Path ./analyzer-results.json
+
+          $Lines = @('## PSScriptAnalyzer', '', "Findings: **$($Results.Count)** (errors: $(@($Results | Where-Object Severity -eq 'Error').Count), warnings: $(@($Results | Where-Object Severity -eq 'Warning').Count))", '')
+          if ($Results.Count) {
+            $Lines += '| Rule | Severity | Count |', '|---|---|---:|'
+            foreach ($Group in $Results | Group-Object -Property RuleName, Severity | Sort-Object -Property Count -Descending) {
+              $Lines += "| $($Group.Group[0].RuleName) | $($Group.Group[0].Severity) | $($Group.Count) |"
+            }
+            foreach ($Finding in $Results | Select-Object -First 50) {
+              Write-Host "::$(if ($Finding.Severity -eq 'Error') { 'error' } else { 'warning' }) file=$($Finding.ScriptPath),line=$($Finding.Line)::$($Finding.RuleName) - $($Finding.Message)"
+            }
+          }
+          $Lines -join "`n" | Add-Content -Path $env:GITHUB_STEP_SUMMARY
+
+          # Warnings are reported, errors fail the job
+          if (@($Results | Where-Object Severity -eq 'Error').Count) { exit 1 }
+
+      - name: Upload the analyzer results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: psscriptanalyzer-results
+          path: analyzer-results.json
+          if-no-files-found: ignore
+
+  docs:
+    name: Documentation
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Cache PowerShell modules
+        uses: actions/cache@v6
+        with:
+          path: ~/.local/share/powershell/Modules
+          key: psmodules-docs-${{ runner.os }}-${{ hashFiles('build/Prerequisites.psd1') }}
+
+      - name: Install prerequisites
+        run: ./build/Install-Prerequisites.ps1 -Verbose
+
+      - name: Generate the documentation
+        run: |
+          $Elapsed = Measure-Command { ./build/Invoke-HelpContent.ps1 }
+          $Pages = @(Get-ChildItem -Path ./docs/site -Filter '*.md' -Recurse -File).Count
+          Add-Content -Path $env:GITHUB_STEP_SUMMARY -Value "Generated **$Pages** documentation pages in $([math]::Round($Elapsed.TotalSeconds)) seconds"
+
+      - name: Report documentation that is out of date
+        run: |
+          git add --intent-to-add --all -- docs
+          $Changed = @(git status --porcelain -- docs).Count
+          if ($Changed) {
+            Add-Content -Path $env:GITHUB_STEP_SUMMARY -Value "The committed documentation is out of date ($Changed files differ). The Documentation workflow regenerates it after a merge to main, or run ./build/Invoke-HelpContent.ps1"
+            Write-Host "::notice::$Changed documentation files differ from the committed files"
+          }
+
+      - name: Upload the documentation
+        uses: actions/upload-artifact@v7
+        with:
+          name: documentation
+          path: docs
+          if-no-files-found: error

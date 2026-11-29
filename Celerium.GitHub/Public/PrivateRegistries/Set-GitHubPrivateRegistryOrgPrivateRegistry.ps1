@@ -1,0 +1,286 @@
+function Set-GitHubPrivateRegistryOrgPrivateRegistry {
+<#
+    .SYNOPSIS
+        Update a private registry for an organization
+
+    .DESCRIPTION
+        The Set-GitHubPrivateRegistryOrgPrivateRegistry cmdlet invokes the PATCH method of the /orgs/{org}/private-registries/{secret_name} endpoint (Update a private registry for an organization)
+
+        Updates a private registry configuration with an encrypted value for an organization. Encrypt your secret using LibSodium (https://libsodium.gitbook.io/doc/bindings_for_other_languages). For more information, see "Encrypting secrets for the REST API (https://docs.github.com/rest/guides/encrypting-secrets-for-the-rest-api)."
+        For OIDC-based registries ('oidc_azure', 'oidc_aws', 'oidc_jfrog', 'oidc_cloudsmith', or 'oidc_gcp'), the 'encrypted_value' and 'key_id' fields should be omitted.
+        For anonymous registries ('anonymous'), the 'username', 'encrypted_value', and 'key_id' fields must be omitted, and 'auth_type' cannot be changed to or from 'anonymous'.
+
+        OAuth app tokens and personal access tokens (classic) need the 'admin:org' scope to use this endpoint.
+
+        Endpoint: PATCH /orgs/{org}/private-registries/{secret_name}
+        API version: 2026-03-10
+
+    .PARAMETER Org
+        The organization name. The name is not case sensitive.
+
+        Path parameter [ org ]
+
+    .PARAMETER SecretName
+        The name of the secret.
+
+        Path parameter [ secret_name ]
+
+    .PARAMETER RegistryType
+        The registry type.
+
+        Body property [ registry_type ]
+
+        Allowed values:
+        'maven_repository', 'nuget_feed', 'goproxy_server', 'npm_registry', 'rubygems_server', 'cargo_registry', 'composer_repository', 'docker_registry', 'git_source', 'helm_registry', 'hex_organization', 'hex_repository', 'pub_repository', 'python_index', 'terraform_registry'
+
+    .PARAMETER Url
+        The URL of the private registry.
+
+    .PARAMETER Username
+        The username to use when authenticating with the private registry. This field should be omitted if the private registry does not require a username for authentication.
+
+    .PARAMETER ReplacesBase
+        Whether this private registry should replace the base registry (e.g., npmjs.org for npm, rubygems.org for rubygems). When set to 'true', Dependabot will only use this registry and will not fall back to the public registry. When set to 'false' (default), Dependabot will use this registry for scoped packages but may fall back to the public registry for other packages.
+
+        Body property [ replaces_base ]
+
+    .PARAMETER EncryptedValue
+        The value for your secret, encrypted with LibSodium (https://libsodium.gitbook.io/doc/bindings_for_other_languages) using the public key retrieved from the Get private registries public key for an organization (https://docs.github.com/rest/private-registries/organization-configurations#get-private-registries-public-key-for-an-organization) endpoint.
+
+        Body property [ encrypted_value ]
+
+    .PARAMETER KeyId
+        The ID of the key you used to encrypt the secret.
+
+        Body property [ key_id ]
+
+    .PARAMETER Visibility
+        Which type of organization repositories have access to the private registry. 'selected' means only the repositories specified by 'selected_repository_ids' can access the private registry.
+
+        Allowed values:
+        'all', 'private', 'selected'
+
+    .PARAMETER SelectedRepositoryIds
+        An array of repository IDs that can access the organization private registry. You can only provide a list of repository IDs when 'visibility' is set to 'selected'. This field should be omitted if 'visibility' is set to 'all' or 'private'.
+
+        Body property [ selected_repository_ids ]
+
+    .PARAMETER AuthType
+        The authentication type for the private registry. This field cannot be changed after creation. If provided, it must match the existing 'auth_type' of the configuration. To change the authentication type, delete and recreate the configuration.
+
+        Body property [ auth_type ]
+
+        Allowed values:
+        'token', 'username_password', 'oidc_azure', 'oidc_aws', 'oidc_jfrog', 'oidc_cloudsmith', 'oidc_gcp', 'anonymous'
+
+    .PARAMETER TenantId
+        The tenant ID of the Azure AD application. Required when 'auth_type' is 'oidc_azure'.
+
+        Body property [ tenant_id ]
+
+    .PARAMETER ClientId
+        The client ID of the Azure AD application. Required when 'auth_type' is 'oidc_azure'.
+
+        Body property [ client_id ]
+
+    .PARAMETER AwsRegion
+        The AWS region. Required when 'auth_type' is 'oidc_aws'.
+
+        Body property [ aws_region ]
+
+    .PARAMETER AccountId
+        The AWS account ID. Required when 'auth_type' is 'oidc_aws'.
+
+        Body property [ account_id ]
+
+    .PARAMETER RoleName
+        The AWS IAM role name. Required when 'auth_type' is 'oidc_aws'.
+
+        Body property [ role_name ]
+
+    .PARAMETER Domain
+        The CodeArtifact domain. Required when 'auth_type' is 'oidc_aws'.
+
+    .PARAMETER DomainOwner
+        The CodeArtifact domain owner (AWS account ID). Required when 'auth_type' is 'oidc_aws'.
+
+        Body property [ domain_owner ]
+
+    .PARAMETER JfrogOidcProviderName
+        The JFrog OIDC provider name. Required when 'auth_type' is 'oidc_jfrog'.
+
+        Body property [ jfrog_oidc_provider_name ]
+
+    .PARAMETER Audience
+        The OIDC audience. Optional for 'oidc_aws', 'oidc_jfrog', and 'oidc_gcp', and required for 'oidc_cloudsmith' auth types.
+
+    .PARAMETER IdentityMappingName
+        The JFrog identity mapping name. Optional for 'oidc_jfrog' auth type.
+
+        Body property [ identity_mapping_name ]
+
+    .PARAMETER Namespace
+        The Cloudsmith organization namespace. Required when 'auth_type' is 'oidc_cloudsmith'.
+
+    .PARAMETER ServiceSlug
+        The Cloudsmith service account slug. Required when 'auth_type' is 'oidc_cloudsmith'.
+
+        Body property [ service_slug ]
+
+    .PARAMETER ApiHost
+        The Cloudsmith API host. Optional for 'oidc_cloudsmith' auth type. If omitted, 'api.cloudsmith.io' is used by default.
+
+        Body property [ api_host ]
+
+    .PARAMETER WorkloadIdentityProvider
+        The full resource name of the GCP Workload Identity Provider (e.g. 'projects/<NUM>/locations/global/workloadIdentityPools/<POOL>/providers/<PROVIDER>'). Required when 'auth_type' is 'oidc_gcp'.
+
+        Body property [ workload_identity_provider ]
+
+    .PARAMETER ServiceAccount
+        The GCP service account email to impersonate. Optional for 'oidc_gcp' auth type. If omitted, the federated token is used directly (direct WIF).
+
+        Body property [ service_account ]
+
+    .PARAMETER Body
+        The whole request body as a hashtable or object. Keys that are also available as parameters are overwritten by the parameter values
+
+    .PARAMETER Accept
+        The Accept header (media type) of the request
+        Default value: application/vnd.github+json
+
+    .EXAMPLE
+        Set-GitHubPrivateRegistryOrgPrivateRegistry -Org 'github' -SecretName '<secret_name>'
+
+        Invokes PATCH /orgs/{org}/private-registries/{secret_name}
+
+    .EXAMPLE
+        Set-GitHubPrivateRegistryOrgPrivateRegistry -Org 'github' -SecretName '<secret_name>' -Body @{ registry_type = 'maven_repository' }
+
+        Sends the request body from a hashtable, parameters override the keys of -Body
+
+    .INPUTS
+        Objects with properties named like the path parameters can be piped to this function
+
+    .OUTPUTS
+        The response of the GitHub API (objects, text, or a boolean / file info for check & download operations)
+
+    .NOTES
+        OperationId: private-registries/update-org-private-registry
+        Category: private-registries / organization-configurations
+
+    .LINK
+        https://docs.github.com/rest/private-registries/organization-configurations?apiVersion=2026-03-10#update-a-private-registry-for-an-organization
+        https://celerium.github.io/Celerium.GitHub/site/PrivateRegistries/Set-GitHubPrivateRegistryOrgPrivateRegistry.html
+#>
+
+    [Diagnostics.CodeAnalysis.SuppressMessageAttribute('PSAvoidUsingPlainTextForPassword', 'SecretName')]
+    [CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'Medium', PositionalBinding = $false)]
+    [Alias('Get-GHSetPrivateRegistryOrgPrivateRegistry')]
+    param (
+        [Parameter(Mandatory, Position = 0, ValueFromPipelineByPropertyName)]
+        [ValidateNotNullOrEmpty()]
+        [string]$Org,
+
+        [Parameter(Mandatory, Position = 1, ValueFromPipelineByPropertyName)]
+        [ValidateNotNullOrEmpty()]
+        [string]$SecretName,
+
+        [ValidateSet('maven_repository', 'nuget_feed', 'goproxy_server', 'npm_registry', 'rubygems_server', 'cargo_registry', 'composer_repository', 'docker_registry', 'git_source', 'helm_registry', 'hex_organization', 'hex_repository', 'pub_repository', 'python_index', 'terraform_registry')]
+        [string]$RegistryType,
+
+        [string]$Url,
+
+        [string]$Username,
+
+        [switch]$ReplacesBase,
+
+        [string]$EncryptedValue,
+
+        [string]$KeyId,
+
+        [ValidateSet('all', 'private', 'selected')]
+        [string]$Visibility,
+
+        [long[]]$SelectedRepositoryIds,
+
+        [ValidateSet('token', 'username_password', 'oidc_azure', 'oidc_aws', 'oidc_jfrog', 'oidc_cloudsmith', 'oidc_gcp', 'anonymous')]
+        [string]$AuthType,
+
+        [string]$TenantId,
+
+        [string]$ClientId,
+
+        [string]$AwsRegion,
+
+        [string]$AccountId,
+
+        [string]$RoleName,
+
+        [string]$Domain,
+
+        [string]$DomainOwner,
+
+        [string]$JfrogOidcProviderName,
+
+        [string]$Audience,
+
+        [string]$IdentityMappingName,
+
+        [string]$Namespace,
+
+        [string]$ServiceSlug,
+
+        [string]$ApiHost,
+
+        [string]$WorkloadIdentityProvider,
+
+        [string]$ServiceAccount,
+
+        [object]$Body,
+
+        [string]$Accept
+    )
+
+    process {
+
+        $PathMap = @{ Org = 'org'; SecretName = 'secret_name' }
+        $BodyMap = @{ RegistryType = 'registry_type'; Url = 'url'; Username = 'username'; ReplacesBase = 'replaces_base'; EncryptedValue = 'encrypted_value'; KeyId = 'key_id'; Visibility = 'visibility'; SelectedRepositoryIds = 'selected_repository_ids'; AuthType = 'auth_type'; TenantId = 'tenant_id'; ClientId = 'client_id'; AwsRegion = 'aws_region'; AccountId = 'account_id'; RoleName = 'role_name'; Domain = 'domain'; DomainOwner = 'domain_owner'; JfrogOidcProviderName = 'jfrog_oidc_provider_name'; Audience = 'audience'; IdentityMappingName = 'identity_mapping_name'; Namespace = 'namespace'; ServiceSlug = 'service_slug'; ApiHost = 'api_host'; WorkloadIdentityProvider = 'workload_identity_provider'; ServiceAccount = 'service_account' }
+
+        $PathValues = @{}
+        $BodyValues = @{}
+        foreach ($BoundName in $PSBoundParameters.Keys) {
+            $BoundValue = $PSBoundParameters[$BoundName]
+            if ($BoundValue -is [switch]) { $BoundValue = $BoundValue.IsPresent }
+            if ($PathMap.ContainsKey($BoundName)) { $PathValues[$PathMap[$BoundName]] = $BoundValue }
+            elseif ($BodyMap.ContainsKey($BoundName)) { $BodyValues[$BodyMap[$BoundName]] = $BoundValue }
+        }
+
+        $RequestBody = $null
+        if ($PSBoundParameters.ContainsKey('Body')) { $RequestBody = $Body }
+        if ($BodyValues.Count) {
+            $MergedBody = [ordered]@{}
+            if ($RequestBody -is [System.Collections.IDictionary]) { foreach ($BodyKey in $RequestBody.Keys) { $MergedBody[$BodyKey] = $RequestBody[$BodyKey] } }
+            elseif ($RequestBody -is [pscustomobject]) { foreach ($BodyProperty in $RequestBody.PSObject.Properties) { $MergedBody[$BodyProperty.Name] = $BodyProperty.Value } }
+            foreach ($BodyKey in @($BodyValues.Keys | Sort-Object)) { $MergedBody[$BodyKey] = $BodyValues[$BodyKey] }
+            $RequestBody = $MergedBody
+        }
+
+        $RequestParameters = @{
+            Method      = 'PATCH'
+            Path        = '/orgs/{org}/private-registries/{secret_name}'
+            OperationId = 'private-registries/update-org-private-registry'
+            PathParameters = $PathValues
+        }
+        if ($null -ne $RequestBody) { $RequestParameters['Body'] = $RequestBody }
+        foreach ($PassThrough in 'Accept') { if ($PSBoundParameters.ContainsKey($PassThrough)) { $RequestParameters[$PassThrough] = $PSBoundParameters[$PassThrough] } }
+
+        $RequestTarget = $RequestParameters.Path
+        foreach ($PathKey in $PathValues.Keys) { $RequestTarget = $RequestTarget.Replace("{$PathKey}", [string]$PathValues[$PathKey]) }
+
+        if ($PSCmdlet.ShouldProcess($RequestTarget, 'PATCH Update a private registry for an organization')) {
+            try { Invoke-GitHubRequest @RequestParameters } catch { $PSCmdlet.WriteError($_) }
+        }
+
+    }
+}

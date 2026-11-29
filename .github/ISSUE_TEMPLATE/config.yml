@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Project documentation
+    url: https://celerium.github.io/Celerium.GitHub/
+    about: Browse the project's guides and reference documentation
+  - name: GitHub REST API documentation
+    url: https://docs.github.com/en/rest
+    about: Browse the GitHub REST API documentation (the module follows API version 2026-03-10)
+  - name: Website
+    url: https://celerium.org
+    about: Check my website
