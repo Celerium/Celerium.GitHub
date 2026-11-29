@@ -255,4 +255,6 @@ Category: issues / artifacts
 
 - [](https://docs.github.com/rest/issues/artifacts?apiVersion=2026-03-10#delete-an-issue-artifact
 https://celerium.github.io/Celerium.GitHub/site/Issues/Remove-GitHubIssueArtifact.html)
+- [https://docs.github.com/rest/issues/artifacts?apiVersion=2026-03-10#delete-an-issue-artifact
+https://celerium.github.io/Celerium.GitHub/site/Issues/Remove-GitHubIssueArtifact.html]()
 {% endraw %}

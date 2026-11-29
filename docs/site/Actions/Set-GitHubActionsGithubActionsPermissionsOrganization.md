@@ -299,4 +299,6 @@ Category: actions / permissions
 
 - [](https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#set-github-actions-permissions-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsGithubActionsPermissionsOrganization.html)
+- [https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#set-github-actions-permissions-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsGithubActionsPermissionsOrganization.html]()
 {% endraw %}

@@ -241,4 +241,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/copilot-spaces/copilot-spaces?apiVersion=2026-03-10#list-copilot-spaces-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Get-GitHubCopilotSpaceForUserList.html)
+- [https://docs.github.com/rest/copilot-spaces/copilot-spaces?apiVersion=2026-03-10#list-copilot-spaces-for-a-user
+https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Get-GitHubCopilotSpaceForUserList.html]()
 {% endraw %}

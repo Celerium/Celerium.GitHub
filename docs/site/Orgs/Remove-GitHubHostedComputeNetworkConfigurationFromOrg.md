@@ -201,4 +201,6 @@ Category: orgs / network-configurations
 
 - [](https://docs.github.com/rest/orgs/network-configurations?apiVersion=2026-03-10#delete-a-hosted-compute-network-configuration-from-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubHostedComputeNetworkConfigurationFromOrg.html)
+- [https://docs.github.com/rest/orgs/network-configurations?apiVersion=2026-03-10#delete-a-hosted-compute-network-configuration-from-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubHostedComputeNetworkConfigurationFromOrg.html]()
 {% endraw %}

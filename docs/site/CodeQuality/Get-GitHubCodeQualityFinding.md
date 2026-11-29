@@ -185,4 +185,6 @@ Category: code-quality / code-quality
 
 - [](https://docs.github.com/rest/code-quality/code-quality?apiVersion=2026-03-10#get-a-code-quality-finding
 https://celerium.github.io/Celerium.GitHub/site/CodeQuality/Get-GitHubCodeQualityFinding.html)
+- [https://docs.github.com/rest/code-quality/code-quality?apiVersion=2026-03-10#get-a-code-quality-finding
+https://celerium.github.io/Celerium.GitHub/site/CodeQuality/Get-GitHubCodeQualityFinding.html]()
 {% endraw %}

@@ -202,4 +202,6 @@ Category: users / attestations
 
 - [](https://docs.github.com/rest/users/attestations?apiVersion=2026-03-10#delete-attestations-by-id
 https://celerium.github.io/Celerium.GitHub/site/Users/Remove-GitHubUserAttestationsById.html)
+- [https://docs.github.com/rest/users/attestations?apiVersion=2026-03-10#delete-attestations-by-id
+https://celerium.github.io/Celerium.GitHub/site/Users/Remove-GitHubUserAttestationsById.html]()
 {% endraw %}

@@ -349,4 +349,6 @@ Category: checks / runs
 
 - [](https://docs.github.com/rest/checks/runs?apiVersion=2026-03-10#list-check-runs-in-a-check-suite
 https://celerium.github.io/Celerium.GitHub/site/Checks/Get-GitHubCheckForSuite.html)
+- [https://docs.github.com/rest/checks/runs?apiVersion=2026-03-10#list-check-runs-in-a-check-suite
+https://celerium.github.io/Celerium.GitHub/site/Checks/Get-GitHubCheckForSuite.html]()
 {% endraw %}

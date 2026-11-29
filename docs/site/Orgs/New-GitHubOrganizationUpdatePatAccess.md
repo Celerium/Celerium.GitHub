@@ -276,4 +276,6 @@ Category: orgs / personal-access-tokens
 
 - [](https://docs.github.com/rest/orgs/personal-access-tokens?apiVersion=2026-03-10#update-the-access-a-fine-grained-personal-access-token-has-to-organization-resources
 https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationUpdatePatAccess.html)
+- [https://docs.github.com/rest/orgs/personal-access-tokens?apiVersion=2026-03-10#update-the-access-a-fine-grained-personal-access-token-has-to-organization-resources
+https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationUpdatePatAccess.html]()
 {% endraw %}

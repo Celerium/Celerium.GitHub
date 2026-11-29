@@ -178,4 +178,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/activity/notifications?apiVersion=2026-03-10#delete-a-thread-subscription
 https://celerium.github.io/Celerium.GitHub/site/Activity/Remove-GitHubActivityThreadSubscription.html)
+- [https://docs.github.com/rest/activity/notifications?apiVersion=2026-03-10#delete-a-thread-subscription
+https://celerium.github.io/Celerium.GitHub/site/Activity/Remove-GitHubActivityThreadSubscription.html]()
 {% endraw %}

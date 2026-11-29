@@ -103,4 +103,6 @@ Category: emojis / emojis
 
 - [](https://docs.github.com/rest/emojis/emojis?apiVersion=2026-03-10#get-emojis
 https://celerium.github.io/Celerium.GitHub/site/Emojis/Get-GitHubEmoji.html)
+- [https://docs.github.com/rest/emojis/emojis?apiVersion=2026-03-10#get-emojis
+https://celerium.github.io/Celerium.GitHub/site/Emojis/Get-GitHubEmoji.html]()
 {% endraw %}

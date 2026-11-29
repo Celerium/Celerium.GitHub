@@ -229,4 +229,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/organization-secrets?apiVersion=2026-03-10#add-selected-repository-to-an-organization-secret
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Set-GitHubCodespaceAddSelectedRepoToOrgSecret.html)
+- [https://docs.github.com/rest/codespaces/organization-secrets?apiVersion=2026-03-10#add-selected-repository-to-an-organization-secret
+https://celerium.github.io/Celerium.GitHub/site/Codespaces/Set-GitHubCodespaceAddSelectedRepoToOrgSecret.html]()
 {% endraw %}

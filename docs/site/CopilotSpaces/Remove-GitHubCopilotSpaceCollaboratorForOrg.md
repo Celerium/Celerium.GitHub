@@ -259,4 +259,6 @@ Category: copilot-spaces / collaborators
 
 - [](https://docs.github.com/rest/copilot-spaces/collaborators?apiVersion=2026-03-10#remove-a-collaborator-from-an-organization-copilot-space
 https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Remove-GitHubCopilotSpaceCollaboratorForOrg.html)
+- [https://docs.github.com/rest/copilot-spaces/collaborators?apiVersion=2026-03-10#remove-a-collaborator-from-an-organization-copilot-space
+https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Remove-GitHubCopilotSpaceCollaboratorForOrg.html]()
 {% endraw %}

@@ -105,4 +105,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/issue-types?apiVersion=2026-03-10#list-issue-types
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserIssueTypesForAuthenticatedUser.html)
+- [https://docs.github.com/rest/users/issue-types?apiVersion=2026-03-10#list-issue-types
+https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserIssueTypesForAuthenticatedUser.html]()
 {% endraw %}

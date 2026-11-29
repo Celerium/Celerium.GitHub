@@ -182,4 +182,6 @@ Category: issues / events
 
 - [](https://docs.github.com/rest/issues/events?apiVersion=2026-03-10#get-an-issue-event
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueEvent.html)
+- [https://docs.github.com/rest/issues/events?apiVersion=2026-03-10#get-an-issue-event
+https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueEvent.html]()
 {% endraw %}

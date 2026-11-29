@@ -242,4 +242,6 @@ Category: activity / starring
 
 - [](https://docs.github.com/rest/activity/starring?apiVersion=2026-03-10#get-repository-star-history
 https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityStargazerHistoryForRepo.html)
+- [https://docs.github.com/rest/activity/starring?apiVersion=2026-03-10#get-repository-star-history
+https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityStargazerHistoryForRepo.html]()
 {% endraw %}

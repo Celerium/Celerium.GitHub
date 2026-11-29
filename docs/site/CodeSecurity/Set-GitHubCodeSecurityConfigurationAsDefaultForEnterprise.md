@@ -265,4 +265,6 @@ Category: code-security / configurations
 
 - [](https://docs.github.com/rest/code-security/configurations?apiVersion=2026-03-10#set-a-code-security-configuration-as-a-default-for-an-enterprise
 https://celerium.github.io/Celerium.GitHub/site/CodeSecurity/Set-GitHubCodeSecurityConfigurationAsDefaultForEnterprise.html)
+- [https://docs.github.com/rest/code-security/configurations?apiVersion=2026-03-10#set-a-code-security-configuration-as-a-default-for-an-enterprise
+https://celerium.github.io/Celerium.GitHub/site/CodeSecurity/Set-GitHubCodeSecurityConfigurationAsDefaultForEnterprise.html]()
 {% endraw %}

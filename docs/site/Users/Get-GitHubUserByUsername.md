@@ -150,4 +150,6 @@ Category: users / users
 
 - [](https://docs.github.com/rest/users/users?apiVersion=2026-03-10#get-a-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserByUsername.html)
+- [https://docs.github.com/rest/users/users?apiVersion=2026-03-10#get-a-user
+https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserByUsername.html]()
 {% endraw %}

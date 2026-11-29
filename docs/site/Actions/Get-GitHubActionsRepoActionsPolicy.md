@@ -183,4 +183,6 @@ Category: actions / policies
 
 - [](https://docs.github.com/rest/actions/policies?apiVersion=2026-03-10#get-a-repository-actions-policy
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsRepoActionsPolicy.html)
+- [https://docs.github.com/rest/actions/policies?apiVersion=2026-03-10#get-a-repository-actions-policy
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsRepoActionsPolicy.html]()
 {% endraw %}

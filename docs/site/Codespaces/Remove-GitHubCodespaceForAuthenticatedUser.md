@@ -178,4 +178,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#delete-a-codespace-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Remove-GitHubCodespaceForAuthenticatedUser.html)
+- [https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#delete-a-codespace-for-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Codespaces/Remove-GitHubCodespaceForAuthenticatedUser.html]()
 {% endraw %}

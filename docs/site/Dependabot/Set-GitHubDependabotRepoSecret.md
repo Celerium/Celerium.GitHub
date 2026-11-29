@@ -305,4 +305,6 @@ Category: dependabot / secrets
 
 - [](https://docs.github.com/rest/dependabot/secrets?apiVersion=2026-03-10#create-or-update-a-repository-secret
 https://celerium.github.io/Celerium.GitHub/site/Dependabot/Set-GitHubDependabotRepoSecret.html)
+- [https://docs.github.com/rest/dependabot/secrets?apiVersion=2026-03-10#create-or-update-a-repository-secret
+https://celerium.github.io/Celerium.GitHub/site/Dependabot/Set-GitHubDependabotRepoSecret.html]()
 {% endraw %}

@@ -300,4 +300,6 @@ Category: issues / issue-field-values
 
 - [](https://docs.github.com/rest/issues/issue-field-values?apiVersion=2026-03-10#set-issue-field-values-for-an-issue
 https://celerium.github.io/Celerium.GitHub/site/Issues/Set-GitHubIssueFieldValues.html)
+- [https://docs.github.com/rest/issues/issue-field-values?apiVersion=2026-03-10#set-issue-field-values-for-an-issue
+https://celerium.github.io/Celerium.GitHub/site/Issues/Set-GitHubIssueFieldValues.html]()
 {% endraw %}

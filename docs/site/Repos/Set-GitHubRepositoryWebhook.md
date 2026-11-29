@@ -372,4 +372,6 @@ Category: repos / webhooks
 
 - [](https://docs.github.com/rest/repos/webhooks?apiVersion=2026-03-10#update-a-repository-webhook
 https://celerium.github.io/Celerium.GitHub/site/Repos/Set-GitHubRepositoryWebhook.html)
+- [https://docs.github.com/rest/repos/webhooks?apiVersion=2026-03-10#update-a-repository-webhook
+https://celerium.github.io/Celerium.GitHub/site/Repos/Set-GitHubRepositoryWebhook.html]()
 {% endraw %}

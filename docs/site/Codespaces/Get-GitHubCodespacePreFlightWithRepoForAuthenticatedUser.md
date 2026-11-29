@@ -205,4 +205,6 @@ Category: codespaces / codespaces
 
 - [](https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#get-default-attributes-for-a-codespace
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespacePreFlightWithRepoForAuthenticatedUser.html)
+- [https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#get-default-attributes-for-a-codespace
+https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespacePreFlightWithRepoForAuthenticatedUser.html]()
 {% endraw %}

@@ -130,4 +130,6 @@ Boolean endpoint: returns $true for a 204 response & $false for a 404 response
 
 - [](https://docs.github.com/rest/gists/gists?apiVersion=2026-03-10#check-if-a-gist-is-starred
 https://celerium.github.io/Celerium.GitHub/site/Gists/Get-GitHubGistCheckIsStarred.html)
+- [https://docs.github.com/rest/gists/gists?apiVersion=2026-03-10#check-if-a-gist-is-starred
+https://celerium.github.io/Celerium.GitHub/site/Gists/Get-GitHubGistCheckIsStarred.html]()
 {% endraw %}

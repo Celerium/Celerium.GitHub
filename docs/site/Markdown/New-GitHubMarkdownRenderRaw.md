@@ -170,4 +170,6 @@ Category: markdown / markdown
 
 - [](https://docs.github.com/rest/markdown/markdown?apiVersion=2026-03-10#render-a-markdown-document-in-raw-mode
 https://celerium.github.io/Celerium.GitHub/site/Markdown/New-GitHubMarkdownRenderRaw.html)
+- [https://docs.github.com/rest/markdown/markdown?apiVersion=2026-03-10#render-a-markdown-document-in-raw-mode
+https://celerium.github.io/Celerium.GitHub/site/Markdown/New-GitHubMarkdownRenderRaw.html]()
 {% endraw %}

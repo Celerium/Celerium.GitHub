@@ -103,4 +103,6 @@ Category: meta / meta
 
 - [](https://docs.github.com/rest/meta/meta?apiVersion=2026-03-10#github-api-root
 https://celerium.github.io/Celerium.GitHub/site/Meta/Get-GitHubMetaRoot.html)
+- [https://docs.github.com/rest/meta/meta?apiVersion=2026-03-10#github-api-root
+https://celerium.github.io/Celerium.GitHub/site/Meta/Get-GitHubMetaRoot.html]()
 {% endraw %}

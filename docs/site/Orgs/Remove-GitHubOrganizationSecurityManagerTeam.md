@@ -202,4 +202,6 @@ Deprecated: this endpoint is deprecated by GitHub
 
 - [](https://docs.github.com/rest/orgs/security-managers?apiVersion=2026-03-10#remove-a-security-manager-team
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationSecurityManagerTeam.html)
+- [https://docs.github.com/rest/orgs/security-managers?apiVersion=2026-03-10#remove-a-security-manager-team
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationSecurityManagerTeam.html]()
 {% endraw %}

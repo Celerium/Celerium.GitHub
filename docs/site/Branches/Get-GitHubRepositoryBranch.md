@@ -178,4 +178,6 @@ Category: branches / branches
 
 - [](https://docs.github.com/rest/branches/branches?apiVersion=2026-03-10#get-a-branch
 https://celerium.github.io/Celerium.GitHub/site/Branches/Get-GitHubRepositoryBranch.html)
+- [https://docs.github.com/rest/branches/branches?apiVersion=2026-03-10#get-a-branch
+https://celerium.github.io/Celerium.GitHub/site/Branches/Get-GitHubRepositoryBranch.html]()
 {% endraw %}

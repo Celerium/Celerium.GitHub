@@ -225,4 +225,6 @@ Category: search / search
 
 - [](https://docs.github.com/rest/search/search?apiVersion=2026-03-10#search-topics
 https://celerium.github.io/Celerium.GitHub/site/Search/Get-GitHubSearchTopics.html)
+- [https://docs.github.com/rest/search/search?apiVersion=2026-03-10#search-topics
+https://celerium.github.io/Celerium.GitHub/site/Search/Get-GitHubSearchTopics.html]()
 {% endraw %}

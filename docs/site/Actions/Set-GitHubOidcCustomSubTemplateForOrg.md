@@ -256,4 +256,6 @@ Category: actions / oidc
 
 - [](https://docs.github.com/rest/actions/oidc?apiVersion=2026-03-10#set-the-customization-template-for-an-oidc-subject-claim-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubOidcCustomSubTemplateForOrg.html)
+- [https://docs.github.com/rest/actions/oidc?apiVersion=2026-03-10#set-the-customization-template-for-an-oidc-subject-claim-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubOidcCustomSubTemplateForOrg.html]()
 {% endraw %}

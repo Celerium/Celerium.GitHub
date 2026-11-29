@@ -396,4 +396,6 @@ Category: campaigns / campaigns
 
 - [](https://docs.github.com/rest/campaigns/campaigns?apiVersion=2026-03-10#update-a-campaign
 https://celerium.github.io/Celerium.GitHub/site/Campaigns/Set-GitHubCampaign.html)
+- [https://docs.github.com/rest/campaigns/campaigns?apiVersion=2026-03-10#update-a-campaign
+https://celerium.github.io/Celerium.GitHub/site/Campaigns/Set-GitHubCampaign.html]()
 {% endraw %}

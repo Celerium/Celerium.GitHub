@@ -308,4 +308,6 @@ Category: teams / teams
 
 - [](https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#add-or-update-team-repository-permissions
 https://celerium.github.io/Celerium.GitHub/site/Teams/Set-GitHubTeamAddOrUpdateRepoPermissionsInOrg.html)
+- [https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#add-or-update-team-repository-permissions
+https://celerium.github.io/Celerium.GitHub/site/Teams/Set-GitHubTeamAddOrUpdateRepoPermissionsInOrg.html]()
 {% endraw %}

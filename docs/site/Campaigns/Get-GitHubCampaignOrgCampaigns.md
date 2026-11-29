@@ -300,4 +300,6 @@ Category: campaigns / campaigns
 
 - [](https://docs.github.com/rest/campaigns/campaigns?apiVersion=2026-03-10#list-campaigns-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Campaigns/Get-GitHubCampaignOrgCampaigns.html)
+- [https://docs.github.com/rest/campaigns/campaigns?apiVersion=2026-03-10#list-campaigns-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Campaigns/Get-GitHubCampaignOrgCampaigns.html]()
 {% endraw %}

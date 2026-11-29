@@ -346,4 +346,6 @@ Category: search / search
 
 - [](https://docs.github.com/rest/search/search?apiVersion=2026-03-10#search-issues-and-pull-requests
 https://celerium.github.io/Celerium.GitHub/site/Search/Get-GitHubSearchIssuesAndPullRequests.html)
+- [https://docs.github.com/rest/search/search?apiVersion=2026-03-10#search-issues-and-pull-requests
+https://celerium.github.io/Celerium.GitHub/site/Search/Get-GitHubSearchIssuesAndPullRequests.html]()
 {% endraw %}

@@ -230,4 +230,6 @@ Category: pages / pages
 
 - [](https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#cancel-a-github-pages-deployment
 https://celerium.github.io/Celerium.GitHub/site/Pages/New-GitHubRepositoryCancelPagesDeployment.html)
+- [https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#cancel-a-github-pages-deployment
+https://celerium.github.io/Celerium.GitHub/site/Pages/New-GitHubRepositoryCancelPagesDeployment.html]()
 {% endraw %}

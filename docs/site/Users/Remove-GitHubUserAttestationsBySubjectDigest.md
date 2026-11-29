@@ -198,4 +198,6 @@ Category: users / attestations
 
 - [](https://docs.github.com/rest/users/attestations?apiVersion=2026-03-10#delete-attestations-by-subject-digest
 https://celerium.github.io/Celerium.GitHub/site/Users/Remove-GitHubUserAttestationsBySubjectDigest.html)
+- [https://docs.github.com/rest/users/attestations?apiVersion=2026-03-10#delete-attestations-by-subject-digest
+https://celerium.github.io/Celerium.GitHub/site/Users/Remove-GitHubUserAttestationsBySubjectDigest.html]()
 {% endraw %}

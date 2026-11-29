@@ -162,4 +162,6 @@ Deprecated: this endpoint is deprecated by GitHub
 
 - [](https://docs.github.com/rest/dependency-graph/sboms?apiVersion=2026-03-10#export-a-software-bill-of-materials-sbom-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/DependencyGraph/Get-GitHubDependencyGraphExportSbom.html)
+- [https://docs.github.com/rest/dependency-graph/sboms?apiVersion=2026-03-10#export-a-software-bill-of-materials-sbom-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/DependencyGraph/Get-GitHubDependencyGraphExportSbom.html]()
 {% endraw %}

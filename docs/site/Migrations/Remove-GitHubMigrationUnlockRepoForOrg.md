@@ -228,4 +228,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/migrations/orgs?apiVersion=2026-03-10#unlock-an-organization-repository
 https://celerium.github.io/Celerium.GitHub/site/Migrations/Remove-GitHubMigrationUnlockRepoForOrg.html)
+- [https://docs.github.com/rest/migrations/orgs?apiVersion=2026-03-10#unlock-an-organization-repository
+https://celerium.github.io/Celerium.GitHub/site/Migrations/Remove-GitHubMigrationUnlockRepoForOrg.html]()
 {% endraw %}

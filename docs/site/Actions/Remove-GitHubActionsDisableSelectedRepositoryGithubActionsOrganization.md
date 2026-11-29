@@ -207,4 +207,6 @@ Category: actions / permissions
 
 - [](https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#disable-a-selected-repository-for-github-actions-in-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsDisableSelectedRepositoryGithubActionsOrganization.html)
+- [https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#disable-a-selected-repository-for-github-actions-in-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsDisableSelectedRepositoryGithubActionsOrganization.html]()
 {% endraw %}

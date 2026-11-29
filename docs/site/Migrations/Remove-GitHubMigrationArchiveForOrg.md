@@ -205,4 +205,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/migrations/orgs?apiVersion=2026-03-10#delete-an-organization-migration-archive
 https://celerium.github.io/Celerium.GitHub/site/Migrations/Remove-GitHubMigrationArchiveForOrg.html)
+- [https://docs.github.com/rest/migrations/orgs?apiVersion=2026-03-10#delete-an-organization-migration-archive
+https://celerium.github.io/Celerium.GitHub/site/Migrations/Remove-GitHubMigrationArchiveForOrg.html]()
 {% endraw %}

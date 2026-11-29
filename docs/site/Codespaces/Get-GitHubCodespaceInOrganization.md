@@ -217,4 +217,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/organizations?apiVersion=2026-03-10#list-codespaces-for-the-organization
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceInOrganization.html)
+- [https://docs.github.com/rest/codespaces/organizations?apiVersion=2026-03-10#list-codespaces-for-the-organization
+https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceInOrganization.html]()
 {% endraw %}

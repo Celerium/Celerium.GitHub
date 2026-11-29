@@ -399,4 +399,6 @@ Category: orgs / api-insights
 
 - [](https://docs.github.com/rest/orgs/api-insights?apiVersion=2026-03-10#get-route-stats-by-actor
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubApiInsightRouteStatsByActor.html)
+- [https://docs.github.com/rest/orgs/api-insights?apiVersion=2026-03-10#get-route-stats-by-actor
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubApiInsightRouteStatsByActor.html]()
 {% endraw %}

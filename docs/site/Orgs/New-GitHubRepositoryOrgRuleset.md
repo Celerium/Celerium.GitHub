@@ -373,4 +373,6 @@ Category: orgs / rules
 
 - [](https://docs.github.com/rest/orgs/rules?apiVersion=2026-03-10#create-an-organization-repository-ruleset
 https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubRepositoryOrgRuleset.html)
+- [https://docs.github.com/rest/orgs/rules?apiVersion=2026-03-10#create-an-organization-repository-ruleset
+https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubRepositoryOrgRuleset.html]()
 {% endraw %}

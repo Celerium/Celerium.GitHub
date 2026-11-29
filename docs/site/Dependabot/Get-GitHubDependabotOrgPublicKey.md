@@ -135,4 +135,6 @@ Category: dependabot / secrets
 
 - [](https://docs.github.com/rest/dependabot/secrets?apiVersion=2026-03-10#get-an-organization-public-key
 https://celerium.github.io/Celerium.GitHub/site/Dependabot/Get-GitHubDependabotOrgPublicKey.html)
+- [https://docs.github.com/rest/dependabot/secrets?apiVersion=2026-03-10#get-an-organization-public-key
+https://celerium.github.io/Celerium.GitHub/site/Dependabot/Get-GitHubDependabotOrgPublicKey.html]()
 {% endraw %}

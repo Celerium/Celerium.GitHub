@@ -204,4 +204,6 @@ Category: agents / secrets
 
 - [](https://docs.github.com/rest/agents/secrets?apiVersion=2026-03-10#delete-an-organization-secret
 https://celerium.github.io/Celerium.GitHub/site/Agents/Remove-GitHubAgentOrgSecret.html)
+- [https://docs.github.com/rest/agents/secrets?apiVersion=2026-03-10#delete-an-organization-secret
+https://celerium.github.io/Celerium.GitHub/site/Agents/Remove-GitHubAgentOrgSecret.html]()
 {% endraw %}

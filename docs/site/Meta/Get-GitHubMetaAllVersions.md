@@ -103,4 +103,6 @@ Category: meta / meta
 
 - [](https://docs.github.com/rest/meta/meta?apiVersion=2026-03-10#get-all-api-versions
 https://celerium.github.io/Celerium.GitHub/site/Meta/Get-GitHubMetaAllVersions.html)
+- [https://docs.github.com/rest/meta/meta?apiVersion=2026-03-10#get-all-api-versions
+https://celerium.github.io/Celerium.GitHub/site/Meta/Get-GitHubMetaAllVersions.html]()
 {% endraw %}

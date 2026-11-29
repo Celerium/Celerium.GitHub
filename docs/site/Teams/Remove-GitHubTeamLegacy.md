@@ -181,4 +181,6 @@ Deprecated: this endpoint is deprecated by GitHub
 
 - [](https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#delete-a-team-legacy
 https://celerium.github.io/Celerium.GitHub/site/Teams/Remove-GitHubTeamLegacy.html)
+- [https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#delete-a-team-legacy
+https://celerium.github.io/Celerium.GitHub/site/Teams/Remove-GitHubTeamLegacy.html]()
 {% endraw %}

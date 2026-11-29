@@ -206,4 +206,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/migrations/users?apiVersion=2026-03-10#unlock-a-user-repository
 https://celerium.github.io/Celerium.GitHub/site/Migrations/Remove-GitHubMigrationUnlockRepoForAuthenticatedUser.html)
+- [https://docs.github.com/rest/migrations/users?apiVersion=2026-03-10#unlock-a-user-repository
+https://celerium.github.io/Celerium.GitHub/site/Migrations/Remove-GitHubMigrationUnlockRepoForAuthenticatedUser.html]()
 {% endraw %}

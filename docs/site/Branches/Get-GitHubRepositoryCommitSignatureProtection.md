@@ -188,4 +188,6 @@ Category: branches / branch-protection
 
 - [](https://docs.github.com/rest/branches/branch-protection?apiVersion=2026-03-10#get-commit-signature-protection
 https://celerium.github.io/Celerium.GitHub/site/Branches/Get-GitHubRepositoryCommitSignatureProtection.html)
+- [https://docs.github.com/rest/branches/branch-protection?apiVersion=2026-03-10#get-commit-signature-protection
+https://celerium.github.io/Celerium.GitHub/site/Branches/Get-GitHubRepositoryCommitSignatureProtection.html]()
 {% endraw %}

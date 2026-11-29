@@ -281,4 +281,6 @@ Category: orgs / custom-properties
 
 - [](https://docs.github.com/rest/orgs/custom-properties?apiVersion=2026-03-10#create-or-update-external-custom-property-values-for-organization-repositories
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Set-GitHubOrganizationExternalPropertiesForReposCreateOrUpdateOrganizationValues.html)
+- [https://docs.github.com/rest/orgs/custom-properties?apiVersion=2026-03-10#create-or-update-external-custom-property-values-for-organization-repositories
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Set-GitHubOrganizationExternalPropertiesForReposCreateOrUpdateOrganizationValues.html]()
 {% endraw %}

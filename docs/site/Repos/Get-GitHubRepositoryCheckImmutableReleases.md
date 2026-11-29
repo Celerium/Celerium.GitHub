@@ -158,4 +158,6 @@ Category: repos / repos
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#check-if-immutable-releases-are-enabled-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryCheckImmutableReleases.html)
+- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#check-if-immutable-releases-are-enabled-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryCheckImmutableReleases.html]()
 {% endraw %}

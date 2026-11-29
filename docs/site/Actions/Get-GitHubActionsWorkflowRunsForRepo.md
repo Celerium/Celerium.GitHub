@@ -442,4 +442,6 @@ Category: actions / workflow-runs
 
 - [](https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#list-workflow-runs-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsWorkflowRunsForRepo.html)
+- [https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#list-workflow-runs-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsWorkflowRunsForRepo.html]()
 {% endraw %}

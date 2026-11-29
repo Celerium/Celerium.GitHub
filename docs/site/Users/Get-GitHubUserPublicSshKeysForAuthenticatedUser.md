@@ -189,4 +189,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/keys?apiVersion=2026-03-10#list-public-ssh-keys-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserPublicSshKeysForAuthenticatedUser.html)
+- [https://docs.github.com/rest/users/keys?apiVersion=2026-03-10#list-public-ssh-keys-for-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserPublicSshKeysForAuthenticatedUser.html]()
 {% endraw %}

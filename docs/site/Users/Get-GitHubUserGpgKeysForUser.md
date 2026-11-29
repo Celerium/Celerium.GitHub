@@ -214,4 +214,6 @@ Category: users / gpg-keys
 
 - [](https://docs.github.com/rest/users/gpg-keys?apiVersion=2026-03-10#list-gpg-keys-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserGpgKeysForUser.html)
+- [https://docs.github.com/rest/users/gpg-keys?apiVersion=2026-03-10#list-gpg-keys-for-a-user
+https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserGpgKeysForUser.html]()
 {% endraw %}

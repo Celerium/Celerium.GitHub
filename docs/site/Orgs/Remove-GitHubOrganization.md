@@ -181,4 +181,6 @@ Category: orgs / orgs
 
 - [](https://docs.github.com/rest/orgs/orgs?apiVersion=2026-03-10#delete-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganization.html)
+- [https://docs.github.com/rest/orgs/orgs?apiVersion=2026-03-10#delete-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganization.html]()
 {% endraw %}

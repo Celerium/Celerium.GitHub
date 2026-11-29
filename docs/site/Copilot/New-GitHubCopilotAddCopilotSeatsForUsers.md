@@ -258,4 +258,6 @@ Category: copilot / copilot-user-management
 
 - [](https://docs.github.com/rest/copilot/copilot-user-management?apiVersion=2026-03-10#add-users-to-the-copilot-subscription-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Copilot/New-GitHubCopilotAddCopilotSeatsForUsers.html)
+- [https://docs.github.com/rest/copilot/copilot-user-management?apiVersion=2026-03-10#add-users-to-the-copilot-subscription-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Copilot/New-GitHubCopilotAddCopilotSeatsForUsers.html]()
 {% endraw %}

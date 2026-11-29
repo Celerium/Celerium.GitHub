@@ -205,4 +205,6 @@ Category: pages / pages
 
 - [](https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#delete-a-apiname-pages-site
 https://celerium.github.io/Celerium.GitHub/site/Pages/Remove-GitHubRepositoryPagesSite.html)
+- [https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#delete-a-apiname-pages-site
+https://celerium.github.io/Celerium.GitHub/site/Pages/Remove-GitHubRepositoryPagesSite.html]()
 {% endraw %}

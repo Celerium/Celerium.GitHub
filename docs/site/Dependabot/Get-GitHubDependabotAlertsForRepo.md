@@ -612,4 +612,6 @@ Category: dependabot / alerts
 
 - [](https://docs.github.com/rest/dependabot/alerts?apiVersion=2026-03-10#list-dependabot-alerts-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Dependabot/Get-GitHubDependabotAlertsForRepo.html)
+- [https://docs.github.com/rest/dependabot/alerts?apiVersion=2026-03-10#list-dependabot-alerts-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Dependabot/Get-GitHubDependabotAlertsForRepo.html]()
 {% endraw %}

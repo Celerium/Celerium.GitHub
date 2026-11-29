@@ -229,4 +229,6 @@ Category: checks / suites
 
 - [](https://docs.github.com/rest/checks/suites?apiVersion=2026-03-10#rerequest-a-check-suite
 https://celerium.github.io/Celerium.GitHub/site/Checks/New-GitHubCheckRerequestSuite.html)
+- [https://docs.github.com/rest/checks/suites?apiVersion=2026-03-10#rerequest-a-check-suite
+https://celerium.github.io/Celerium.GitHub/site/Checks/New-GitHubCheckRerequestSuite.html]()
 {% endraw %}

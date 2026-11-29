@@ -268,4 +268,6 @@ Category: actions / secrets
 
 - [](https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#list-environment-secrets
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsEnvironmentSecrets.html)
+- [https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#list-environment-secrets
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsEnvironmentSecrets.html]()
 {% endraw %}

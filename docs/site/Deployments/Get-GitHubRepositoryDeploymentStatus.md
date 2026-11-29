@@ -206,4 +206,6 @@ Category: deployments / statuses
 
 - [](https://docs.github.com/rest/deployments/statuses?apiVersion=2026-03-10#get-a-deployment-status
 https://celerium.github.io/Celerium.GitHub/site/Deployments/Get-GitHubRepositoryDeploymentStatus.html)
+- [https://docs.github.com/rest/deployments/statuses?apiVersion=2026-03-10#get-a-deployment-status
+https://celerium.github.io/Celerium.GitHub/site/Deployments/Get-GitHubRepositoryDeploymentStatus.html]()
 {% endraw %}

@@ -231,4 +231,6 @@ Category: actions / workflow-runs
 
 - [](https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#delete-a-workflow-run
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsWorkflowRun.html)
+- [https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#delete-a-workflow-run
+https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsWorkflowRun.html]()
 {% endraw %}

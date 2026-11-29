@@ -160,4 +160,6 @@ Category: code-security / configurations
 
 - [](https://docs.github.com/rest/code-security/configurations?apiVersion=2026-03-10#get-the-code-security-configuration-associated-with-a-repository
 https://celerium.github.io/Celerium.GitHub/site/CodeSecurity/Get-GitHubCodeSecurityConfigurationForRepository.html)
+- [https://docs.github.com/rest/code-security/configurations?apiVersion=2026-03-10#get-the-code-security-configuration-associated-with-a-repository
+https://celerium.github.io/Celerium.GitHub/site/CodeSecurity/Get-GitHubCodeSecurityConfigurationForRepository.html]()
 {% endraw %}

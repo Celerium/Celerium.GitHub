@@ -348,4 +348,6 @@ Upload endpoint: sent to the uploads.github.com base uri
 
 - [](https://docs.github.com/rest/releases/assets?apiVersion=2026-03-10#upload-a-release-asset
 https://celerium.github.io/Celerium.GitHub/site/Releases/New-GitHubRepositoryUploadReleaseAsset.html)
+- [https://docs.github.com/rest/releases/assets?apiVersion=2026-03-10#upload-a-release-asset
+https://celerium.github.io/Celerium.GitHub/site/Releases/New-GitHubRepositoryUploadReleaseAsset.html]()
 {% endraw %}

@@ -164,4 +164,6 @@ Category: actions / self-hosted-runners
 
 - [](https://docs.github.com/rest/actions/self-hosted-runners?apiVersion=2026-03-10#list-labels-for-a-self-hosted-runner-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsLabelsForSelfHostedRunnerForOrg.html)
+- [https://docs.github.com/rest/actions/self-hosted-runners?apiVersion=2026-03-10#list-labels-for-a-self-hosted-runner-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsLabelsForSelfHostedRunnerForOrg.html]()
 {% endraw %}

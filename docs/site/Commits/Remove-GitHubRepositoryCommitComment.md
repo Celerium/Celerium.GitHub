@@ -225,4 +225,6 @@ Category: commits / comments
 
 - [](https://docs.github.com/rest/commits/comments?apiVersion=2026-03-10#delete-a-commit-comment
 https://celerium.github.io/Celerium.GitHub/site/Commits/Remove-GitHubRepositoryCommitComment.html)
+- [https://docs.github.com/rest/commits/comments?apiVersion=2026-03-10#delete-a-commit-comment
+https://celerium.github.io/Celerium.GitHub/site/Commits/Remove-GitHubRepositoryCommitComment.html]()
 {% endraw %}

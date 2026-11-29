@@ -390,4 +390,6 @@ Category: secret-scanning / secret-scanning
 
 - [](https://docs.github.com/rest/secret-scanning/secret-scanning?apiVersion=2026-03-10#update-a-secret-scanning-alert
 https://celerium.github.io/Celerium.GitHub/site/SecretScanning/Set-GitHubSecretScanningAlert.html)
+- [https://docs.github.com/rest/secret-scanning/secret-scanning?apiVersion=2026-03-10#update-a-secret-scanning-alert
+https://celerium.github.io/Celerium.GitHub/site/SecretScanning/Set-GitHubSecretScanningAlert.html]()
 {% endraw %}

@@ -159,4 +159,6 @@ Category: actions / permissions
 
 - [](https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#get-the-level-of-access-for-workflows-outside-of-the-repository
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsWorkflowAccessToRepository.html)
+- [https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#get-the-level-of-access-for-workflows-outside-of-the-repository
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsWorkflowAccessToRepository.html]()
 {% endraw %}

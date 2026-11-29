@@ -302,4 +302,6 @@ Deprecated: this endpoint is deprecated by GitHub
 
 - [](https://docs.github.com/rest/orgs/orgs?apiVersion=2026-03-10#enable-or-disable-a-security-feature-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationEnableOrDisableSecurityProductOnAllOrgRepos.html)
+- [https://docs.github.com/rest/orgs/orgs?apiVersion=2026-03-10#enable-or-disable-a-security-feature-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationEnableOrDisableSecurityProductOnAllOrgRepos.html]()
 {% endraw %}

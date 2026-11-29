@@ -178,4 +178,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/keys?apiVersion=2026-03-10#delete-a-public-ssh-key-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Remove-GitHubUserPublicSshKeyForAuthenticatedUser.html)
+- [https://docs.github.com/rest/users/keys?apiVersion=2026-03-10#delete-a-public-ssh-key-for-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Users/Remove-GitHubUserPublicSshKeyForAuthenticatedUser.html]()
 {% endraw %}

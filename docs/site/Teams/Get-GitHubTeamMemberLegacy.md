@@ -164,4 +164,6 @@ Boolean endpoint: returns $true for a 204 response & $false for a 404 response
 
 - [](https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#get-team-member-legacy
 https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamMemberLegacy.html)
+- [https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#get-team-member-legacy
+https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamMemberLegacy.html]()
 {% endraw %}

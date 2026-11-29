@@ -374,4 +374,6 @@ Category: checks / runs
 
 - [](https://docs.github.com/rest/checks/runs?apiVersion=2026-03-10#list-check-runs-for-a-git-reference
 https://celerium.github.io/Celerium.GitHub/site/Checks/Get-GitHubCheckForRef.html)
+- [https://docs.github.com/rest/checks/runs?apiVersion=2026-03-10#list-check-runs-for-a-git-reference
+https://celerium.github.io/Celerium.GitHub/site/Checks/Get-GitHubCheckForRef.html]()
 {% endraw %}

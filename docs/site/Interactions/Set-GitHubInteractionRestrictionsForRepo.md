@@ -296,4 +296,6 @@ Category: interactions / repos
 
 - [](https://docs.github.com/rest/interactions/repos?apiVersion=2026-03-10#set-interaction-restrictions-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Interactions/Set-GitHubInteractionRestrictionsForRepo.html)
+- [https://docs.github.com/rest/interactions/repos?apiVersion=2026-03-10#set-interaction-restrictions-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Interactions/Set-GitHubInteractionRestrictionsForRepo.html]()
 {% endraw %}

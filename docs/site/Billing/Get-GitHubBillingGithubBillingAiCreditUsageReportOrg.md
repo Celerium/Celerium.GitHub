@@ -284,4 +284,6 @@ Category: billing / usage
 
 - [](https://docs.github.com/rest/billing/usage?apiVersion=2026-03-10#get-billing-ai-credit-usage-report-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Billing/Get-GitHubBillingGithubBillingAiCreditUsageReportOrg.html)
+- [https://docs.github.com/rest/billing/usage?apiVersion=2026-03-10#get-billing-ai-credit-usage-report-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Billing/Get-GitHubBillingGithubBillingAiCreditUsageReportOrg.html]()
 {% endraw %}

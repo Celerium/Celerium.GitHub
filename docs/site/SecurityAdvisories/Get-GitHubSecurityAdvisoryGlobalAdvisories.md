@@ -599,4 +599,6 @@ Category: security-advisories / global-advisories
 
 - [](https://docs.github.com/rest/security-advisories/global-advisories?apiVersion=2026-03-10#list-global-security-advisories
 https://celerium.github.io/Celerium.GitHub/site/SecurityAdvisories/Get-GitHubSecurityAdvisoryGlobalAdvisories.html)
+- [https://docs.github.com/rest/security-advisories/global-advisories?apiVersion=2026-03-10#list-global-security-advisories
+https://celerium.github.io/Celerium.GitHub/site/SecurityAdvisories/Get-GitHubSecurityAdvisoryGlobalAdvisories.html]()
 {% endraw %}

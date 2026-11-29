@@ -233,4 +233,6 @@ Category: actions / cache
 
 - [](https://docs.github.com/rest/actions/cache?apiVersion=2026-03-10#set-github-actions-cache-storage-limit-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsCacheStorageLimitForOrganization.html)
+- [https://docs.github.com/rest/actions/cache?apiVersion=2026-03-10#set-github-actions-cache-storage-limit-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsCacheStorageLimitForOrganization.html]()
 {% endraw %}

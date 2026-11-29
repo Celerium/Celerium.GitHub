@@ -408,4 +408,6 @@ Category: agent-tasks / agent-tasks
 
 - [](https://docs.github.com/rest/agent-tasks/agent-tasks?apiVersion=2026-03-10#list-tasks-for-repository
 https://celerium.github.io/Celerium.GitHub/site/AgentTasks/Get-GitHubAgentTaskTasksForRepo.html)
+- [https://docs.github.com/rest/agent-tasks/agent-tasks?apiVersion=2026-03-10#list-tasks-for-repository
+https://celerium.github.io/Celerium.GitHub/site/AgentTasks/Get-GitHubAgentTaskTasksForRepo.html]()
 {% endraw %}

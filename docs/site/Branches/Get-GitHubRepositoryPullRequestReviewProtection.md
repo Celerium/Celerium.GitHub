@@ -182,4 +182,6 @@ Category: branches / branch-protection
 
 - [](https://docs.github.com/rest/branches/branch-protection?apiVersion=2026-03-10#get-pull-request-review-protection
 https://celerium.github.io/Celerium.GitHub/site/Branches/Get-GitHubRepositoryPullRequestReviewProtection.html)
+- [https://docs.github.com/rest/branches/branch-protection?apiVersion=2026-03-10#get-pull-request-review-protection
+https://celerium.github.io/Celerium.GitHub/site/Branches/Get-GitHubRepositoryPullRequestReviewProtection.html]()
 {% endraw %}

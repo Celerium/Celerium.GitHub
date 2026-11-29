@@ -139,4 +139,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/copilot/copilot-code-review?apiVersion=2026-03-10#get-the-copilot-code-review-runner-configuration-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotOrganizationCodeReviewRunner.html)
+- [https://docs.github.com/rest/copilot/copilot-code-review?apiVersion=2026-03-10#get-the-copilot-code-review-runner-configuration-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotOrganizationCodeReviewRunner.html]()
 {% endraw %}

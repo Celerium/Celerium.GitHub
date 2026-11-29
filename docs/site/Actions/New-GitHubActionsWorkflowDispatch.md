@@ -326,4 +326,6 @@ Category: actions / workflows
 
 - [](https://docs.github.com/rest/actions/workflows?apiVersion=2026-03-10#create-a-workflow-dispatch-event
 https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsWorkflowDispatch.html)
+- [https://docs.github.com/rest/actions/workflows?apiVersion=2026-03-10#create-a-workflow-dispatch-event
+https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsWorkflowDispatch.html]()
 {% endraw %}

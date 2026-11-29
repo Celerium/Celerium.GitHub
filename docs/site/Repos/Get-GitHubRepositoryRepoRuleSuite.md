@@ -211,4 +211,6 @@ Category: repos / rule-suites
 
 - [](https://docs.github.com/rest/repos/rule-suites?apiVersion=2026-03-10#get-a-repository-rule-suite
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryRepoRuleSuite.html)
+- [https://docs.github.com/rest/repos/rule-suites?apiVersion=2026-03-10#get-a-repository-rule-suite
+https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryRepoRuleSuite.html]()
 {% endraw %}

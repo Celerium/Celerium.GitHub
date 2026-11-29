@@ -160,4 +160,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/gists/gists?apiVersion=2026-03-10#get-a-gist-revision
 https://celerium.github.io/Celerium.GitHub/site/Gists/Get-GitHubGistRevision.html)
+- [https://docs.github.com/rest/gists/gists?apiVersion=2026-03-10#get-a-gist-revision
+https://celerium.github.io/Celerium.GitHub/site/Gists/Get-GitHubGistRevision.html]()
 {% endraw %}

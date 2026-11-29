@@ -120,4 +120,6 @@ Category: activity / feeds
 
 - [](https://docs.github.com/rest/activity/feeds?apiVersion=2026-03-10#get-feeds
 https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityFeeds.html)
+- [https://docs.github.com/rest/activity/feeds?apiVersion=2026-03-10#get-feeds
+https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityFeeds.html]()
 {% endraw %}

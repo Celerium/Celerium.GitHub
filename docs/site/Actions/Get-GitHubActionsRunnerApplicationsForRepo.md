@@ -159,4 +159,6 @@ Category: actions / self-hosted-runners
 
 - [](https://docs.github.com/rest/actions/self-hosted-runners?apiVersion=2026-03-10#list-runner-applications-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsRunnerApplicationsForRepo.html)
+- [https://docs.github.com/rest/actions/self-hosted-runners?apiVersion=2026-03-10#list-runner-applications-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsRunnerApplicationsForRepo.html]()
 {% endraw %}

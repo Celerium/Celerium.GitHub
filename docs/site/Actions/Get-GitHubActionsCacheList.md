@@ -348,4 +348,6 @@ Category: actions / cache
 
 - [](https://docs.github.com/rest/actions/cache?apiVersion=2026-03-10#list-github-actions-caches-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsCacheList.html)
+- [https://docs.github.com/rest/actions/cache?apiVersion=2026-03-10#list-github-actions-caches-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsCacheList.html]()
 {% endraw %}

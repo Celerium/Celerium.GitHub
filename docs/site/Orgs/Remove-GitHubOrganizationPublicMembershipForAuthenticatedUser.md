@@ -200,4 +200,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#remove-public-organization-membership-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationPublicMembershipForAuthenticatedUser.html)
+- [https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#remove-public-organization-membership-for-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationPublicMembershipForAuthenticatedUser.html]()
 {% endraw %}

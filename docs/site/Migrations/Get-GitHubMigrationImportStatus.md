@@ -209,4 +209,6 @@ Deprecated: this endpoint is deprecated by GitHub
 
 - [](https://docs.github.com/rest/migrations/source-imports?apiVersion=2026-03-10#get-an-import-status
 https://celerium.github.io/Celerium.GitHub/site/Migrations/Get-GitHubMigrationImportStatus.html)
+- [https://docs.github.com/rest/migrations/source-imports?apiVersion=2026-03-10#get-an-import-status
+https://celerium.github.io/Celerium.GitHub/site/Migrations/Get-GitHubMigrationImportStatus.html]()
 {% endraw %}

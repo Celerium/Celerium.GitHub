@@ -227,4 +227,6 @@ Category: actions / secrets
 
 - [](https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#delete-a-repository-secret
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsRepoSecret.html)
+- [https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#delete-a-repository-secret
+https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsRepoSecret.html]()
 {% endraw %}

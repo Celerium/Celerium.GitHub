@@ -313,4 +313,6 @@ Category: orgs / members
 
 - [](https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#create-an-organization-invitation
 https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationInvitation.html)
+- [https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#create-an-organization-invitation
+https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationInvitation.html]()
 {% endraw %}

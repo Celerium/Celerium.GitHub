@@ -204,4 +204,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#delete-a-github-hosted-runner-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsHostedRunnerForOrg.html)
+- [https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#delete-a-github-hosted-runner-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsHostedRunnerForOrg.html]()
 {% endraw %}

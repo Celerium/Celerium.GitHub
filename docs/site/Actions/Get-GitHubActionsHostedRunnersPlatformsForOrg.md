@@ -131,4 +131,6 @@ Category: actions / hosted-runners
 
 - [](https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#get-platforms-for-github-hosted-runners-in-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsHostedRunnersPlatformsForOrg.html)
+- [https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#get-platforms-for-github-hosted-runners-in-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsHostedRunnersPlatformsForOrg.html]()
 {% endraw %}

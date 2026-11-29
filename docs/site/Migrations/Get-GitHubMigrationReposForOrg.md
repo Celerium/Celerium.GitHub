@@ -242,4 +242,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/migrations/orgs?apiVersion=2026-03-10#list-repositories-in-an-organization-migration
 https://celerium.github.io/Celerium.GitHub/site/Migrations/Get-GitHubMigrationReposForOrg.html)
+- [https://docs.github.com/rest/migrations/orgs?apiVersion=2026-03-10#list-repositories-in-an-organization-migration
+https://celerium.github.io/Celerium.GitHub/site/Migrations/Get-GitHubMigrationReposForOrg.html]()
 {% endraw %}

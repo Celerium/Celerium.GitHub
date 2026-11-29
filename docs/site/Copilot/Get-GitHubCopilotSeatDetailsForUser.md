@@ -165,4 +165,6 @@ Category: copilot / copilot-user-management
 
 - [](https://docs.github.com/rest/copilot/copilot-user-management?apiVersion=2026-03-10#get-copilot-seat-assignment-details-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotSeatDetailsForUser.html)
+- [https://docs.github.com/rest/copilot/copilot-user-management?apiVersion=2026-03-10#get-copilot-seat-assignment-details-for-a-user
+https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotSeatDetailsForUser.html]()
 {% endraw %}

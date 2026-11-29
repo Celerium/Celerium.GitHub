@@ -302,4 +302,6 @@ Category: branches / branches
 
 - [](https://docs.github.com/rest/branches/branches?apiVersion=2026-03-10#rename-a-branch
 https://celerium.github.io/Celerium.GitHub/site/Branches/New-GitHubRepositoryRenameBranch.html)
+- [https://docs.github.com/rest/branches/branches?apiVersion=2026-03-10#rename-a-branch
+https://celerium.github.io/Celerium.GitHub/site/Branches/New-GitHubRepositoryRenameBranch.html]()
 {% endraw %}

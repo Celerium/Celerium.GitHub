@@ -193,4 +193,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/migrations/orgs?apiVersion=2026-03-10#get-an-organization-migration-status
 https://celerium.github.io/Celerium.GitHub/site/Migrations/Get-GitHubMigrationStatusForOrg.html)
+- [https://docs.github.com/rest/migrations/orgs?apiVersion=2026-03-10#get-an-organization-migration-status
+https://celerium.github.io/Celerium.GitHub/site/Migrations/Get-GitHubMigrationStatusForOrg.html]()
 {% endraw %}

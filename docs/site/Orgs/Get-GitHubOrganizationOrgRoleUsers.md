@@ -246,4 +246,6 @@ Category: orgs / organization-roles
 
 - [](https://docs.github.com/rest/orgs/organization-roles?apiVersion=2026-03-10#list-users-that-are-assigned-to-an-organization-role
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationOrgRoleUsers.html)
+- [https://docs.github.com/rest/orgs/organization-roles?apiVersion=2026-03-10#list-users-that-are-assigned-to-an-organization-role
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationOrgRoleUsers.html]()
 {% endraw %}

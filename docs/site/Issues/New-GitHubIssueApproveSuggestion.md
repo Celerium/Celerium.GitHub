@@ -255,4 +255,6 @@ Category: issues / issues
 
 - [](https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#approve-an-issue-suggestion
 https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueApproveSuggestion.html)
+- [https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#approve-an-issue-suggestion
+https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueApproveSuggestion.html]()
 {% endraw %}

@@ -187,4 +187,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/apps/marketplace?apiVersion=2026-03-10#list-subscriptions-for-the-authenticated-user-stubbed
 https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppSubscriptionsForAuthenticatedUserStubbed.html)
+- [https://docs.github.com/rest/apps/marketplace?apiVersion=2026-03-10#list-subscriptions-for-the-authenticated-user-stubbed
+https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppSubscriptionsForAuthenticatedUserStubbed.html]()
 {% endraw %}

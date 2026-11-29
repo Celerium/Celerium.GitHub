@@ -196,4 +196,6 @@ Category: issues / comments
 
 - [](https://docs.github.com/rest/issues/comments?apiVersion=2026-03-10#get-an-issue-comment
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueComment.html)
+- [https://docs.github.com/rest/issues/comments?apiVersion=2026-03-10#get-an-issue-comment
+https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueComment.html]()
 {% endraw %}

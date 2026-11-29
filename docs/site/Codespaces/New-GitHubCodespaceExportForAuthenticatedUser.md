@@ -180,4 +180,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#export-a-codespace-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/New-GitHubCodespaceExportForAuthenticatedUser.html)
+- [https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#export-a-codespace-for-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Codespaces/New-GitHubCodespaceExportForAuthenticatedUser.html]()
 {% endraw %}

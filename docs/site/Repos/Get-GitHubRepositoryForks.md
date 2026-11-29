@@ -265,4 +265,6 @@ Category: repos / forks
 
 - [](https://docs.github.com/rest/repos/forks?apiVersion=2026-03-10#list-forks
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryForks.html)
+- [https://docs.github.com/rest/repos/forks?apiVersion=2026-03-10#list-forks
+https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryForks.html]()
 {% endraw %}

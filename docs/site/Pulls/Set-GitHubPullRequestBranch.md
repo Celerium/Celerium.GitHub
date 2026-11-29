@@ -286,4 +286,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/pulls/pulls?apiVersion=2026-03-10#update-a-pull-request-branch
 https://celerium.github.io/Celerium.GitHub/site/Pulls/Set-GitHubPullRequestBranch.html)
+- [https://docs.github.com/rest/pulls/pulls?apiVersion=2026-03-10#update-a-pull-request-branch
+https://celerium.github.io/Celerium.GitHub/site/Pulls/Set-GitHubPullRequestBranch.html]()
 {% endraw %}

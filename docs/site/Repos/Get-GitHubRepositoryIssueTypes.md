@@ -157,4 +157,6 @@ Category: repos / issue-types
 
 - [](https://docs.github.com/rest/repos/issue-types?apiVersion=2026-03-10#list-issue-types-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryIssueTypes.html)
+- [https://docs.github.com/rest/repos/issue-types?apiVersion=2026-03-10#list-issue-types-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryIssueTypes.html]()
 {% endraw %}

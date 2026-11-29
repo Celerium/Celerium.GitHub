@@ -272,4 +272,6 @@ Category: repos / attestations
 
 - [](https://docs.github.com/rest/repos/attestations?apiVersion=2026-03-10#create-an-attestation
 https://celerium.github.io/Celerium.GitHub/site/Repos/New-GitHubRepositoryAttestation.html)
+- [https://docs.github.com/rest/repos/attestations?apiVersion=2026-03-10#create-an-attestation
+https://celerium.github.io/Celerium.GitHub/site/Repos/New-GitHubRepositoryAttestation.html]()
 {% endraw %}

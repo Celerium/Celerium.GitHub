@@ -303,4 +303,6 @@ Category: secret-scanning / custom-patterns
 
 - [](https://docs.github.com/rest/secret-scanning/custom-patterns?apiVersion=2026-03-10#bulk-delete-repository-custom-patterns
 https://celerium.github.io/Celerium.GitHub/site/SecretScanning/Remove-GitHubSecretScanningBulkDeleteRepoCustomPatterns.html)
+- [https://docs.github.com/rest/secret-scanning/custom-patterns?apiVersion=2026-03-10#bulk-delete-repository-custom-patterns
+https://celerium.github.io/Celerium.GitHub/site/SecretScanning/Remove-GitHubSecretScanningBulkDeleteRepoCustomPatterns.html]()
 {% endraw %}

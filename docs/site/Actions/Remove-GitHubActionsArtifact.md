@@ -228,4 +228,6 @@ Category: actions / artifacts
 
 - [](https://docs.github.com/rest/actions/artifacts?apiVersion=2026-03-10#delete-an-artifact
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsArtifact.html)
+- [https://docs.github.com/rest/actions/artifacts?apiVersion=2026-03-10#delete-an-artifact
+https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsArtifact.html]()
 {% endraw %}

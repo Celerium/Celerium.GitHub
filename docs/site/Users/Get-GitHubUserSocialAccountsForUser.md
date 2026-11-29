@@ -214,4 +214,6 @@ Category: users / social-accounts
 
 - [](https://docs.github.com/rest/users/social-accounts?apiVersion=2026-03-10#list-social-accounts-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserSocialAccountsForUser.html)
+- [https://docs.github.com/rest/users/social-accounts?apiVersion=2026-03-10#list-social-accounts-for-a-user
+https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserSocialAccountsForUser.html]()
 {% endraw %}

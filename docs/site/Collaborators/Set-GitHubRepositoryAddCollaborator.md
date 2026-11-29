@@ -312,4 +312,6 @@ Category: collaborators / collaborators
 
 - [](https://docs.github.com/rest/collaborators/collaborators?apiVersion=2026-03-10#add-a-repository-collaborator
 https://celerium.github.io/Celerium.GitHub/site/Collaborators/Set-GitHubRepositoryAddCollaborator.html)
+- [https://docs.github.com/rest/collaborators/collaborators?apiVersion=2026-03-10#add-a-repository-collaborator
+https://celerium.github.io/Celerium.GitHub/site/Collaborators/Set-GitHubRepositoryAddCollaborator.html]()
 {% endraw %}

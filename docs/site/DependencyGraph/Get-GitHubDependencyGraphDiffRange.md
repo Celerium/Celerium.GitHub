@@ -205,4 +205,6 @@ Category: dependency-graph / dependency-review
 
 - [](https://docs.github.com/rest/dependency-graph/dependency-review?apiVersion=2026-03-10#get-a-diff-of-the-dependencies-between-commits
 https://celerium.github.io/Celerium.GitHub/site/DependencyGraph/Get-GitHubDependencyGraphDiffRange.html)
+- [https://docs.github.com/rest/dependency-graph/dependency-review?apiVersion=2026-03-10#get-a-diff-of-the-dependencies-between-commits
+https://celerium.github.io/Celerium.GitHub/site/DependencyGraph/Get-GitHubDependencyGraphDiffRange.html]()
 {% endraw %}

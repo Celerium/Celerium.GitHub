@@ -414,4 +414,6 @@ Category: repos / contents
 
 - [](https://docs.github.com/rest/repos/contents?apiVersion=2026-03-10#create-or-update-file-contents
 https://celerium.github.io/Celerium.GitHub/site/Repos/Set-GitHubRepositoryFileContents.html)
+- [https://docs.github.com/rest/repos/contents?apiVersion=2026-03-10#create-or-update-file-contents
+https://celerium.github.io/Celerium.GitHub/site/Repos/Set-GitHubRepositoryFileContents.html]()
 {% endraw %}

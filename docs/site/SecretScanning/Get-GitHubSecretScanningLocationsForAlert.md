@@ -271,4 +271,6 @@ Category: secret-scanning / secret-scanning
 
 - [](https://docs.github.com/rest/secret-scanning/secret-scanning?apiVersion=2026-03-10#list-locations-for-a-secret-scanning-alert
 https://celerium.github.io/Celerium.GitHub/site/SecretScanning/Get-GitHubSecretScanningLocationsForAlert.html)
+- [https://docs.github.com/rest/secret-scanning/secret-scanning?apiVersion=2026-03-10#list-locations-for-a-secret-scanning-alert
+https://celerium.github.io/Celerium.GitHub/site/SecretScanning/Get-GitHubSecretScanningLocationsForAlert.html]()
 {% endraw %}

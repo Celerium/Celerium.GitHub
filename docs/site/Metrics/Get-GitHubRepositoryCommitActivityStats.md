@@ -156,4 +156,6 @@ Category: metrics / statistics
 
 - [](https://docs.github.com/rest/metrics/statistics?apiVersion=2026-03-10#get-the-last-year-of-commit-activity
 https://celerium.github.io/Celerium.GitHub/site/Metrics/Get-GitHubRepositoryCommitActivityStats.html)
+- [https://docs.github.com/rest/metrics/statistics?apiVersion=2026-03-10#get-the-last-year-of-commit-activity
+https://celerium.github.io/Celerium.GitHub/site/Metrics/Get-GitHubRepositoryCommitActivityStats.html]()
 {% endraw %}

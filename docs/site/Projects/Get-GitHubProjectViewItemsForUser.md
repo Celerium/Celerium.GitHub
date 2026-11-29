@@ -316,4 +316,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/projects/items?apiVersion=2026-03-10#list-items-for-a-user-project-view
 https://celerium.github.io/Celerium.GitHub/site/Projects/Get-GitHubProjectViewItemsForUser.html)
+- [https://docs.github.com/rest/projects/items?apiVersion=2026-03-10#list-items-for-a-user-project-view
+https://celerium.github.io/Celerium.GitHub/site/Projects/Get-GitHubProjectViewItemsForUser.html]()
 {% endraw %}

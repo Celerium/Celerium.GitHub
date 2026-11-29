@@ -267,4 +267,6 @@ Category: actions / variables
 
 - [](https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#list-environment-variables
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsEnvironmentVariables.html)
+- [https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#list-environment-variables
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsEnvironmentVariables.html]()
 {% endraw %}

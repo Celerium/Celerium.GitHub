@@ -262,4 +262,6 @@ Category: actions / permissions
 
 - [](https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#set-default-workflow-permissions-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsGithubActionsDefaultWorkflowPermissionsOrganization.html)
+- [https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#set-default-workflow-permissions-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsGithubActionsDefaultWorkflowPermissionsOrganization.html]()
 {% endraw %}

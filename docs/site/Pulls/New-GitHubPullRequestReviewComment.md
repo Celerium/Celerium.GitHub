@@ -571,4 +571,6 @@ Category: pulls / comments
 
 - [](https://docs.github.com/rest/pulls/comments?apiVersion=2026-03-10#create-a-review-comment-for-a-pull-request
 https://celerium.github.io/Celerium.GitHub/site/Pulls/New-GitHubPullRequestReviewComment.html)
+- [https://docs.github.com/rest/pulls/comments?apiVersion=2026-03-10#create-a-review-comment-for-a-pull-request
+https://celerium.github.io/Celerium.GitHub/site/Pulls/New-GitHubPullRequestReviewComment.html]()
 {% endraw %}

@@ -262,4 +262,6 @@ Category: markdown / markdown
 
 - [](https://docs.github.com/rest/markdown/markdown?apiVersion=2026-03-10#render-a-markdown-document
 https://celerium.github.io/Celerium.GitHub/site/Markdown/New-GitHubMarkdownRender.html)
+- [https://docs.github.com/rest/markdown/markdown?apiVersion=2026-03-10#render-a-markdown-document
+https://celerium.github.io/Celerium.GitHub/site/Markdown/New-GitHubMarkdownRender.html]()
 {% endraw %}

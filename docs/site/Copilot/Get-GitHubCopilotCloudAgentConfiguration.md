@@ -162,4 +162,6 @@ Category: copilot / copilot-cloud-agent-management
 
 - [](https://docs.github.com/rest/copilot/copilot-cloud-agent-management?apiVersion=2026-03-10#get-copilot-cloud-agent-configuration-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotCloudAgentConfiguration.html)
+- [https://docs.github.com/rest/copilot/copilot-cloud-agent-management?apiVersion=2026-03-10#get-copilot-cloud-agent-configuration-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotCloudAgentConfiguration.html]()
 {% endraw %}

@@ -193,4 +193,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/orgs/orgs?apiVersion=2026-03-10#list-organizations-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationForAuthenticatedUser.html)
+- [https://docs.github.com/rest/orgs/orgs?apiVersion=2026-03-10#list-organizations-for-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationForAuthenticatedUser.html]()
 {% endraw %}

@@ -312,4 +312,6 @@ Category: issues / issues
 
 - [](https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#add-a-related-issue
 https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueAddRelatesTo.html)
+- [https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#add-a-related-issue
+https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueAddRelatesTo.html]()
 {% endraw %}

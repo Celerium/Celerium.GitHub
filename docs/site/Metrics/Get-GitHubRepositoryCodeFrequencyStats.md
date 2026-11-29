@@ -158,4 +158,6 @@ Category: metrics / statistics
 
 - [](https://docs.github.com/rest/metrics/statistics?apiVersion=2026-03-10#get-the-weekly-commit-activity
 https://celerium.github.io/Celerium.GitHub/site/Metrics/Get-GitHubRepositoryCodeFrequencyStats.html)
+- [https://docs.github.com/rest/metrics/statistics?apiVersion=2026-03-10#get-the-weekly-commit-activity
+https://celerium.github.io/Celerium.GitHub/site/Metrics/Get-GitHubRepositoryCodeFrequencyStats.html]()
 {% endraw %}

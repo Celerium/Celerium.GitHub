@@ -157,4 +157,6 @@ Category: code-quality / code-quality
 
 - [](https://docs.github.com/rest/code-quality/code-quality?apiVersion=2026-03-10#get-a-code-quality-setup-configuration
 https://celerium.github.io/Celerium.GitHub/site/CodeQuality/Get-GitHubCodeQualitySetup.html)
+- [https://docs.github.com/rest/code-quality/code-quality?apiVersion=2026-03-10#get-a-code-quality-setup-configuration
+https://celerium.github.io/Celerium.GitHub/site/CodeQuality/Get-GitHubCodeQualitySetup.html]()
 {% endraw %}

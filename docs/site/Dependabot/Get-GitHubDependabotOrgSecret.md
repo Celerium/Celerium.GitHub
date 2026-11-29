@@ -156,4 +156,6 @@ Category: dependabot / secrets
 
 - [](https://docs.github.com/rest/dependabot/secrets?apiVersion=2026-03-10#get-an-organization-secret
 https://celerium.github.io/Celerium.GitHub/site/Dependabot/Get-GitHubDependabotOrgSecret.html)
+- [https://docs.github.com/rest/dependabot/secrets?apiVersion=2026-03-10#get-an-organization-secret
+https://celerium.github.io/Celerium.GitHub/site/Dependabot/Get-GitHubDependabotOrgSecret.html]()
 {% endraw %}

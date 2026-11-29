@@ -244,4 +244,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/interactions/user?apiVersion=2026-03-10#set-interaction-restrictions-for-your-public-repositories
 https://celerium.github.io/Celerium.GitHub/site/Interactions/Set-GitHubInteractionRestrictionsForAuthenticatedUser.html)
+- [https://docs.github.com/rest/interactions/user?apiVersion=2026-03-10#set-interaction-restrictions-for-your-public-repositories
+https://celerium.github.io/Celerium.GitHub/site/Interactions/Set-GitHubInteractionRestrictionsForAuthenticatedUser.html]()
 {% endraw %}

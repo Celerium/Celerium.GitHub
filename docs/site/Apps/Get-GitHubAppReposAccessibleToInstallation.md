@@ -186,4 +186,6 @@ Category: apps / installations
 
 - [](https://docs.github.com/rest/apps/installations?apiVersion=2026-03-10#list-repositories-accessible-to-the-app-installation
 https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppReposAccessibleToInstallation.html)
+- [https://docs.github.com/rest/apps/installations?apiVersion=2026-03-10#list-repositories-accessible-to-the-app-installation
+https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppReposAccessibleToInstallation.html]()
 {% endraw %}

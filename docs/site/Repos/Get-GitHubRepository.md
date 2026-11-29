@@ -164,4 +164,6 @@ Category: repos / repos
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#get-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepository.html)
+- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#get-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepository.html]()
 {% endraw %}

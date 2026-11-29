@@ -425,4 +425,6 @@ Category: teams / teams
 
 - [](https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#create-a-team
 https://celerium.github.io/Celerium.GitHub/site/Teams/New-GitHubTeam.html)
+- [https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#create-a-team
+https://celerium.github.io/Celerium.GitHub/site/Teams/New-GitHubTeam.html]()
 {% endraw %}

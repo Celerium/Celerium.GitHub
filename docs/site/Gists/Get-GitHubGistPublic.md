@@ -214,4 +214,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/gists/gists?apiVersion=2026-03-10#list-public-gists
 https://celerium.github.io/Celerium.GitHub/site/Gists/Get-GitHubGistPublic.html)
+- [https://docs.github.com/rest/gists/gists?apiVersion=2026-03-10#list-public-gists
+https://celerium.github.io/Celerium.GitHub/site/Gists/Get-GitHubGistPublic.html]()
 {% endraw %}

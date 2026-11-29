@@ -289,4 +289,6 @@ Category: orgs / custom-properties
 
 - [](https://docs.github.com/rest/orgs/custom-properties?apiVersion=2026-03-10#register-an-app-installation-for-external-custom-properties
 https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationExternalPropertiesForReposRegisterOrganizationAppInstallation.html)
+- [https://docs.github.com/rest/orgs/custom-properties?apiVersion=2026-03-10#register-an-app-installation-for-external-custom-properties
+https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationExternalPropertiesForReposRegisterOrganizationAppInstallation.html]()
 {% endraw %}

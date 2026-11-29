@@ -240,4 +240,6 @@ Category: activity / events
 
 - [](https://docs.github.com/rest/activity/events?apiVersion=2026-03-10#list-public-events-for-a-network-of-repositories
 https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityPublicEventsForRepoNetwork.html)
+- [https://docs.github.com/rest/activity/events?apiVersion=2026-03-10#list-public-events-for-a-network-of-repositories
+https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityPublicEventsForRepoNetwork.html]()
 {% endraw %}

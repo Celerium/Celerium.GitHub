@@ -270,4 +270,6 @@ Category: interactions / repos
 
 - [](https://docs.github.com/rest/interactions/repos?apiVersion=2026-03-10#remove-users-from-the-pull-request-creation-cap-bypass-list-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Interactions/Remove-GitHubInteractionPullRequestBypassListForRepo.html)
+- [https://docs.github.com/rest/interactions/repos?apiVersion=2026-03-10#remove-users-from-the-pull-request-creation-cap-bypass-list-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Interactions/Remove-GitHubInteractionPullRequestBypassListForRepo.html]()
 {% endraw %}

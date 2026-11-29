@@ -327,4 +327,6 @@ Category: actions / variables
 
 - [](https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#update-an-environment-variable
 https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsEnvironmentVariable.html)
+- [https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#update-an-environment-variable
+https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsEnvironmentVariable.html]()
 {% endraw %}

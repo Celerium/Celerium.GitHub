@@ -131,4 +131,6 @@ Category: actions / hosted-runners
 
 - [](https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#get-github-hosted-runners-machine-specs-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsHostedRunnersMachineSpecsForOrg.html)
+- [https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#get-github-hosted-runners-machine-specs-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsHostedRunnersMachineSpecsForOrg.html]()
 {% endraw %}

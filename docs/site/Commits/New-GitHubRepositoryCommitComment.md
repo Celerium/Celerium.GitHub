@@ -378,4 +378,6 @@ Category: commits / comments
 
 - [](https://docs.github.com/rest/commits/comments?apiVersion=2026-03-10#create-a-commit-comment
 https://celerium.github.io/Celerium.GitHub/site/Commits/New-GitHubRepositoryCommitComment.html)
+- [https://docs.github.com/rest/commits/comments?apiVersion=2026-03-10#create-a-commit-comment
+https://celerium.github.io/Celerium.GitHub/site/Commits/New-GitHubRepositoryCommitComment.html]()
 {% endraw %}

@@ -185,4 +185,6 @@ Category: metrics / traffic
 
 - [](https://docs.github.com/rest/metrics/traffic?apiVersion=2026-03-10#get-page-views
 https://celerium.github.io/Celerium.GitHub/site/Metrics/Get-GitHubRepositoryViews.html)
+- [https://docs.github.com/rest/metrics/traffic?apiVersion=2026-03-10#get-page-views
+https://celerium.github.io/Celerium.GitHub/site/Metrics/Get-GitHubRepositoryViews.html]()
 {% endraw %}

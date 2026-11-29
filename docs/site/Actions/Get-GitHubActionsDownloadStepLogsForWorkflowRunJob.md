@@ -247,4 +247,6 @@ Category: actions / workflow-jobs
 
 - [](https://docs.github.com/rest/actions/workflow-jobs?apiVersion=2026-03-10#download-step-logs-for-a-workflow-run-job
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsDownloadStepLogsForWorkflowRunJob.html)
+- [https://docs.github.com/rest/actions/workflow-jobs?apiVersion=2026-03-10#download-step-logs-for-a-workflow-run-job
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsDownloadStepLogsForWorkflowRunJob.html]()
 {% endraw %}

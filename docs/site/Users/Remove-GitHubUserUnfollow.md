@@ -175,4 +175,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/followers?apiVersion=2026-03-10#unfollow-a-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Remove-GitHubUserUnfollow.html)
+- [https://docs.github.com/rest/users/followers?apiVersion=2026-03-10#unfollow-a-user
+https://celerium.github.io/Celerium.GitHub/site/Users/Remove-GitHubUserUnfollow.html]()
 {% endraw %}

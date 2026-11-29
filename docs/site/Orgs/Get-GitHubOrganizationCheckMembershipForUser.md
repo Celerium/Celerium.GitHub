@@ -186,4 +186,6 @@ Boolean endpoint: returns $true for a 204 response & $false for a 404 response
 
 - [](https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#check-organization-membership-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationCheckMembershipForUser.html)
+- [https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#check-organization-membership-for-a-user
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationCheckMembershipForUser.html]()
 {% endraw %}

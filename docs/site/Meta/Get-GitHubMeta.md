@@ -113,4 +113,6 @@ Category: meta / meta
 
 - [](https://docs.github.com/rest/meta/meta?apiVersion=2026-03-10#get-apiname-meta-information
 https://celerium.github.io/Celerium.GitHub/site/Meta/Get-GitHubMeta.html)
+- [https://docs.github.com/rest/meta/meta?apiVersion=2026-03-10#get-apiname-meta-information
+https://celerium.github.io/Celerium.GitHub/site/Meta/Get-GitHubMeta.html]()
 {% endraw %}

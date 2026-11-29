@@ -156,4 +156,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/activity/watching?apiVersion=2026-03-10#get-a-repository-subscription
 https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityRepoSubscription.html)
+- [https://docs.github.com/rest/activity/watching?apiVersion=2026-03-10#get-a-repository-subscription
+https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityRepoSubscription.html]()
 {% endraw %}

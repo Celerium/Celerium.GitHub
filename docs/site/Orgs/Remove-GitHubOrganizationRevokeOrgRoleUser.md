@@ -231,4 +231,6 @@ Category: orgs / organization-roles
 
 - [](https://docs.github.com/rest/orgs/organization-roles?apiVersion=2026-03-10#remove-an-organization-role-from-a-user
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationRevokeOrgRoleUser.html)
+- [https://docs.github.com/rest/orgs/organization-roles?apiVersion=2026-03-10#remove-an-organization-role-from-a-user
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationRevokeOrgRoleUser.html]()
 {% endraw %}

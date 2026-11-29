@@ -225,4 +225,6 @@ Category: code-scanning / code-scanning
 
 - [](https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#delete-a-codeql-database
 https://celerium.github.io/Celerium.GitHub/site/CodeScanning/Remove-GitHubCodeScanningCodeqlDatabase.html)
+- [https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#delete-a-codeql-database
+https://celerium.github.io/Celerium.GitHub/site/CodeScanning/Remove-GitHubCodeScanningCodeqlDatabase.html]()
 {% endraw %}

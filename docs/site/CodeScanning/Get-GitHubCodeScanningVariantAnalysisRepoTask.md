@@ -231,4 +231,6 @@ Category: code-scanning / code-scanning
 
 - [](https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#get-the-analysis-status-of-a-repository-in-a-codeql-variant-analysis
 https://celerium.github.io/Celerium.GitHub/site/CodeScanning/Get-GitHubCodeScanningVariantAnalysisRepoTask.html)
+- [https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#get-the-analysis-status-of-a-repository-in-a-codeql-variant-analysis
+https://celerium.github.io/Celerium.GitHub/site/CodeScanning/Get-GitHubCodeScanningVariantAnalysisRepoTask.html]()
 {% endraw %}

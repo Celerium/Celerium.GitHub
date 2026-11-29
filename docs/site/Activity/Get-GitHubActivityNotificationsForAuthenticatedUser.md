@@ -308,4 +308,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/activity/notifications?apiVersion=2026-03-10#list-notifications-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityNotificationsForAuthenticatedUser.html)
+- [https://docs.github.com/rest/activity/notifications?apiVersion=2026-03-10#list-notifications-for-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityNotificationsForAuthenticatedUser.html]()
 {% endraw %}

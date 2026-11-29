@@ -164,4 +164,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/copilot/copilot-team-customizations?apiVersion=2026-03-10#get-copilot-customizations-for-a-team
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotTeamCustomizations.html)
+- [https://docs.github.com/rest/copilot/copilot-team-customizations?apiVersion=2026-03-10#get-copilot-customizations-for-a-team
+https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotTeamCustomizations.html]()
 {% endraw %}

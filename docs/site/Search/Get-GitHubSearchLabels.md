@@ -301,4 +301,6 @@ Category: search / search
 
 - [](https://docs.github.com/rest/search/search?apiVersion=2026-03-10#search-labels
 https://celerium.github.io/Celerium.GitHub/site/Search/Get-GitHubSearchLabels.html)
+- [https://docs.github.com/rest/search/search?apiVersion=2026-03-10#search-labels
+https://celerium.github.io/Celerium.GitHub/site/Search/Get-GitHubSearchLabels.html]()
 {% endraw %}

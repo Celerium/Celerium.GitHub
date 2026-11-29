@@ -228,4 +228,6 @@ Category: branches / branch-protection
 
 - [](https://docs.github.com/rest/branches/branch-protection?apiVersion=2026-03-10#set-admin-branch-protection
 https://celerium.github.io/Celerium.GitHub/site/Branches/New-GitHubRepositorySetAdminBranchProtection.html)
+- [https://docs.github.com/rest/branches/branch-protection?apiVersion=2026-03-10#set-admin-branch-protection
+https://celerium.github.io/Celerium.GitHub/site/Branches/New-GitHubRepositorySetAdminBranchProtection.html]()
 {% endraw %}

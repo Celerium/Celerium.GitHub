@@ -187,4 +187,6 @@ Category: git / blobs
 
 - [](https://docs.github.com/rest/git/blobs?apiVersion=2026-03-10#get-a-blob
 https://celerium.github.io/Celerium.GitHub/site/Git/Get-GitHubGitBlob.html)
+- [https://docs.github.com/rest/git/blobs?apiVersion=2026-03-10#get-a-blob
+https://celerium.github.io/Celerium.GitHub/site/Git/Get-GitHubGitBlob.html]()
 {% endraw %}

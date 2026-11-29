@@ -233,4 +233,6 @@ Category: pulls / stacks
 
 - [](https://docs.github.com/rest/pulls/stacks?apiVersion=2026-03-10#remove-pull-requests-from-a-pull-request-stack
 https://celerium.github.io/Celerium.GitHub/site/Pulls/New-GitHubPullRequestStackUnstack.html)
+- [https://docs.github.com/rest/pulls/stacks?apiVersion=2026-03-10#remove-pull-requests-from-a-pull-request-stack
+https://celerium.github.io/Celerium.GitHub/site/Pulls/New-GitHubPullRequestStackUnstack.html]()
 {% endraw %}
