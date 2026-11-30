@@ -6,6 +6,10 @@ A new entry is added automatically by the `Changelog` GitHub workflow when a rel
 
 <!-- releases -->
 
+## [1.0.1](https://github.com/Celerium/Celerium.GitHub/releases/tag/1.0.1) - 2026-11-30
+
+**Full Changelog**: https://github.com/Celerium/Celerium.GitHub/compare/1.0.0...1.0.1
+
 ## [1.0.0](https://github.com/Celerium/Celerium.GitHub/releases/tag/1.0.0) - 2026-11-29
 
 **Full Changelog**: https://github.com/Celerium/Celerium.GitHub/commits/1.0.0
