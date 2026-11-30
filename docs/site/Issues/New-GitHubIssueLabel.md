@@ -314,6 +314,4 @@ Category: issues / labels
 
 - [](https://docs.github.com/rest/issues/labels?apiVersion=2026-03-10#create-a-label
 https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueLabel.html)
-- [https://docs.github.com/rest/issues/labels?apiVersion=2026-03-10#create-a-label
-https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueLabel.html]()
 {% endraw %}

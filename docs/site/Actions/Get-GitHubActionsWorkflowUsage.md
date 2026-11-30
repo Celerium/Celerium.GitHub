@@ -201,6 +201,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/actions/workflows?apiVersion=2026-03-10#get-workflow-usage
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsWorkflowUsage.html)
-- [https://docs.github.com/rest/actions/workflows?apiVersion=2026-03-10#get-workflow-usage
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsWorkflowUsage.html]()
 {% endraw %}

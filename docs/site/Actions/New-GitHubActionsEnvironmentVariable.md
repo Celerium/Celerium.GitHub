@@ -324,6 +324,4 @@ Category: actions / variables
 
 - [](https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#create-an-environment-variable
 https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsEnvironmentVariable.html)
-- [https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#create-an-environment-variable
-https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsEnvironmentVariable.html]()
 {% endraw %}

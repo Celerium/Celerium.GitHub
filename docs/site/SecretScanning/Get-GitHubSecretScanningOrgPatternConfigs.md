@@ -133,6 +133,4 @@ Category: secret-scanning / push-protection
 
 - [](https://docs.github.com/rest/secret-scanning/push-protection?apiVersion=2026-03-10#list-organization-pattern-configurations
 https://celerium.github.io/Celerium.GitHub/site/SecretScanning/Get-GitHubSecretScanningOrgPatternConfigs.html)
-- [https://docs.github.com/rest/secret-scanning/push-protection?apiVersion=2026-03-10#list-organization-pattern-configurations
-https://celerium.github.io/Celerium.GitHub/site/SecretScanning/Get-GitHubSecretScanningOrgPatternConfigs.html]()
 {% endraw %}

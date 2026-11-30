@@ -177,6 +177,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/apps/webhooks?apiVersion=2026-03-10#redeliver-a-delivery-for-an-app-webhook
 https://celerium.github.io/Celerium.GitHub/site/Apps/New-GitHubAppRedeliverWebhookDelivery.html)
-- [https://docs.github.com/rest/apps/webhooks?apiVersion=2026-03-10#redeliver-a-delivery-for-an-app-webhook
-https://celerium.github.io/Celerium.GitHub/site/Apps/New-GitHubAppRedeliverWebhookDelivery.html]()
 {% endraw %}

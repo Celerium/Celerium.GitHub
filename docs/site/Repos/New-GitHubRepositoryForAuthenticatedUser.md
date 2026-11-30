@@ -756,6 +756,4 @@ Category: repos / repos
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#create-a-repository-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Repos/New-GitHubRepositoryForAuthenticatedUser.html)
-- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#create-a-repository-for-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Repos/New-GitHubRepositoryForAuthenticatedUser.html]()
 {% endraw %}

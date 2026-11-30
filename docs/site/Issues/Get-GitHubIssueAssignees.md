@@ -238,6 +238,4 @@ Category: issues / assignees
 
 - [](https://docs.github.com/rest/issues/assignees?apiVersion=2026-03-10#list-assignees
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueAssignees.html)
-- [https://docs.github.com/rest/issues/assignees?apiVersion=2026-03-10#list-assignees
-https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueAssignees.html]()
 {% endraw %}

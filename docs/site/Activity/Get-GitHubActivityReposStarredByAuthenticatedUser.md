@@ -250,6 +250,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/activity/starring?apiVersion=2026-03-10#list-repositories-starred-by-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityReposStarredByAuthenticatedUser.html)
-- [https://docs.github.com/rest/activity/starring?apiVersion=2026-03-10#list-repositories-starred-by-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityReposStarredByAuthenticatedUser.html]()
 {% endraw %}

@@ -157,6 +157,4 @@ Category: repos / autolinks
 
 - [](https://docs.github.com/rest/repos/autolinks?apiVersion=2026-03-10#get-all-autolinks-of-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryAutolinks.html)
-- [https://docs.github.com/rest/repos/autolinks?apiVersion=2026-03-10#get-all-autolinks-of-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryAutolinks.html]()
 {% endraw %}

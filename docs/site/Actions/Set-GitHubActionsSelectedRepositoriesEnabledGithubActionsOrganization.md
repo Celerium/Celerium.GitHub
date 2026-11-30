@@ -248,6 +248,4 @@ Category: actions / permissions
 
 - [](https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#set-selected-repositories-enabled-for-github-actions-in-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsSelectedRepositoriesEnabledGithubActionsOrganization.html)
-- [https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#set-selected-repositories-enabled-for-github-actions-in-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsSelectedRepositoriesEnabledGithubActionsOrganization.html]()
 {% endraw %}

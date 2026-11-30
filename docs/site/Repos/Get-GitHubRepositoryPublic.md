@@ -132,6 +132,4 @@ Category: repos / repos
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#list-public-repositories
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryPublic.html)
-- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#list-public-repositories
-https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryPublic.html]()
 {% endraw %}

@@ -282,6 +282,4 @@ Category: actions / workflow-runs
 
 - [](https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#re-run-failed-jobs-from-a-workflow-run
 https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsReRunWorkflowFailedJobs.html)
-- [https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#re-run-failed-jobs-from-a-workflow-run
-https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsReRunWorkflowFailedJobs.html]()
 {% endraw %}

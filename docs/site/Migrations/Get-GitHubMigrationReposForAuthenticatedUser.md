@@ -214,6 +214,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/migrations/users?apiVersion=2026-03-10#list-repositories-for-a-user-migration
 https://celerium.github.io/Celerium.GitHub/site/Migrations/Get-GitHubMigrationReposForAuthenticatedUser.html)
-- [https://docs.github.com/rest/migrations/users?apiVersion=2026-03-10#list-repositories-for-a-user-migration
-https://celerium.github.io/Celerium.GitHub/site/Migrations/Get-GitHubMigrationReposForAuthenticatedUser.html]()
 {% endraw %}

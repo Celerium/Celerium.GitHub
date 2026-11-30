@@ -242,6 +242,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/code-security/configurations?apiVersion=2026-03-10#get-code-security-configurations-for-an-enterprise
 https://celerium.github.io/Celerium.GitHub/site/CodeSecurity/Get-GitHubCodeSecurityConfigurationsForEnterprise.html)
-- [https://docs.github.com/rest/code-security/configurations?apiVersion=2026-03-10#get-code-security-configurations-for-an-enterprise
-https://celerium.github.io/Celerium.GitHub/site/CodeSecurity/Get-GitHubCodeSecurityConfigurationsForEnterprise.html]()
 {% endraw %}

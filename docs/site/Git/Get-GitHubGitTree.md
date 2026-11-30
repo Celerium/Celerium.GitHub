@@ -209,6 +209,4 @@ Category: git / trees
 
 - [](https://docs.github.com/rest/git/trees?apiVersion=2026-03-10#get-a-tree
 https://celerium.github.io/Celerium.GitHub/site/Git/Get-GitHubGitTree.html)
-- [https://docs.github.com/rest/git/trees?apiVersion=2026-03-10#get-a-tree
-https://celerium.github.io/Celerium.GitHub/site/Git/Get-GitHubGitTree.html]()
 {% endraw %}

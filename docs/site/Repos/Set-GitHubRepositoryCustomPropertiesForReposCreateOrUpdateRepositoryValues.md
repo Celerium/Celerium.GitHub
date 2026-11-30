@@ -269,6 +269,4 @@ Category: repos / custom-properties
 
 - [](https://docs.github.com/rest/repos/custom-properties?apiVersion=2026-03-10#create-or-update-custom-property-values-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Repos/Set-GitHubRepositoryCustomPropertiesForReposCreateOrUpdateRepositoryValues.html)
-- [https://docs.github.com/rest/repos/custom-properties?apiVersion=2026-03-10#create-or-update-custom-property-values-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Repos/Set-GitHubRepositoryCustomPropertiesForReposCreateOrUpdateRepositoryValues.html]()
 {% endraw %}

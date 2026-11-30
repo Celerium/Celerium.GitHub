@@ -161,6 +161,4 @@ Category: actions / permissions
 
 - [](https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#get-artifact-and-log-retention-settings-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsArtifactAndLogRetentionSettingsRepository.html)
-- [https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#get-artifact-and-log-retention-settings-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsArtifactAndLogRetentionSettingsRepository.html]()
 {% endraw %}

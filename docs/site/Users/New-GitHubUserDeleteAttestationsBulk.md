@@ -251,6 +251,4 @@ Category: users / attestations
 
 - [](https://docs.github.com/rest/users/attestations?apiVersion=2026-03-10#delete-attestations-in-bulk
 https://celerium.github.io/Celerium.GitHub/site/Users/New-GitHubUserDeleteAttestationsBulk.html)
-- [https://docs.github.com/rest/users/attestations?apiVersion=2026-03-10#delete-attestations-in-bulk
-https://celerium.github.io/Celerium.GitHub/site/Users/New-GitHubUserDeleteAttestationsBulk.html]()
 {% endraw %}

@@ -300,6 +300,4 @@ Category: pulls / stacks
 
 - [](https://docs.github.com/rest/pulls/stacks?apiVersion=2026-03-10#add-pull-requests-to-a-pull-request-stack
 https://celerium.github.io/Celerium.GitHub/site/Pulls/New-GitHubPullRequestStackAdd.html)
-- [https://docs.github.com/rest/pulls/stacks?apiVersion=2026-03-10#add-pull-requests-to-a-pull-request-stack
-https://celerium.github.io/Celerium.GitHub/site/Pulls/New-GitHubPullRequestStackAdd.html]()
 {% endraw %}

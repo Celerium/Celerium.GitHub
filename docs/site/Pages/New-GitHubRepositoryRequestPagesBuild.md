@@ -205,6 +205,4 @@ Category: pages / pages
 
 - [](https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#request-a-apiname-pages-build
 https://celerium.github.io/Celerium.GitHub/site/Pages/New-GitHubRepositoryRequestPagesBuild.html)
-- [https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#request-a-apiname-pages-build
-https://celerium.github.io/Celerium.GitHub/site/Pages/New-GitHubRepositoryRequestPagesBuild.html]()
 {% endraw %}

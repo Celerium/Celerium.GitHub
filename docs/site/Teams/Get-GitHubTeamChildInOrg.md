@@ -239,6 +239,4 @@ Category: teams / teams
 
 - [](https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#list-child-teams
 https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamChildInOrg.html)
-- [https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#list-child-teams
-https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamChildInOrg.html]()
 {% endraw %}

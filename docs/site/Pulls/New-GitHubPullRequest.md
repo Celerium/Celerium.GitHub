@@ -458,6 +458,4 @@ Category: pulls / pulls
 
 - [](https://docs.github.com/rest/pulls/pulls?apiVersion=2026-03-10#create-a-pull-request
 https://celerium.github.io/Celerium.GitHub/site/Pulls/New-GitHubPullRequest.html)
-- [https://docs.github.com/rest/pulls/pulls?apiVersion=2026-03-10#create-a-pull-request
-https://celerium.github.io/Celerium.GitHub/site/Pulls/New-GitHubPullRequest.html]()
 {% endraw %}

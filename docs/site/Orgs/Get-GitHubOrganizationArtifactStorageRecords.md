@@ -158,6 +158,4 @@ Category: orgs / artifact-metadata
 
 - [](https://docs.github.com/rest/orgs/artifact-metadata?apiVersion=2026-03-10#list-artifact-storage-records
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationArtifactStorageRecords.html)
-- [https://docs.github.com/rest/orgs/artifact-metadata?apiVersion=2026-03-10#list-artifact-storage-records
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationArtifactStorageRecords.html]()
 {% endraw %}

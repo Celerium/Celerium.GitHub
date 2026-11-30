@@ -103,6 +103,4 @@ Category: meta / meta
 
 - [](https://docs.github.com/rest/meta/meta?apiVersion=2026-03-10#get-the-zen-of-github
 https://celerium.github.io/Celerium.GitHub/site/Meta/Get-GitHubMetaZen.html)
-- [https://docs.github.com/rest/meta/meta?apiVersion=2026-03-10#get-the-zen-of-github
-https://celerium.github.io/Celerium.GitHub/site/Meta/Get-GitHubMetaZen.html]()
 {% endraw %}

@@ -361,6 +361,4 @@ Category: repos / repos
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#create-a-repository-using-a-template
 https://celerium.github.io/Celerium.GitHub/site/Repos/New-GitHubRepositoryUsingTemplate.html)
-- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#create-a-repository-using-a-template
-https://celerium.github.io/Celerium.GitHub/site/Repos/New-GitHubRepositoryUsingTemplate.html]()
 {% endraw %}

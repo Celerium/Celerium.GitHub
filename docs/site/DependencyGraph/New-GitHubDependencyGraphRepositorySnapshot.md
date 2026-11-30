@@ -461,6 +461,4 @@ Category: dependency-graph / dependency-submission
 
 - [](https://docs.github.com/rest/dependency-graph/dependency-submission?apiVersion=2026-03-10#create-a-snapshot-of-dependencies-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/DependencyGraph/New-GitHubDependencyGraphRepositorySnapshot.html)
-- [https://docs.github.com/rest/dependency-graph/dependency-submission?apiVersion=2026-03-10#create-a-snapshot-of-dependencies-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/DependencyGraph/New-GitHubDependencyGraphRepositorySnapshot.html]()
 {% endraw %}

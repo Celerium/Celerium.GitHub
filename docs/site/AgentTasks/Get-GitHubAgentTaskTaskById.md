@@ -146,6 +146,4 @@ Category: agent-tasks / agent-tasks
 
 - [](https://docs.github.com/rest/agent-tasks/agent-tasks?apiVersion=2026-03-10#get-a-task-by-id
 https://celerium.github.io/Celerium.GitHub/site/AgentTasks/Get-GitHubAgentTaskTaskById.html)
-- [https://docs.github.com/rest/agent-tasks/agent-tasks?apiVersion=2026-03-10#get-a-task-by-id
-https://celerium.github.io/Celerium.GitHub/site/AgentTasks/Get-GitHubAgentTaskTaskById.html]()
 {% endraw %}

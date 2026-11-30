@@ -229,6 +229,4 @@ Category: repos / autolinks
 
 - [](https://docs.github.com/rest/repos/autolinks?apiVersion=2026-03-10#delete-an-autolink-reference-from-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Repos/Remove-GitHubRepositoryAutolink.html)
-- [https://docs.github.com/rest/repos/autolinks?apiVersion=2026-03-10#delete-an-autolink-reference-from-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Repos/Remove-GitHubRepositoryAutolink.html]()
 {% endraw %}

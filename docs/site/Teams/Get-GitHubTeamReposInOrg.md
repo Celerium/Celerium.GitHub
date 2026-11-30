@@ -241,6 +241,4 @@ Category: teams / teams
 
 - [](https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#list-team-repositories
 https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamReposInOrg.html)
-- [https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#list-team-repositories
-https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamReposInOrg.html]()
 {% endraw %}

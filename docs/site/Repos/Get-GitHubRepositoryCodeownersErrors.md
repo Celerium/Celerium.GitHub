@@ -185,6 +185,4 @@ Category: repos / repos
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#list-codeowners-errors
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryCodeownersErrors.html)
-- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#list-codeowners-errors
-https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryCodeownersErrors.html]()
 {% endraw %}

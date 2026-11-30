@@ -305,6 +305,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/issue-fields?apiVersion=2026-03-10#update-an-issue-field
 https://celerium.github.io/Celerium.GitHub/site/Users/Set-GitHubUserIssueFieldForAuthenticatedUser.html)
-- [https://docs.github.com/rest/users/issue-fields?apiVersion=2026-03-10#update-an-issue-field
-https://celerium.github.io/Celerium.GitHub/site/Users/Set-GitHubUserIssueFieldForAuthenticatedUser.html]()
 {% endraw %}

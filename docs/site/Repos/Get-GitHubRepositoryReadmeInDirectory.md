@@ -211,6 +211,4 @@ Category: repos / contents
 
 - [](https://docs.github.com/rest/repos/contents?apiVersion=2026-03-10#get-a-repository-readme-for-a-directory
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryReadmeInDirectory.html)
-- [https://docs.github.com/rest/repos/contents?apiVersion=2026-03-10#get-a-repository-readme-for-a-directory
-https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryReadmeInDirectory.html]()
 {% endraw %}

@@ -187,6 +187,4 @@ Category: checks / runs
 
 - [](https://docs.github.com/rest/checks/runs?apiVersion=2026-03-10#get-a-check-run
 https://celerium.github.io/Celerium.GitHub/site/Checks/Get-GitHubCheck.html)
-- [https://docs.github.com/rest/checks/runs?apiVersion=2026-03-10#get-a-check-run
-https://celerium.github.io/Celerium.GitHub/site/Checks/Get-GitHubCheck.html]()
 {% endraw %}

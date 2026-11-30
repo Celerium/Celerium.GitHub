@@ -238,6 +238,4 @@ Category: issues / labels
 
 - [](https://docs.github.com/rest/issues/labels?apiVersion=2026-03-10#list-labels-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueLabelsForRepo.html)
-- [https://docs.github.com/rest/issues/labels?apiVersion=2026-03-10#list-labels-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueLabelsForRepo.html]()
 {% endraw %}

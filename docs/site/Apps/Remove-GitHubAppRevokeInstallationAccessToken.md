@@ -151,6 +151,4 @@ Category: apps / installations
 
 - [](https://docs.github.com/rest/apps/installations?apiVersion=2026-03-10#revoke-an-installation-access-token
 https://celerium.github.io/Celerium.GitHub/site/Apps/Remove-GitHubAppRevokeInstallationAccessToken.html)
-- [https://docs.github.com/rest/apps/installations?apiVersion=2026-03-10#revoke-an-installation-access-token
-https://celerium.github.io/Celerium.GitHub/site/Apps/Remove-GitHubAppRevokeInstallationAccessToken.html]()
 {% endraw %}

@@ -274,6 +274,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/apps/marketplace?apiVersion=2026-03-10#list-accounts-for-a-plan
 https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppAccountsForPlan.html)
-- [https://docs.github.com/rest/apps/marketplace?apiVersion=2026-03-10#list-accounts-for-a-plan
-https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppAccountsForPlan.html]()
 {% endraw %}

@@ -133,6 +133,4 @@ Boolean endpoint: returns $true for a 204 response & $false for a 404 response
 
 - [](https://docs.github.com/rest/users/blocking?apiVersion=2026-03-10#check-if-a-user-is-blocked-by-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserCheckBlocked.html)
-- [https://docs.github.com/rest/users/blocking?apiVersion=2026-03-10#check-if-a-user-is-blocked-by-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserCheckBlocked.html]()
 {% endraw %}

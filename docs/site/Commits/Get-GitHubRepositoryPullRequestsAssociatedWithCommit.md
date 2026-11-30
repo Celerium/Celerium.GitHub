@@ -264,6 +264,4 @@ Category: commits / commits
 
 - [](https://docs.github.com/rest/commits/commits?apiVersion=2026-03-10#list-pull-requests-associated-with-a-commit
 https://celerium.github.io/Celerium.GitHub/site/Commits/Get-GitHubRepositoryPullRequestsAssociatedWithCommit.html)
-- [https://docs.github.com/rest/commits/commits?apiVersion=2026-03-10#list-pull-requests-associated-with-a-commit
-https://celerium.github.io/Celerium.GitHub/site/Commits/Get-GitHubRepositoryPullRequestsAssociatedWithCommit.html]()
 {% endraw %}

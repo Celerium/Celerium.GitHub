@@ -301,6 +301,4 @@ Category: pulls / reviews
 
 - [](https://docs.github.com/rest/pulls/reviews?apiVersion=2026-03-10#list-comments-for-a-pull-request-review
 https://celerium.github.io/Celerium.GitHub/site/Pulls/Get-GitHubPullRequestCommentsForReview.html)
-- [https://docs.github.com/rest/pulls/reviews?apiVersion=2026-03-10#list-comments-for-a-pull-request-review
-https://celerium.github.io/Celerium.GitHub/site/Pulls/Get-GitHubPullRequestCommentsForReview.html]()
 {% endraw %}

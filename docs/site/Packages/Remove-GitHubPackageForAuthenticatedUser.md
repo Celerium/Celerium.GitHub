@@ -210,6 +210,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/packages/packages?apiVersion=2026-03-10#delete-a-package-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Packages/Remove-GitHubPackageForAuthenticatedUser.html)
-- [https://docs.github.com/rest/packages/packages?apiVersion=2026-03-10#delete-a-package-for-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Packages/Remove-GitHubPackageForAuthenticatedUser.html]()
 {% endraw %}

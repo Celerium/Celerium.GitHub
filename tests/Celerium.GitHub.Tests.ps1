@@ -118,7 +118,7 @@ Describe "Testing the [ $BuildTarget ] version of [ $ModuleName ] with [ $Pester
         }
 
         It "Manifest [ GUID ] has valid data" {
-            $Module.GUID.ToString() | Should -Be 'c12f2a20-3350-46d5-ae20-68db5d56dcf2'
+            $Module.GUID.ToString() | Should -Be 'c12e820a-225b-482d-962f-bc47f7717f90'
         }
 
         It "Manifest [ Author ] & [ CompanyName ] have valid data" {

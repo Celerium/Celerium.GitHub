@@ -517,6 +517,4 @@ Category: deployments / deployments
 
 - [](https://docs.github.com/rest/deployments/deployments?apiVersion=2026-03-10#create-a-deployment
 https://celerium.github.io/Celerium.GitHub/site/Deployments/New-GitHubRepositoryDeployment.html)
-- [https://docs.github.com/rest/deployments/deployments?apiVersion=2026-03-10#create-a-deployment
-https://celerium.github.io/Celerium.GitHub/site/Deployments/New-GitHubRepositoryDeployment.html]()
 {% endraw %}

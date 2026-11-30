@@ -257,6 +257,4 @@ Category: checks / suites
 
 - [](https://docs.github.com/rest/checks/suites?apiVersion=2026-03-10#update-repository-preferences-for-check-suites
 https://celerium.github.io/Celerium.GitHub/site/Checks/Set-GitHubCheckSuitesPreferences.html)
-- [https://docs.github.com/rest/checks/suites?apiVersion=2026-03-10#update-repository-preferences-for-check-suites
-https://celerium.github.io/Celerium.GitHub/site/Checks/Set-GitHubCheckSuitesPreferences.html]()
 {% endraw %}

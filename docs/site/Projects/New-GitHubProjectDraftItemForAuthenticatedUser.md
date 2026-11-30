@@ -292,6 +292,4 @@ Category: projects / drafts
 
 - [](https://docs.github.com/rest/projects/drafts?apiVersion=2026-03-10#create-draft-item-for-user-owned-project
 https://celerium.github.io/Celerium.GitHub/site/Projects/New-GitHubProjectDraftItemForAuthenticatedUser.html)
-- [https://docs.github.com/rest/projects/drafts?apiVersion=2026-03-10#create-draft-item-for-user-owned-project
-https://celerium.github.io/Celerium.GitHub/site/Projects/New-GitHubProjectDraftItemForAuthenticatedUser.html]()
 {% endraw %}

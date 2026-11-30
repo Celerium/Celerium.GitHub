@@ -213,6 +213,4 @@ Category: orgs / members
 
 - [](https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#list-organization-memberships-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationMembershipsForAuthenticatedUser.html)
-- [https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#list-organization-memberships-for-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationMembershipsForAuthenticatedUser.html]()
 {% endraw %}

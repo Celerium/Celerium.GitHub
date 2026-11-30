@@ -342,6 +342,4 @@ Category: issues / sub-issues
 
 - [](https://docs.github.com/rest/issues/sub-issues?apiVersion=2026-03-10#reprioritize-sub-issue
 https://celerium.github.io/Celerium.GitHub/site/Issues/Set-GitHubIssueReprioritizeSubIssue.html)
-- [https://docs.github.com/rest/issues/sub-issues?apiVersion=2026-03-10#reprioritize-sub-issue
-https://celerium.github.io/Celerium.GitHub/site/Issues/Set-GitHubIssueReprioritizeSubIssue.html]()
 {% endraw %}

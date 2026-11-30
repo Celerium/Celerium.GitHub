@@ -216,6 +216,4 @@ Category: users / followers
 
 - [](https://docs.github.com/rest/users/followers?apiVersion=2026-03-10#list-followers-of-a-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserFollowersForUser.html)
-- [https://docs.github.com/rest/users/followers?apiVersion=2026-03-10#list-followers-of-a-user
-https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserFollowersForUser.html]()
 {% endraw %}

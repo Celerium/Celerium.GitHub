@@ -189,6 +189,4 @@ Deprecated: this endpoint is deprecated by GitHub
 
 - [](https://docs.github.com/rest/migrations/source-imports?apiVersion=2026-03-10#get-commit-authors
 https://celerium.github.io/Celerium.GitHub/site/Migrations/Get-GitHubMigrationCommitAuthors.html)
-- [https://docs.github.com/rest/migrations/source-imports?apiVersion=2026-03-10#get-commit-authors
-https://celerium.github.io/Celerium.GitHub/site/Migrations/Get-GitHubMigrationCommitAuthors.html]()
 {% endraw %}

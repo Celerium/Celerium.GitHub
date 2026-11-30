@@ -267,6 +267,4 @@ Category: deployments / branch-policies
 
 - [](https://docs.github.com/rest/deployments/branch-policies?apiVersion=2026-03-10#list-deployment-branch-policies
 https://celerium.github.io/Celerium.GitHub/site/Deployments/Get-GitHubRepositoryDeploymentBranchPolicies.html)
-- [https://docs.github.com/rest/deployments/branch-policies?apiVersion=2026-03-10#list-deployment-branch-policies
-https://celerium.github.io/Celerium.GitHub/site/Deployments/Get-GitHubRepositoryDeploymentBranchPolicies.html]()
 {% endraw %}

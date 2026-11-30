@@ -280,6 +280,4 @@ Category: branches / branch-protection
 
 - [](https://docs.github.com/rest/branches/branch-protection?apiVersion=2026-03-10#add-team-access-restrictions
 https://celerium.github.io/Celerium.GitHub/site/Branches/New-GitHubRepositoryAddTeamAccessRestrictions.html)
-- [https://docs.github.com/rest/branches/branch-protection?apiVersion=2026-03-10#add-team-access-restrictions
-https://celerium.github.io/Celerium.GitHub/site/Branches/New-GitHubRepositoryAddTeamAccessRestrictions.html]()
 {% endraw %}

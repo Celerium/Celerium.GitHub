@@ -318,6 +318,4 @@ Category: repos / attestations
 
 - [](https://docs.github.com/rest/repos/attestations?apiVersion=2026-03-10#list-attestations
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryAttestations.html)
-- [https://docs.github.com/rest/repos/attestations?apiVersion=2026-03-10#list-attestations
-https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryAttestations.html]()
 {% endraw %}

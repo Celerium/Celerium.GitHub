@@ -282,6 +282,4 @@ Deprecated: this endpoint is deprecated by GitHub
 
 - [](https://docs.github.com/rest/migrations/source-imports?apiVersion=2026-03-10#update-git-lfs-preference
 https://celerium.github.io/Celerium.GitHub/site/Migrations/Set-GitHubMigrationLfsPreference.html)
-- [https://docs.github.com/rest/migrations/source-imports?apiVersion=2026-03-10#update-git-lfs-preference
-https://celerium.github.io/Celerium.GitHub/site/Migrations/Set-GitHubMigrationLfsPreference.html]()
 {% endraw %}

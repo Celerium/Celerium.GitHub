@@ -296,6 +296,4 @@ Category: orgs / personal-access-tokens
 
 - [](https://docs.github.com/rest/orgs/personal-access-tokens?apiVersion=2026-03-10#review-a-request-to-access-organization-resources-with-a-fine-grained-personal-access-token
 https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationReviewPatGrantRequest.html)
-- [https://docs.github.com/rest/orgs/personal-access-tokens?apiVersion=2026-03-10#review-a-request-to-access-organization-resources-with-a-fine-grained-personal-access-token
-https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationReviewPatGrantRequest.html]()
 {% endraw %}

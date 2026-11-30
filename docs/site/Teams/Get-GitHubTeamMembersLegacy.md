@@ -248,6 +248,4 @@ Deprecated: this endpoint is deprecated by GitHub
 
 - [](https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#list-team-members-legacy
 https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamMembersLegacy.html)
-- [https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#list-team-members-legacy
-https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamMembersLegacy.html]()
 {% endraw %}

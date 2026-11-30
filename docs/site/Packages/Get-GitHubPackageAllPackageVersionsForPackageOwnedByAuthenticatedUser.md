@@ -275,6 +275,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/packages/packages?apiVersion=2026-03-10#list-package-versions-for-a-package-owned-by-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Packages/Get-GitHubPackageAllPackageVersionsForPackageOwnedByAuthenticatedUser.html)
-- [https://docs.github.com/rest/packages/packages?apiVersion=2026-03-10#list-package-versions-for-a-package-owned-by-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Packages/Get-GitHubPackageAllPackageVersionsForPackageOwnedByAuthenticatedUser.html]()
 {% endraw %}

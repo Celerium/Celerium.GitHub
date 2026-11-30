@@ -237,6 +237,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/packages/packages?apiVersion=2026-03-10#restore-a-package-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Packages/New-GitHubPackageRestorePackageForAuthenticatedUser.html)
-- [https://docs.github.com/rest/packages/packages?apiVersion=2026-03-10#restore-a-package-for-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Packages/New-GitHubPackageRestorePackageForAuthenticatedUser.html]()
 {% endraw %}

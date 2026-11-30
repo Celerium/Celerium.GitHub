@@ -156,6 +156,4 @@ Category: repos / repos
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#list-repository-languages
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryLanguages.html)
-- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#list-repository-languages
-https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryLanguages.html]()
 {% endraw %}

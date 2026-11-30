@@ -230,6 +230,4 @@ Category: actions / self-hosted-runner-groups
 
 - [](https://docs.github.com/rest/actions/self-hosted-runner-groups?apiVersion=2026-03-10#remove-repository-access-to-a-self-hosted-runner-group-in-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsRepoAccessToSelfHostedRunnerGroupInOrg.html)
-- [https://docs.github.com/rest/actions/self-hosted-runner-groups?apiVersion=2026-03-10#remove-repository-access-to-a-self-hosted-runner-group-in-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsRepoAccessToSelfHostedRunnerGroupInOrg.html]()
 {% endraw %}

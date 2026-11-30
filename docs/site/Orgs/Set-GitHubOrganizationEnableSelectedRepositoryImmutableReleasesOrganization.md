@@ -206,6 +206,4 @@ Category: orgs / orgs
 
 - [](https://docs.github.com/rest/orgs/orgs?apiVersion=2026-03-10#enable-a-selected-repository-for-immutable-releases-in-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Set-GitHubOrganizationEnableSelectedRepositoryImmutableReleasesOrganization.html)
-- [https://docs.github.com/rest/orgs/orgs?apiVersion=2026-03-10#enable-a-selected-repository-for-immutable-releases-in-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Set-GitHubOrganizationEnableSelectedRepositoryImmutableReleasesOrganization.html]()
 {% endraw %}

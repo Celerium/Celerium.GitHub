@@ -321,6 +321,4 @@ Category: orgs / webhooks
 
 - [](https://docs.github.com/rest/orgs/webhooks?apiVersion=2026-03-10#create-an-organization-webhook
 https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationWebhook.html)
-- [https://docs.github.com/rest/orgs/webhooks?apiVersion=2026-03-10#create-an-organization-webhook
-https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationWebhook.html]()
 {% endraw %}

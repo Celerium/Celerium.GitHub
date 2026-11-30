@@ -155,6 +155,4 @@ Category: metrics / traffic
 
 - [](https://docs.github.com/rest/metrics/traffic?apiVersion=2026-03-10#get-top-referral-sources
 https://celerium.github.io/Celerium.GitHub/site/Metrics/Get-GitHubRepositoryTopReferrers.html)
-- [https://docs.github.com/rest/metrics/traffic?apiVersion=2026-03-10#get-top-referral-sources
-https://celerium.github.io/Celerium.GitHub/site/Metrics/Get-GitHubRepositoryTopReferrers.html]()
 {% endraw %}

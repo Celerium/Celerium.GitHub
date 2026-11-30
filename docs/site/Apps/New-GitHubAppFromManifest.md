@@ -176,6 +176,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/apps/apps?apiVersion=2026-03-10#create-a-github-app-from-a-manifest
 https://celerium.github.io/Celerium.GitHub/site/Apps/New-GitHubAppFromManifest.html)
-- [https://docs.github.com/rest/apps/apps?apiVersion=2026-03-10#create-a-github-app-from-a-manifest
-https://celerium.github.io/Celerium.GitHub/site/Apps/New-GitHubAppFromManifest.html]()
 {% endraw %}

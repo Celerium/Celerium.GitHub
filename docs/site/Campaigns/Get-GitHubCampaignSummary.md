@@ -162,6 +162,4 @@ Category: campaigns / campaigns
 
 - [](https://docs.github.com/rest/campaigns/campaigns?apiVersion=2026-03-10#get-a-campaign-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Campaigns/Get-GitHubCampaignSummary.html)
-- [https://docs.github.com/rest/campaigns/campaigns?apiVersion=2026-03-10#get-a-campaign-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Campaigns/Get-GitHubCampaignSummary.html]()
 {% endraw %}

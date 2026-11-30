@@ -288,6 +288,4 @@ Category: issues / timeline
 
 - [](https://docs.github.com/rest/issues/timeline?apiVersion=2026-03-10#list-timeline-events-for-an-issue
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueEventsForTimeline.html)
-- [https://docs.github.com/rest/issues/timeline?apiVersion=2026-03-10#list-timeline-events-for-an-issue
-https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueEventsForTimeline.html]()
 {% endraw %}

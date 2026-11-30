@@ -242,6 +242,4 @@ Category: deployments / environments
 
 - [](https://docs.github.com/rest/deployments/environments?apiVersion=2026-03-10#list-environments
 https://celerium.github.io/Celerium.GitHub/site/Deployments/Get-GitHubRepositoryAllEnvironments.html)
-- [https://docs.github.com/rest/deployments/environments?apiVersion=2026-03-10#list-environments
-https://celerium.github.io/Celerium.GitHub/site/Deployments/Get-GitHubRepositoryAllEnvironments.html]()
 {% endraw %}

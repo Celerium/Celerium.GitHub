@@ -380,6 +380,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#list-repositories-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryForAuthenticatedUser.html)
-- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#list-repositories-for-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryForAuthenticatedUser.html]()
 {% endraw %}

@@ -131,6 +131,4 @@ Category: actions / hosted-runners
 
 - [](https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#get-limits-on-github-hosted-runners-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsHostedRunnersLimitsForOrg.html)
-- [https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#get-limits-on-github-hosted-runners-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsHostedRunnersLimitsForOrg.html]()
 {% endraw %}

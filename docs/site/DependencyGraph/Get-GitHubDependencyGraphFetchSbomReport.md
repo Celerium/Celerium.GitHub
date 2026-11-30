@@ -212,6 +212,4 @@ Category: dependency-graph / sboms
 
 - [](https://docs.github.com/rest/dependency-graph/sboms?apiVersion=2026-03-10#fetch-a-software-bill-of-materials-sbom-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/DependencyGraph/Get-GitHubDependencyGraphFetchSbomReport.html)
-- [https://docs.github.com/rest/dependency-graph/sboms?apiVersion=2026-03-10#fetch-a-software-bill-of-materials-sbom-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/DependencyGraph/Get-GitHubDependencyGraphFetchSbomReport.html]()
 {% endraw %}

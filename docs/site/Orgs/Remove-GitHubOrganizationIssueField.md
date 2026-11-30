@@ -209,6 +209,4 @@ Category: orgs / issue-fields
 
 - [](https://docs.github.com/rest/orgs/issue-fields?apiVersion=2026-03-10#delete-issue-field-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationIssueField.html)
-- [https://docs.github.com/rest/orgs/issue-fields?apiVersion=2026-03-10#delete-issue-field-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationIssueField.html]()
 {% endraw %}

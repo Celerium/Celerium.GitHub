@@ -134,6 +134,4 @@ Category: rate-limit / rate-limit
 
 - [](https://docs.github.com/rest/rate-limit/rate-limit?apiVersion=2026-03-10#get-rate-limit-status-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/RateLimit/Get-GitHubRateLimit.html)
-- [https://docs.github.com/rest/rate-limit/rate-limit?apiVersion=2026-03-10#get-rate-limit-status-for-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/RateLimit/Get-GitHubRateLimit.html]()
 {% endraw %}

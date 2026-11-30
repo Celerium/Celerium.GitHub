@@ -360,6 +360,4 @@ Category: pulls / comments
 
 - [](https://docs.github.com/rest/pulls/comments?apiVersion=2026-03-10#list-review-comments-on-a-pull-request
 https://celerium.github.io/Celerium.GitHub/site/Pulls/Get-GitHubPullRequestReviewComments.html)
-- [https://docs.github.com/rest/pulls/comments?apiVersion=2026-03-10#list-review-comments-on-a-pull-request
-https://celerium.github.io/Celerium.GitHub/site/Pulls/Get-GitHubPullRequestReviewComments.html]()
 {% endraw %}

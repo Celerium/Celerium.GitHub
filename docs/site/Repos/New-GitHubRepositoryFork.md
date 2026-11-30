@@ -301,6 +301,4 @@ Category: repos / forks
 
 - [](https://docs.github.com/rest/repos/forks?apiVersion=2026-03-10#create-a-fork
 https://celerium.github.io/Celerium.GitHub/site/Repos/New-GitHubRepositoryFork.html)
-- [https://docs.github.com/rest/repos/forks?apiVersion=2026-03-10#create-a-fork
-https://celerium.github.io/Celerium.GitHub/site/Repos/New-GitHubRepositoryFork.html]()
 {% endraw %}

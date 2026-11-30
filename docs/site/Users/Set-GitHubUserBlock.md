@@ -176,6 +176,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/blocking?apiVersion=2026-03-10#block-a-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Set-GitHubUserBlock.html)
-- [https://docs.github.com/rest/users/blocking?apiVersion=2026-03-10#block-a-user
-https://celerium.github.io/Celerium.GitHub/site/Users/Set-GitHubUserBlock.html]()
 {% endraw %}

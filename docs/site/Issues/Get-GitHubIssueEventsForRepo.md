@@ -238,6 +238,4 @@ Category: issues / events
 
 - [](https://docs.github.com/rest/issues/events?apiVersion=2026-03-10#list-issue-events-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueEventsForRepo.html)
-- [https://docs.github.com/rest/issues/events?apiVersion=2026-03-10#list-issue-events-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueEventsForRepo.html]()
 {% endraw %}

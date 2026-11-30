@@ -109,6 +109,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/secrets?apiVersion=2026-03-10#get-public-key-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespacePublicKeyForAuthenticatedUser.html)
-- [https://docs.github.com/rest/codespaces/secrets?apiVersion=2026-03-10#get-public-key-for-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespacePublicKeyForAuthenticatedUser.html]()
 {% endraw %}

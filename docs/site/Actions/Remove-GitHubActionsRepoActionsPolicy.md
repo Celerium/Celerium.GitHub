@@ -227,6 +227,4 @@ Category: actions / policies
 
 - [](https://docs.github.com/rest/actions/policies?apiVersion=2026-03-10#delete-a-repository-actions-policy
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsRepoActionsPolicy.html)
-- [https://docs.github.com/rest/actions/policies?apiVersion=2026-03-10#delete-a-repository-actions-policy
-https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsRepoActionsPolicy.html]()
 {% endraw %}

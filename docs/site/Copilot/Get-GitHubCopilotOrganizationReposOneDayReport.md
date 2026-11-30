@@ -167,6 +167,4 @@ Category: copilot / copilot-usage-metrics
 
 - [](https://docs.github.com/rest/copilot/copilot-usage-metrics?apiVersion=2026-03-10#get-copilot-organization-repository-report-for-a-specific-day
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotOrganizationReposOneDayReport.html)
-- [https://docs.github.com/rest/copilot/copilot-usage-metrics?apiVersion=2026-03-10#get-copilot-organization-repository-report-for-a-specific-day
-https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotOrganizationReposOneDayReport.html]()
 {% endraw %}

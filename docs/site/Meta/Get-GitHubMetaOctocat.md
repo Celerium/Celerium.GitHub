@@ -156,6 +156,4 @@ Category: meta / meta
 
 - [](https://docs.github.com/rest/meta/meta?apiVersion=2026-03-10#get-octocat
 https://celerium.github.io/Celerium.GitHub/site/Meta/Get-GitHubMetaOctocat.html)
-- [https://docs.github.com/rest/meta/meta?apiVersion=2026-03-10#get-octocat
-https://celerium.github.io/Celerium.GitHub/site/Meta/Get-GitHubMetaOctocat.html]()
 {% endraw %}

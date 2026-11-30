@@ -131,6 +131,4 @@ Category: actions / permissions
 
 - [](https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#get-private-repo-fork-pr-workflow-settings-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsPrivateRepoForkPrWorkflowsSettingsOrganization.html)
-- [https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#get-private-repo-fork-pr-workflow-settings-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsPrivateRepoForkPrWorkflowsSettingsOrganization.html]()
 {% endraw %}

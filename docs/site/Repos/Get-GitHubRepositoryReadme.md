@@ -187,6 +187,4 @@ Category: repos / contents
 
 - [](https://docs.github.com/rest/repos/contents?apiVersion=2026-03-10#get-a-repository-readme
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryReadme.html)
-- [https://docs.github.com/rest/repos/contents?apiVersion=2026-03-10#get-a-repository-readme
-https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryReadme.html]()
 {% endraw %}

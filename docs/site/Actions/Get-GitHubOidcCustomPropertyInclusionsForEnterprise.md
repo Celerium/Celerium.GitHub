@@ -133,6 +133,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/actions/oidc?apiVersion=2026-03-10#list-oidc-custom-property-inclusions-for-an-enterprise
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubOidcCustomPropertyInclusionsForEnterprise.html)
-- [https://docs.github.com/rest/actions/oidc?apiVersion=2026-03-10#list-oidc-custom-property-inclusions-for-an-enterprise
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubOidcCustomPropertyInclusionsForEnterprise.html]()
 {% endraw %}

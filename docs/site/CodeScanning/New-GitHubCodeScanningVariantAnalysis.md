@@ -355,6 +355,4 @@ Category: code-scanning / code-scanning
 
 - [](https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#create-a-codeql-variant-analysis
 https://celerium.github.io/Celerium.GitHub/site/CodeScanning/New-GitHubCodeScanningVariantAnalysis.html)
-- [https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#create-a-codeql-variant-analysis
-https://celerium.github.io/Celerium.GitHub/site/CodeScanning/New-GitHubCodeScanningVariantAnalysis.html]()
 {% endraw %}

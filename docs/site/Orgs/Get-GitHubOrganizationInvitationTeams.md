@@ -242,6 +242,4 @@ Category: orgs / members
 
 - [](https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#list-organization-invitation-teams
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationInvitationTeams.html)
-- [https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#list-organization-invitation-teams
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationInvitationTeams.html]()
 {% endraw %}

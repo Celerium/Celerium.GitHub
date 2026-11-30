@@ -206,6 +206,4 @@ Category: orgs / members
 
 - [](https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#remove-organization-membership-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationMembershipForUser.html)
-- [https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#remove-organization-membership-for-a-user
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationMembershipForUser.html]()
 {% endraw %}

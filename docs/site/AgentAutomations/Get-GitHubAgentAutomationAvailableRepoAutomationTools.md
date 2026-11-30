@@ -196,6 +196,4 @@ Category: agent-automations / agent-automations
 
 - [](https://docs.github.com/rest/agent-automations/agent-automations?apiVersion=2026-03-10#list-available-automation-tools-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/AgentAutomations/Get-GitHubAgentAutomationAvailableRepoAutomationTools.html)
-- [https://docs.github.com/rest/agent-automations/agent-automations?apiVersion=2026-03-10#list-available-automation-tools-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/AgentAutomations/Get-GitHubAgentAutomationAvailableRepoAutomationTools.html]()
 {% endraw %}

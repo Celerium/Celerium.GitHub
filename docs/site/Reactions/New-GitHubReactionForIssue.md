@@ -297,6 +297,4 @@ Category: reactions / reactions
 
 - [](https://docs.github.com/rest/reactions/reactions?apiVersion=2026-03-10#create-reaction-for-an-issue
 https://celerium.github.io/Celerium.GitHub/site/Reactions/New-GitHubReactionForIssue.html)
-- [https://docs.github.com/rest/reactions/reactions?apiVersion=2026-03-10#create-reaction-for-an-issue
-https://celerium.github.io/Celerium.GitHub/site/Reactions/New-GitHubReactionForIssue.html]()
 {% endraw %}

@@ -232,6 +232,4 @@ Category: actions / variables
 
 - [](https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#add-selected-repository-to-an-organization-variable
 https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsAddSelectedRepoToOrgVariable.html)
-- [https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#add-selected-repository-to-an-organization-variable
-https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsAddSelectedRepoToOrgVariable.html]()
 {% endraw %}

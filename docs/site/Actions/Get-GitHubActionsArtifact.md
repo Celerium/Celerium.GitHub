@@ -186,6 +186,4 @@ Category: actions / artifacts
 
 - [](https://docs.github.com/rest/actions/artifacts?apiVersion=2026-03-10#get-an-artifact
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsArtifact.html)
-- [https://docs.github.com/rest/actions/artifacts?apiVersion=2026-03-10#get-an-artifact
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsArtifact.html]()
 {% endraw %}

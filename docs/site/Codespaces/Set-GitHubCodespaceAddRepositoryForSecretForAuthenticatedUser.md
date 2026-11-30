@@ -207,6 +207,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/secrets?apiVersion=2026-03-10#add-a-selected-repository-to-a-user-secret
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Set-GitHubCodespaceAddRepositoryForSecretForAuthenticatedUser.html)
-- [https://docs.github.com/rest/codespaces/secrets?apiVersion=2026-03-10#add-a-selected-repository-to-a-user-secret
-https://celerium.github.io/Celerium.GitHub/site/Codespaces/Set-GitHubCodespaceAddRepositoryForSecretForAuthenticatedUser.html]()
 {% endraw %}

@@ -495,6 +495,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#create-a-codespace-from-a-pull-request
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/New-GitHubCodespaceWithPrForAuthenticatedUser.html)
-- [https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#create-a-codespace-from-a-pull-request
-https://celerium.github.io/Celerium.GitHub/site/Codespaces/New-GitHubCodespaceWithPrForAuthenticatedUser.html]()
 {% endraw %}

@@ -189,6 +189,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/apps/marketplace?apiVersion=2026-03-10#list-plans
 https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppPlans.html)
-- [https://docs.github.com/rest/apps/marketplace?apiVersion=2026-03-10#list-plans
-https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppPlans.html]()
 {% endraw %}

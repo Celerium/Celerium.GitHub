@@ -234,6 +234,4 @@ Category: code-scanning / code-scanning
 
 - [](https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#create-an-autofix-for-a-code-scanning-alert
 https://celerium.github.io/Celerium.GitHub/site/CodeScanning/New-GitHubCodeScanningAutofix.html)
-- [https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#create-an-autofix-for-a-code-scanning-alert
-https://celerium.github.io/Celerium.GitHub/site/CodeScanning/New-GitHubCodeScanningAutofix.html]()
 {% endraw %}

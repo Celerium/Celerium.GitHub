@@ -265,6 +265,4 @@ Category: issues / labels
 
 - [](https://docs.github.com/rest/issues/labels?apiVersion=2026-03-10#list-labels-for-issues-in-a-milestone
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueLabelsForMilestone.html)
-- [https://docs.github.com/rest/issues/labels?apiVersion=2026-03-10#list-labels-for-issues-in-a-milestone
-https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueLabelsForMilestone.html]()
 {% endraw %}

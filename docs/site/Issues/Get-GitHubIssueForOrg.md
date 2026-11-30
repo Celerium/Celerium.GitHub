@@ -423,6 +423,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#list-organization-issues-assigned-to-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueForOrg.html)
-- [https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#list-organization-issues-assigned-to-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueForOrg.html]()
 {% endraw %}

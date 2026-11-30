@@ -272,6 +272,4 @@ Category: teams / members
 
 - [](https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#list-team-members
 https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamMembersInOrg.html)
-- [https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#list-team-members
-https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamMembersInOrg.html]()
 {% endraw %}

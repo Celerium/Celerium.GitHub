@@ -379,6 +379,4 @@ Category: orgs / artifact-metadata
 
 - [](https://docs.github.com/rest/orgs/artifact-metadata?apiVersion=2026-03-10#set-cluster-deployment-records
 https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationSetClusterDeploymentRecords.html)
-- [https://docs.github.com/rest/orgs/artifact-metadata?apiVersion=2026-03-10#set-cluster-deployment-records
-https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationSetClusterDeploymentRecords.html]()
 {% endraw %}

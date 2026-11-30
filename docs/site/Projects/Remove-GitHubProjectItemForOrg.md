@@ -226,6 +226,4 @@ Category: projects / items
 
 - [](https://docs.github.com/rest/projects/items?apiVersion=2026-03-10#delete-project-item-for-organization
 https://celerium.github.io/Celerium.GitHub/site/Projects/Remove-GitHubProjectItemForOrg.html)
-- [https://docs.github.com/rest/projects/items?apiVersion=2026-03-10#delete-project-item-for-organization
-https://celerium.github.io/Celerium.GitHub/site/Projects/Remove-GitHubProjectItemForOrg.html]()
 {% endraw %}

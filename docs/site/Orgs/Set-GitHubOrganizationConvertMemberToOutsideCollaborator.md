@@ -255,6 +255,4 @@ Category: orgs / outside-collaborators
 
 - [](https://docs.github.com/rest/orgs/outside-collaborators?apiVersion=2026-03-10#convert-an-organization-member-to-outside-collaborator
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Set-GitHubOrganizationConvertMemberToOutsideCollaborator.html)
-- [https://docs.github.com/rest/orgs/outside-collaborators?apiVersion=2026-03-10#convert-an-organization-member-to-outside-collaborator
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Set-GitHubOrganizationConvertMemberToOutsideCollaborator.html]()
 {% endraw %}

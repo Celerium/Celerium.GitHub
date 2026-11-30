@@ -314,6 +314,4 @@ Category: copilot-spaces / resources
 
 - [](https://docs.github.com/rest/copilot-spaces/resources?apiVersion=2026-03-10#create-a-resource-for-an-organization-copilot-space
 https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/New-GitHubCopilotSpaceResourceForOrg.html)
-- [https://docs.github.com/rest/copilot-spaces/resources?apiVersion=2026-03-10#create-a-resource-for-an-organization-copilot-space
-https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/New-GitHubCopilotSpaceResourceForOrg.html]()
 {% endraw %}

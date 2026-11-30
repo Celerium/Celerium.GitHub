@@ -265,6 +265,4 @@ Category: repos / rules
 
 - [](https://docs.github.com/rest/repos/rules?apiVersion=2026-03-10#get-repository-ruleset-history
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryRepoRulesetHistory.html)
-- [https://docs.github.com/rest/repos/rules?apiVersion=2026-03-10#get-repository-ruleset-history
-https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryRepoRulesetHistory.html]()
 {% endraw %}

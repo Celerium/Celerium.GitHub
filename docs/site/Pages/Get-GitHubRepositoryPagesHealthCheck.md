@@ -162,6 +162,4 @@ Category: pages / pages
 
 - [](https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#get-a-dns-health-check-for-github-pages
 https://celerium.github.io/Celerium.GitHub/site/Pages/Get-GitHubRepositoryPagesHealthCheck.html)
-- [https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#get-a-dns-health-check-for-github-pages
-https://celerium.github.io/Celerium.GitHub/site/Pages/Get-GitHubRepositoryPagesHealthCheck.html]()
 {% endraw %}

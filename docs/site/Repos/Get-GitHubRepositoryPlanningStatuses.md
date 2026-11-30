@@ -169,6 +169,4 @@ Category: repos / planning-statuses
 
 - [](https://docs.github.com/rest/repos/planning-statuses?apiVersion=2026-03-10#list-planning-statuses-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryPlanningStatuses.html)
-- [https://docs.github.com/rest/repos/planning-statuses?apiVersion=2026-03-10#list-planning-statuses-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryPlanningStatuses.html]()
 {% endraw %}

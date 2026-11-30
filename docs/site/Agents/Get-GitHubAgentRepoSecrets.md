@@ -243,6 +243,4 @@ Category: agents / secrets
 
 - [](https://docs.github.com/rest/agents/secrets?apiVersion=2026-03-10#list-repository-secrets
 https://celerium.github.io/Celerium.GitHub/site/Agents/Get-GitHubAgentRepoSecrets.html)
-- [https://docs.github.com/rest/agents/secrets?apiVersion=2026-03-10#list-repository-secrets
-https://celerium.github.io/Celerium.GitHub/site/Agents/Get-GitHubAgentRepoSecrets.html]()
 {% endraw %}

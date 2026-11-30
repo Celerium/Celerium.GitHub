@@ -254,6 +254,4 @@ Category: issues / issues
 
 - [](https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#dismiss-an-issue-suggestion
 https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueDismissSuggestion.html)
-- [https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#dismiss-an-issue-suggestion
-https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueDismissSuggestion.html]()
 {% endraw %}

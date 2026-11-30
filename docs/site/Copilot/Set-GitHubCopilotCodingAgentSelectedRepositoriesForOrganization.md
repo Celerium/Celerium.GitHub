@@ -252,6 +252,4 @@ Category: copilot / copilot-coding-agent-management
 
 - [](https://docs.github.com/rest/copilot/copilot-coding-agent-management?apiVersion=2026-03-10#set-selected-repositories-for-copilot-cloud-agent-in-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Set-GitHubCopilotCodingAgentSelectedRepositoriesForOrganization.html)
-- [https://docs.github.com/rest/copilot/copilot-coding-agent-management?apiVersion=2026-03-10#set-selected-repositories-for-copilot-cloud-agent-in-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Copilot/Set-GitHubCopilotCodingAgentSelectedRepositoriesForOrganization.html]()
 {% endraw %}

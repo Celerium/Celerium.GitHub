@@ -218,6 +218,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/apps/installations?apiVersion=2026-03-10#list-repositories-accessible-to-the-user-access-token
 https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppInstallationReposForAuthenticatedUser.html)
-- [https://docs.github.com/rest/apps/installations?apiVersion=2026-03-10#list-repositories-accessible-to-the-user-access-token
-https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppInstallationReposForAuthenticatedUser.html]()
 {% endraw %}

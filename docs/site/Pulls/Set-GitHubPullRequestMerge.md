@@ -359,6 +359,4 @@ Category: pulls / pulls
 
 - [](https://docs.github.com/rest/pulls/pulls?apiVersion=2026-03-10#merge-a-pull-request
 https://celerium.github.io/Celerium.GitHub/site/Pulls/Set-GitHubPullRequestMerge.html)
-- [https://docs.github.com/rest/pulls/pulls?apiVersion=2026-03-10#merge-a-pull-request
-https://celerium.github.io/Celerium.GitHub/site/Pulls/Set-GitHubPullRequestMerge.html]()
 {% endraw %}

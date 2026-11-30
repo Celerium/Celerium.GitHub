@@ -234,6 +234,4 @@ Category: actions / secrets
 
 - [](https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#remove-selected-repository-from-an-organization-secret
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsSelectedRepoFromOrgSecret.html)
-- [https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#remove-selected-repository-from-an-organization-secret
-https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsSelectedRepoFromOrgSecret.html]()
 {% endraw %}

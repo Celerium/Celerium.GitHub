@@ -329,6 +329,4 @@ Category: issues / issues
 
 - [](https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#list-issue-suggestions
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueSuggestions.html)
-- [https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#list-issue-suggestions
-https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueSuggestions.html]()
 {% endraw %}

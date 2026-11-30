@@ -189,6 +189,4 @@ Category: git / refs
 
 - [](https://docs.github.com/rest/git/refs?apiVersion=2026-03-10#list-matching-references
 https://celerium.github.io/Celerium.GitHub/site/Git/Get-GitHubGitMatchingRefs.html)
-- [https://docs.github.com/rest/git/refs?apiVersion=2026-03-10#list-matching-references
-https://celerium.github.io/Celerium.GitHub/site/Git/Get-GitHubGitMatchingRefs.html]()
 {% endraw %}

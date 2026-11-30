@@ -229,6 +229,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/copilot-spaces/resources?apiVersion=2026-03-10#delete-a-resource-from-a-copilot-space-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Remove-GitHubCopilotSpaceResourceForUser.html)
-- [https://docs.github.com/rest/copilot-spaces/resources?apiVersion=2026-03-10#delete-a-resource-from-a-copilot-space-for-a-user
-https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Remove-GitHubCopilotSpaceResourceForUser.html]()
 {% endraw %}

@@ -242,6 +242,4 @@ Category: actions / variables
 
 - [](https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#list-repository-variables
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsRepoVariables.html)
-- [https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#list-repository-variables
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsRepoVariables.html]()
 {% endraw %}

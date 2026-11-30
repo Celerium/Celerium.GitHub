@@ -261,6 +261,4 @@ Category: branches / branches
 
 - [](https://docs.github.com/rest/branches/branches?apiVersion=2026-03-10#list-branches
 https://celerium.github.io/Celerium.GitHub/site/Branches/Get-GitHubRepositoryBranches.html)
-- [https://docs.github.com/rest/branches/branches?apiVersion=2026-03-10#list-branches
-https://celerium.github.io/Celerium.GitHub/site/Branches/Get-GitHubRepositoryBranches.html]()
 {% endraw %}

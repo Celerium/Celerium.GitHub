@@ -187,6 +187,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/blocking?apiVersion=2026-03-10#list-users-blocked-by-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserBlockedByAuthenticatedUser.html)
-- [https://docs.github.com/rest/users/blocking?apiVersion=2026-03-10#list-users-blocked-by-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserBlockedByAuthenticatedUser.html]()
 {% endraw %}

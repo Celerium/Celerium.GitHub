@@ -351,6 +351,4 @@ Category: projects / fields
 
 - [](https://docs.github.com/rest/projects/fields?apiVersion=2026-03-10#add-field-to-user-owned-project
 https://celerium.github.io/Celerium.GitHub/site/Projects/New-GitHubProjectAddFieldForUser.html)
-- [https://docs.github.com/rest/projects/fields?apiVersion=2026-03-10#add-field-to-user-owned-project
-https://celerium.github.io/Celerium.GitHub/site/Projects/New-GitHubProjectAddFieldForUser.html]()
 {% endraw %}

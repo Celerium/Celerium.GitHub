@@ -232,6 +232,4 @@ Category: teams / members
 
 - [](https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#remove-team-membership-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Teams/Remove-GitHubTeamMembershipForUserInOrg.html)
-- [https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#remove-team-membership-for-a-user
-https://celerium.github.io/Celerium.GitHub/site/Teams/Remove-GitHubTeamMembershipForUserInOrg.html]()
 {% endraw %}

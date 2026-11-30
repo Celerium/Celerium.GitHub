@@ -1000,6 +1000,4 @@ Category: code-security / configurations
 
 - [](https://docs.github.com/rest/code-security/configurations?apiVersion=2026-03-10#create-a-code-security-configuration
 https://celerium.github.io/Celerium.GitHub/site/CodeSecurity/New-GitHubCodeSecurityConfiguration.html)
-- [https://docs.github.com/rest/code-security/configurations?apiVersion=2026-03-10#create-a-code-security-configuration
-https://celerium.github.io/Celerium.GitHub/site/CodeSecurity/New-GitHubCodeSecurityConfiguration.html]()
 {% endraw %}

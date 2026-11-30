@@ -441,6 +441,4 @@ Category: git / commits
 
 - [](https://docs.github.com/rest/git/commits?apiVersion=2026-03-10#create-a-commit
 https://celerium.github.io/Celerium.GitHub/site/Git/New-GitHubGitCommit.html)
-- [https://docs.github.com/rest/git/commits?apiVersion=2026-03-10#create-a-commit
-https://celerium.github.io/Celerium.GitHub/site/Git/New-GitHubGitCommit.html]()
 {% endraw %}

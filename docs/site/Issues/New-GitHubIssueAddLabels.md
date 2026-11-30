@@ -280,6 +280,4 @@ Category: issues / labels
 
 - [](https://docs.github.com/rest/issues/labels?apiVersion=2026-03-10#add-labels-to-an-issue
 https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueAddLabels.html)
-- [https://docs.github.com/rest/issues/labels?apiVersion=2026-03-10#add-labels-to-an-issue
-https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueAddLabels.html]()
 {% endraw %}

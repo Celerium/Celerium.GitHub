@@ -160,6 +160,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/repository-secrets?apiVersion=2026-03-10#get-a-repository-public-key
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceRepoPublicKey.html)
-- [https://docs.github.com/rest/codespaces/repository-secrets?apiVersion=2026-03-10#get-a-repository-public-key
-https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceRepoPublicKey.html]()
 {% endraw %}

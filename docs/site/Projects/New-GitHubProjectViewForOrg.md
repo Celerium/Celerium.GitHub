@@ -426,6 +426,4 @@ Category: projects / views
 
 - [](https://docs.github.com/rest/projects/views?apiVersion=2026-03-10#create-a-view-for-an-organization-owned-project
 https://celerium.github.io/Celerium.GitHub/site/Projects/New-GitHubProjectViewForOrg.html)
-- [https://docs.github.com/rest/projects/views?apiVersion=2026-03-10#create-a-view-for-an-organization-owned-project
-https://celerium.github.io/Celerium.GitHub/site/Projects/New-GitHubProjectViewForOrg.html]()
 {% endraw %}

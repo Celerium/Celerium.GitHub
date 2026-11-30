@@ -160,6 +160,4 @@ Category: secret-scanning / secret-scanning
 
 - [](https://docs.github.com/rest/secret-scanning/secret-scanning?apiVersion=2026-03-10#get-secret-scanning-scan-history-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/SecretScanning/Get-GitHubSecretScanningScanHistory.html)
-- [https://docs.github.com/rest/secret-scanning/secret-scanning?apiVersion=2026-03-10#get-secret-scanning-scan-history-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/SecretScanning/Get-GitHubSecretScanningScanHistory.html]()
 {% endraw %}

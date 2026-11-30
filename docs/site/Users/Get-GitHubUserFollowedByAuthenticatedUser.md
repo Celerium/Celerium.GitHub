@@ -187,6 +187,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/followers?apiVersion=2026-03-10#list-the-people-the-authenticated-user-follows
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserFollowedByAuthenticatedUser.html)
-- [https://docs.github.com/rest/users/followers?apiVersion=2026-03-10#list-the-people-the-authenticated-user-follows
-https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserFollowedByAuthenticatedUser.html]()
 {% endraw %}

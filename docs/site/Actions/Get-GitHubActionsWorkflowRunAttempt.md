@@ -233,6 +233,4 @@ Category: actions / workflow-runs
 
 - [](https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#get-a-workflow-run-attempt
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsWorkflowRunAttempt.html)
-- [https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#get-a-workflow-run-attempt
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsWorkflowRunAttempt.html]()
 {% endraw %}

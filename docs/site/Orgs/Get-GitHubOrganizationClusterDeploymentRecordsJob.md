@@ -182,6 +182,4 @@ Category: orgs / artifact-metadata
 
 - [](https://docs.github.com/rest/orgs/artifact-metadata?apiVersion=2026-03-10#get-cluster-deployment-records-job-status
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationClusterDeploymentRecordsJob.html)
-- [https://docs.github.com/rest/orgs/artifact-metadata?apiVersion=2026-03-10#get-cluster-deployment-records-job-status
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationClusterDeploymentRecordsJob.html]()
 {% endraw %}

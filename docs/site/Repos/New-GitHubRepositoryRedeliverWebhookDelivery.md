@@ -251,6 +251,4 @@ Category: repos / webhooks
 
 - [](https://docs.github.com/rest/repos/webhooks?apiVersion=2026-03-10#redeliver-a-delivery-for-a-repository-webhook
 https://celerium.github.io/Celerium.GitHub/site/Repos/New-GitHubRepositoryRedeliverWebhookDelivery.html)
-- [https://docs.github.com/rest/repos/webhooks?apiVersion=2026-03-10#redeliver-a-delivery-for-a-repository-webhook
-https://celerium.github.io/Celerium.GitHub/site/Repos/New-GitHubRepositoryRedeliverWebhookDelivery.html]()
 {% endraw %}

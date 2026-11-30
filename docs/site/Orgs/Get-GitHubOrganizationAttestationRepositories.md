@@ -264,6 +264,4 @@ Category: orgs / attestations
 
 - [](https://docs.github.com/rest/orgs/attestations?apiVersion=2026-03-10#list-attestation-repositories
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationAttestationRepositories.html)
-- [https://docs.github.com/rest/orgs/attestations?apiVersion=2026-03-10#list-attestation-repositories
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationAttestationRepositories.html]()
 {% endraw %}

@@ -289,6 +289,4 @@ Category: issues / artifacts
 
 - [](https://docs.github.com/rest/issues/artifacts?apiVersion=2026-03-10#get-an-issue-artifact
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueArtifact.html)
-- [https://docs.github.com/rest/issues/artifacts?apiVersion=2026-03-10#get-an-issue-artifact
-https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueArtifact.html]()
 {% endraw %}

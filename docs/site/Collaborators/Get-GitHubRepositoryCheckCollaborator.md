@@ -186,6 +186,4 @@ Boolean endpoint: returns $true for a 204 response & $false for a 404 response
 
 - [](https://docs.github.com/rest/collaborators/collaborators?apiVersion=2026-03-10#check-if-a-user-is-a-repository-collaborator
 https://celerium.github.io/Celerium.GitHub/site/Collaborators/Get-GitHubRepositoryCheckCollaborator.html)
-- [https://docs.github.com/rest/collaborators/collaborators?apiVersion=2026-03-10#check-if-a-user-is-a-repository-collaborator
-https://celerium.github.io/Celerium.GitHub/site/Collaborators/Get-GitHubRepositoryCheckCollaborator.html]()
 {% endraw %}

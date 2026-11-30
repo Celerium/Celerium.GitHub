@@ -155,6 +155,4 @@ Category: billing / budgets
 
 - [](https://docs.github.com/rest/billing/budgets?apiVersion=2026-03-10#get-a-budget-by-id-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Billing/Get-GitHubBillingBudgetOrg.html)
-- [https://docs.github.com/rest/billing/budgets?apiVersion=2026-03-10#get-a-budget-by-id-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Billing/Get-GitHubBillingBudgetOrg.html]()
 {% endraw %}

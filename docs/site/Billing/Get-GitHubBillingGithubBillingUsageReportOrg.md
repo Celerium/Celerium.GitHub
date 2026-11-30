@@ -212,6 +212,4 @@ Category: billing / usage
 
 - [](https://docs.github.com/rest/billing/usage?apiVersion=2026-03-10#get-billing-usage-report-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Billing/Get-GitHubBillingGithubBillingUsageReportOrg.html)
-- [https://docs.github.com/rest/billing/usage?apiVersion=2026-03-10#get-billing-usage-report-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Billing/Get-GitHubBillingGithubBillingUsageReportOrg.html]()
 {% endraw %}

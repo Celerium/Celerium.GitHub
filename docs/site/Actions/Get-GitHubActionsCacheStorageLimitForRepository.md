@@ -160,6 +160,4 @@ Category: actions / cache
 
 - [](https://docs.github.com/rest/actions/cache?apiVersion=2026-03-10#get-github-actions-cache-storage-limit-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsCacheStorageLimitForRepository.html)
-- [https://docs.github.com/rest/actions/cache?apiVersion=2026-03-10#get-github-actions-cache-storage-limit-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsCacheStorageLimitForRepository.html]()
 {% endraw %}

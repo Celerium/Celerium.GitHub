@@ -210,6 +210,4 @@ Category: orgs / webhooks
 
 - [](https://docs.github.com/rest/orgs/webhooks?apiVersion=2026-03-10#delete-an-organization-webhook
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationWebhook.html)
-- [https://docs.github.com/rest/orgs/webhooks?apiVersion=2026-03-10#delete-an-organization-webhook
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationWebhook.html]()
 {% endraw %}

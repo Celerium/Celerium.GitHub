@@ -271,6 +271,4 @@ Category: deployments / protection-rules
 
 - [](https://docs.github.com/rest/deployments/protection-rules?apiVersion=2026-03-10#list-custom-deployment-rule-integrations-available-for-an-environment
 https://celerium.github.io/Celerium.GitHub/site/Deployments/Get-GitHubRepositoryCustomDeploymentRuleIntegrations.html)
-- [https://docs.github.com/rest/deployments/protection-rules?apiVersion=2026-03-10#list-custom-deployment-rule-integrations-available-for-an-environment
-https://celerium.github.io/Celerium.GitHub/site/Deployments/Get-GitHubRepositoryCustomDeploymentRuleIntegrations.html]()
 {% endraw %}

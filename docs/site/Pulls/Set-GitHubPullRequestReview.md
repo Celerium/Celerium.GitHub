@@ -331,6 +331,4 @@ Category: pulls / reviews
 
 - [](https://docs.github.com/rest/pulls/reviews?apiVersion=2026-03-10#update-a-review-for-a-pull-request
 https://celerium.github.io/Celerium.GitHub/site/Pulls/Set-GitHubPullRequestReview.html)
-- [https://docs.github.com/rest/pulls/reviews?apiVersion=2026-03-10#update-a-review-for-a-pull-request
-https://celerium.github.io/Celerium.GitHub/site/Pulls/Set-GitHubPullRequestReview.html]()
 {% endraw %}

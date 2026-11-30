@@ -220,6 +220,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/gists/comments?apiVersion=2026-03-10#list-gist-comments
 https://celerium.github.io/Celerium.GitHub/site/Gists/Get-GitHubGistComments.html)
-- [https://docs.github.com/rest/gists/comments?apiVersion=2026-03-10#list-gist-comments
-https://celerium.github.io/Celerium.GitHub/site/Gists/Get-GitHubGistComments.html]()
 {% endraw %}

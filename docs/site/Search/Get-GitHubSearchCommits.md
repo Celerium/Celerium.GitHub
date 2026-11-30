@@ -279,6 +279,4 @@ Category: search / search
 
 - [](https://docs.github.com/rest/search/search?apiVersion=2026-03-10#search-commits
 https://celerium.github.io/Celerium.GitHub/site/Search/Get-GitHubSearchCommits.html)
-- [https://docs.github.com/rest/search/search?apiVersion=2026-03-10#search-commits
-https://celerium.github.io/Celerium.GitHub/site/Search/Get-GitHubSearchCommits.html]()
 {% endraw %}

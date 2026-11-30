@@ -318,6 +318,4 @@ Category: branches / branches
 
 - [](https://docs.github.com/rest/branches/branches?apiVersion=2026-03-10#merge-a-branch
 https://celerium.github.io/Celerium.GitHub/site/Branches/New-GitHubRepositoryMerge.html)
-- [https://docs.github.com/rest/branches/branches?apiVersion=2026-03-10#merge-a-branch
-https://celerium.github.io/Celerium.GitHub/site/Branches/New-GitHubRepositoryMerge.html]()
 {% endraw %}

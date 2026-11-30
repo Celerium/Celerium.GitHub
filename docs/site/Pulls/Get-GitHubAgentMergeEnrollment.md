@@ -187,6 +187,4 @@ Category: pulls / agent-merge
 
 - [](https://docs.github.com/rest/pulls/agent-merge?apiVersion=2026-03-10#get-agent-merge-configuration-for-a-pull-request
 https://celerium.github.io/Celerium.GitHub/site/Pulls/Get-GitHubAgentMergeEnrollment.html)
-- [https://docs.github.com/rest/pulls/agent-merge?apiVersion=2026-03-10#get-agent-merge-configuration-for-a-pull-request
-https://celerium.github.io/Celerium.GitHub/site/Pulls/Get-GitHubAgentMergeEnrollment.html]()
 {% endraw %}

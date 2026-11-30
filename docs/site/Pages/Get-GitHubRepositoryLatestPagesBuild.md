@@ -157,6 +157,4 @@ Category: pages / pages
 
 - [](https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#get-latest-pages-build
 https://celerium.github.io/Celerium.GitHub/site/Pages/Get-GitHubRepositoryLatestPagesBuild.html)
-- [https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#get-latest-pages-build
-https://celerium.github.io/Celerium.GitHub/site/Pages/Get-GitHubRepositoryLatestPagesBuild.html]()
 {% endraw %}

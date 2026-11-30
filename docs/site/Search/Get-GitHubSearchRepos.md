@@ -281,6 +281,4 @@ Category: search / search
 
 - [](https://docs.github.com/rest/search/search?apiVersion=2026-03-10#search-repositories
 https://celerium.github.io/Celerium.GitHub/site/Search/Get-GitHubSearchRepos.html)
-- [https://docs.github.com/rest/search/search?apiVersion=2026-03-10#search-repositories
-https://celerium.github.io/Celerium.GitHub/site/Search/Get-GitHubSearchRepos.html]()
 {% endraw %}

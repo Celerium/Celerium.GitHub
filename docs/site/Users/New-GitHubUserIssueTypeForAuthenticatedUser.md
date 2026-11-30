@@ -293,6 +293,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/issue-types?apiVersion=2026-03-10#create-an-issue-type
 https://celerium.github.io/Celerium.GitHub/site/Users/New-GitHubUserIssueTypeForAuthenticatedUser.html)
-- [https://docs.github.com/rest/users/issue-types?apiVersion=2026-03-10#create-an-issue-type
-https://celerium.github.io/Celerium.GitHub/site/Users/New-GitHubUserIssueTypeForAuthenticatedUser.html]()
 {% endraw %}

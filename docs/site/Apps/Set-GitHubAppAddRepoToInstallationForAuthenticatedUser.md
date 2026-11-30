@@ -199,6 +199,4 @@ Category: apps / installations
 
 - [](https://docs.github.com/rest/apps/installations?apiVersion=2026-03-10#add-a-repository-to-an-app-installation
 https://celerium.github.io/Celerium.GitHub/site/Apps/Set-GitHubAppAddRepoToInstallationForAuthenticatedUser.html)
-- [https://docs.github.com/rest/apps/installations?apiVersion=2026-03-10#add-a-repository-to-an-app-installation
-https://celerium.github.io/Celerium.GitHub/site/Apps/Set-GitHubAppAddRepoToInstallationForAuthenticatedUser.html]()
 {% endraw %}

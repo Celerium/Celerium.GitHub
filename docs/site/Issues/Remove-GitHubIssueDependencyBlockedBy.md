@@ -266,6 +266,4 @@ Category: issues / issue-dependencies
 
 - [](https://docs.github.com/rest/issues/issue-dependencies?apiVersion=2026-03-10#remove-dependency-an-issue-is-blocked-by
 https://celerium.github.io/Celerium.GitHub/site/Issues/Remove-GitHubIssueDependencyBlockedBy.html)
-- [https://docs.github.com/rest/issues/issue-dependencies?apiVersion=2026-03-10#remove-dependency-an-issue-is-blocked-by
-https://celerium.github.io/Celerium.GitHub/site/Issues/Remove-GitHubIssueDependencyBlockedBy.html]()
 {% endraw %}

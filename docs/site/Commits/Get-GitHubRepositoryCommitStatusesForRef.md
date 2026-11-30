@@ -268,6 +268,4 @@ Category: commits / statuses
 
 - [](https://docs.github.com/rest/commits/statuses?apiVersion=2026-03-10#list-commit-statuses-for-a-reference
 https://celerium.github.io/Celerium.GitHub/site/Commits/Get-GitHubRepositoryCommitStatusesForRef.html)
-- [https://docs.github.com/rest/commits/statuses?apiVersion=2026-03-10#list-commit-statuses-for-a-reference
-https://celerium.github.io/Celerium.GitHub/site/Commits/Get-GitHubRepositoryCommitStatusesForRef.html]()
 {% endraw %}

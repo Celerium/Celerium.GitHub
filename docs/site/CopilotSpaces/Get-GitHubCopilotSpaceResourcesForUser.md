@@ -161,6 +161,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/copilot-spaces/resources?apiVersion=2026-03-10#list-resources-for-a-copilot-space-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Get-GitHubCopilotSpaceResourcesForUser.html)
-- [https://docs.github.com/rest/copilot-spaces/resources?apiVersion=2026-03-10#list-resources-for-a-copilot-space-for-a-user
-https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Get-GitHubCopilotSpaceResourcesForUser.html]()
 {% endraw %}

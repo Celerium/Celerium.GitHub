@@ -134,6 +134,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/apps/apps?apiVersion=2026-03-10#get-an-organization-installation-for-the-authenticated-app
 https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppOrgInstallation.html)
-- [https://docs.github.com/rest/apps/apps?apiVersion=2026-03-10#get-an-organization-installation-for-the-authenticated-app
-https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppOrgInstallation.html]()
 {% endraw %}

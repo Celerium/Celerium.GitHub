@@ -570,6 +570,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/dependabot/alerts?apiVersion=2026-03-10#list-dependabot-alerts-for-an-enterprise
 https://celerium.github.io/Celerium.GitHub/site/Dependabot/Get-GitHubDependabotAlertsForEnterprise.html)
-- [https://docs.github.com/rest/dependabot/alerts?apiVersion=2026-03-10#list-dependabot-alerts-for-an-enterprise
-https://celerium.github.io/Celerium.GitHub/site/Dependabot/Get-GitHubDependabotAlertsForEnterprise.html]()
 {% endraw %}

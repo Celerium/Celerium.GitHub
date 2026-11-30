@@ -354,6 +354,4 @@ Category: orgs / attestations
 
 - [](https://docs.github.com/rest/orgs/attestations?apiVersion=2026-03-10#list-attestations-by-bulk-subject-digests
 https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationListAttestationsBulk.html)
-- [https://docs.github.com/rest/orgs/attestations?apiVersion=2026-03-10#list-attestations-by-bulk-subject-digests
-https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationListAttestationsBulk.html]()
 {% endraw %}

@@ -314,6 +314,4 @@ Category: pulls / agent-merge
 
 - [](https://docs.github.com/rest/pulls/agent-merge?apiVersion=2026-03-10#update-agent-merge-configuration-for-a-pull-request
 https://celerium.github.io/Celerium.GitHub/site/Pulls/Set-GitHubAgentMergePutAgentMergeEnrollment.html)
-- [https://docs.github.com/rest/pulls/agent-merge?apiVersion=2026-03-10#update-agent-merge-configuration-for-a-pull-request
-https://celerium.github.io/Celerium.GitHub/site/Pulls/Set-GitHubAgentMergePutAgentMergeEnrollment.html]()
 {% endraw %}

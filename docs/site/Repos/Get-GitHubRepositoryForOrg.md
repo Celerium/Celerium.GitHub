@@ -300,6 +300,4 @@ Category: repos / repos
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#list-organization-repositories
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryForOrg.html)
-- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#list-organization-repositories
-https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryForOrg.html]()
 {% endraw %}

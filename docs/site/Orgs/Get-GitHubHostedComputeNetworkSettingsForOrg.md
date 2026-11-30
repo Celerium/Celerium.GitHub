@@ -157,6 +157,4 @@ Category: orgs / network-configurations
 
 - [](https://docs.github.com/rest/orgs/network-configurations?apiVersion=2026-03-10#get-a-hosted-compute-network-settings-resource-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubHostedComputeNetworkSettingsForOrg.html)
-- [https://docs.github.com/rest/orgs/network-configurations?apiVersion=2026-03-10#get-a-hosted-compute-network-settings-resource-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubHostedComputeNetworkSettingsForOrg.html]()
 {% endraw %}

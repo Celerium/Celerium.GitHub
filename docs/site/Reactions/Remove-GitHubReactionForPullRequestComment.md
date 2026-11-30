@@ -253,6 +253,4 @@ Category: reactions / reactions
 
 - [](https://docs.github.com/rest/reactions/reactions?apiVersion=2026-03-10#delete-a-pull-request-comment-reaction
 https://celerium.github.io/Celerium.GitHub/site/Reactions/Remove-GitHubReactionForPullRequestComment.html)
-- [https://docs.github.com/rest/reactions/reactions?apiVersion=2026-03-10#delete-a-pull-request-comment-reaction
-https://celerium.github.io/Celerium.GitHub/site/Reactions/Remove-GitHubReactionForPullRequestComment.html]()
 {% endraw %}

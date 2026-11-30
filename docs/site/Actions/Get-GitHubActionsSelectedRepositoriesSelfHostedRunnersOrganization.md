@@ -216,6 +216,4 @@ Category: actions / permissions
 
 - [](https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#list-repositories-allowed-to-use-self-hosted-runners-in-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsSelectedRepositoriesSelfHostedRunnersOrganization.html)
-- [https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#list-repositories-allowed-to-use-self-hosted-runners-in-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsSelectedRepositoriesSelfHostedRunnersOrganization.html]()
 {% endraw %}

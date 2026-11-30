@@ -396,6 +396,4 @@ Category: repos / contents
 
 - [](https://docs.github.com/rest/repos/contents?apiVersion=2026-03-10#delete-a-file
 https://celerium.github.io/Celerium.GitHub/site/Repos/Remove-GitHubRepositoryFile.html)
-- [https://docs.github.com/rest/repos/contents?apiVersion=2026-03-10#delete-a-file
-https://celerium.github.io/Celerium.GitHub/site/Repos/Remove-GitHubRepositoryFile.html]()
 {% endraw %}

@@ -158,6 +158,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#get-details-about-a-codespace-export
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceExportDetailsForAuthenticatedUser.html)
-- [https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#get-details-about-a-codespace-export
-https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceExportDetailsForAuthenticatedUser.html]()
 {% endraw %}

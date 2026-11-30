@@ -209,6 +209,4 @@ Category: orgs / issue-types
 
 - [](https://docs.github.com/rest/orgs/issue-types?apiVersion=2026-03-10#delete-issue-type-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationIssueType.html)
-- [https://docs.github.com/rest/orgs/issue-types?apiVersion=2026-03-10#delete-issue-type-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationIssueType.html]()
 {% endraw %}

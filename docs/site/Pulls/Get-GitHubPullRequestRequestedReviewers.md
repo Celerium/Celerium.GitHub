@@ -185,6 +185,4 @@ Category: pulls / review-requests
 
 - [](https://docs.github.com/rest/pulls/review-requests?apiVersion=2026-03-10#get-all-requested-reviewers-for-a-pull-request
 https://celerium.github.io/Celerium.GitHub/site/Pulls/Get-GitHubPullRequestRequestedReviewers.html)
-- [https://docs.github.com/rest/pulls/review-requests?apiVersion=2026-03-10#get-all-requested-reviewers-for-a-pull-request
-https://celerium.github.io/Celerium.GitHub/site/Pulls/Get-GitHubPullRequestRequestedReviewers.html]()
 {% endraw %}

@@ -226,6 +226,4 @@ Category: agent-automations / agent-automations
 
 - [](https://docs.github.com/rest/agent-automations/agent-automations?apiVersion=2026-03-10#get-an-automation-revision
 https://celerium.github.io/Celerium.GitHub/site/AgentAutomations/Get-GitHubAgentAutomationAutomationRevision.html)
-- [https://docs.github.com/rest/agent-automations/agent-automations?apiVersion=2026-03-10#get-an-automation-revision
-https://celerium.github.io/Celerium.GitHub/site/AgentAutomations/Get-GitHubAgentAutomationAutomationRevision.html]()
 {% endraw %}

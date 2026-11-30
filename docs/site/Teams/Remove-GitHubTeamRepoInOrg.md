@@ -251,6 +251,4 @@ Category: teams / teams
 
 - [](https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#remove-a-repository-from-a-team
 https://celerium.github.io/Celerium.GitHub/site/Teams/Remove-GitHubTeamRepoInOrg.html)
-- [https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#remove-a-repository-from-a-team
-https://celerium.github.io/Celerium.GitHub/site/Teams/Remove-GitHubTeamRepoInOrg.html]()
 {% endraw %}

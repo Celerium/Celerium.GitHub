@@ -346,6 +346,4 @@ Category: orgs / api-insights
 
 - [](https://docs.github.com/rest/orgs/api-insights?apiVersion=2026-03-10#get-subject-stats
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubApiInsightSubjectStats.html)
-- [https://docs.github.com/rest/orgs/api-insights?apiVersion=2026-03-10#get-subject-stats
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubApiInsightSubjectStats.html]()
 {% endraw %}

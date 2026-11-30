@@ -227,6 +227,4 @@ Category: agents / variables
 
 - [](https://docs.github.com/rest/agents/variables?apiVersion=2026-03-10#delete-a-repository-variable
 https://celerium.github.io/Celerium.GitHub/site/Agents/Remove-GitHubAgentRepoVariable.html)
-- [https://docs.github.com/rest/agents/variables?apiVersion=2026-03-10#delete-a-repository-variable
-https://celerium.github.io/Celerium.GitHub/site/Agents/Remove-GitHubAgentRepoVariable.html]()
 {% endraw %}

@@ -292,6 +292,4 @@ Category: reactions / reactions
 
 - [](https://docs.github.com/rest/reactions/reactions?apiVersion=2026-03-10#list-reactions-for-an-issue-comment
 https://celerium.github.io/Celerium.GitHub/site/Reactions/Get-GitHubReactionForIssueComment.html)
-- [https://docs.github.com/rest/reactions/reactions?apiVersion=2026-03-10#list-reactions-for-an-issue-comment
-https://celerium.github.io/Celerium.GitHub/site/Reactions/Get-GitHubReactionForIssueComment.html]()
 {% endraw %}

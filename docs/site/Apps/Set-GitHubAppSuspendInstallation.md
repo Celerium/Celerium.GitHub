@@ -178,6 +178,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/apps/apps?apiVersion=2026-03-10#suspend-an-app-installation
 https://celerium.github.io/Celerium.GitHub/site/Apps/Set-GitHubAppSuspendInstallation.html)
-- [https://docs.github.com/rest/apps/apps?apiVersion=2026-03-10#suspend-an-app-installation
-https://celerium.github.io/Celerium.GitHub/site/Apps/Set-GitHubAppSuspendInstallation.html]()
 {% endraw %}

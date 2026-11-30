@@ -288,6 +288,4 @@ Category: git / blobs
 
 - [](https://docs.github.com/rest/git/blobs?apiVersion=2026-03-10#create-a-blob
 https://celerium.github.io/Celerium.GitHub/site/Git/New-GitHubGitBlob.html)
-- [https://docs.github.com/rest/git/blobs?apiVersion=2026-03-10#create-a-blob
-https://celerium.github.io/Celerium.GitHub/site/Git/New-GitHubGitBlob.html]()
 {% endraw %}

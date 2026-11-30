@@ -181,6 +181,4 @@ Category: code-scanning / code-scanning
 
 - [](https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#get-information-about-a-sarif-upload
 https://celerium.github.io/Celerium.GitHub/site/CodeScanning/Get-GitHubCodeScanningSarif.html)
-- [https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#get-information-about-a-sarif-upload
-https://celerium.github.io/Celerium.GitHub/site/CodeScanning/Get-GitHubCodeScanningSarif.html]()
 {% endraw %}

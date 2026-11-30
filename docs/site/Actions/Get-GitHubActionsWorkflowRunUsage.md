@@ -197,6 +197,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#get-workflow-run-usage
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsWorkflowRunUsage.html)
-- [https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#get-workflow-run-usage
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsWorkflowRunUsage.html]()
 {% endraw %}

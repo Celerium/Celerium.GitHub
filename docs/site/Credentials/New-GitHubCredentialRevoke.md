@@ -231,6 +231,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/credentials/revoke?apiVersion=2026-03-10#revoke-a-list-of-credentials
 https://celerium.github.io/Celerium.GitHub/site/Credentials/New-GitHubCredentialRevoke.html)
-- [https://docs.github.com/rest/credentials/revoke?apiVersion=2026-03-10#revoke-a-list-of-credentials
-https://celerium.github.io/Celerium.GitHub/site/Credentials/New-GitHubCredentialRevoke.html]()
 {% endraw %}

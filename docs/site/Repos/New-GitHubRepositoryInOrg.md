@@ -845,6 +845,4 @@ Category: repos / repos
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#create-an-organization-repository
 https://celerium.github.io/Celerium.GitHub/site/Repos/New-GitHubRepositoryInOrg.html)
-- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#create-an-organization-repository
-https://celerium.github.io/Celerium.GitHub/site/Repos/New-GitHubRepositoryInOrg.html]()
 {% endraw %}

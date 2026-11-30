@@ -224,6 +224,4 @@ Category: git / refs
 
 - [](https://docs.github.com/rest/git/refs?apiVersion=2026-03-10#delete-a-reference
 https://celerium.github.io/Celerium.GitHub/site/Git/Remove-GitHubGitRef.html)
-- [https://docs.github.com/rest/git/refs?apiVersion=2026-03-10#delete-a-reference
-https://celerium.github.io/Celerium.GitHub/site/Git/Remove-GitHubGitRef.html]()
 {% endraw %}

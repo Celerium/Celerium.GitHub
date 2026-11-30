@@ -243,6 +243,4 @@ Category: agents / variables
 
 - [](https://docs.github.com/rest/agents/variables?apiVersion=2026-03-10#list-selected-repositories-for-an-organization-variable
 https://celerium.github.io/Celerium.GitHub/site/Agents/Get-GitHubAgentSelectedReposForOrgVariable.html)
-- [https://docs.github.com/rest/agents/variables?apiVersion=2026-03-10#list-selected-repositories-for-an-organization-variable
-https://celerium.github.io/Celerium.GitHub/site/Agents/Get-GitHubAgentSelectedReposForOrgVariable.html]()
 {% endraw %}

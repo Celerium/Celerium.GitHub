@@ -135,6 +135,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/apps/marketplace?apiVersion=2026-03-10#get-a-subscription-plan-for-an-account-stubbed
 https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppSubscriptionPlanForAccountStubbed.html)
-- [https://docs.github.com/rest/apps/marketplace?apiVersion=2026-03-10#get-a-subscription-plan-for-an-account-stubbed
-https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppSubscriptionPlanForAccountStubbed.html]()
 {% endraw %}

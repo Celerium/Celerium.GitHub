@@ -279,6 +279,4 @@ Category: pulls / reviews
 
 - [](https://docs.github.com/rest/pulls/reviews?apiVersion=2026-03-10#list-reviews-for-a-pull-request
 https://celerium.github.io/Celerium.GitHub/site/Pulls/Get-GitHubPullRequestReviews.html)
-- [https://docs.github.com/rest/pulls/reviews?apiVersion=2026-03-10#list-reviews-for-a-pull-request
-https://celerium.github.io/Celerium.GitHub/site/Pulls/Get-GitHubPullRequestReviews.html]()
 {% endraw %}

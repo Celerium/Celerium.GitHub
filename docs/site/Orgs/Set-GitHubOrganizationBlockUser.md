@@ -200,6 +200,4 @@ Category: orgs / blocking
 
 - [](https://docs.github.com/rest/orgs/blocking?apiVersion=2026-03-10#block-a-user-from-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Set-GitHubOrganizationBlockUser.html)
-- [https://docs.github.com/rest/orgs/blocking?apiVersion=2026-03-10#block-a-user-from-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Set-GitHubOrganizationBlockUser.html]()
 {% endraw %}

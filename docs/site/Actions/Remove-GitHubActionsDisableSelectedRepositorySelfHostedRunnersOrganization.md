@@ -205,6 +205,4 @@ Category: actions / permissions
 
 - [](https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#remove-a-repository-from-the-list-of-repositories-allowed-to-use-self-hosted-runners-in-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsDisableSelectedRepositorySelfHostedRunnersOrganization.html)
-- [https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#remove-a-repository-from-the-list-of-repositories-allowed-to-use-self-hosted-runners-in-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsDisableSelectedRepositorySelfHostedRunnersOrganization.html]()
 {% endraw %}

@@ -296,6 +296,4 @@ Category: search / search
 
 - [](https://docs.github.com/rest/search/search?apiVersion=2026-03-10#search-code
 https://celerium.github.io/Celerium.GitHub/site/Search/Get-GitHubSearchCode.html)
-- [https://docs.github.com/rest/search/search?apiVersion=2026-03-10#search-code
-https://celerium.github.io/Celerium.GitHub/site/Search/Get-GitHubSearchCode.html]()
 {% endraw %}

@@ -897,6 +897,4 @@ Category: repos / repos
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#update-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Repos/Set-GitHubRepository.html)
-- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#update-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Repos/Set-GitHubRepository.html]()
 {% endraw %}

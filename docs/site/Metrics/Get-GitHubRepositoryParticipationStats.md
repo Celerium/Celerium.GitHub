@@ -161,6 +161,4 @@ Category: metrics / statistics
 
 - [](https://docs.github.com/rest/metrics/statistics?apiVersion=2026-03-10#get-the-weekly-commit-count
 https://celerium.github.io/Celerium.GitHub/site/Metrics/Get-GitHubRepositoryParticipationStats.html)
-- [https://docs.github.com/rest/metrics/statistics?apiVersion=2026-03-10#get-the-weekly-commit-count
-https://celerium.github.io/Celerium.GitHub/site/Metrics/Get-GitHubRepositoryParticipationStats.html]()
 {% endraw %}

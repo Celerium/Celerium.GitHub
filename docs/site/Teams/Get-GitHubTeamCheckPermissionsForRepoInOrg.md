@@ -213,6 +213,4 @@ Category: teams / teams
 
 - [](https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#check-team-permissions-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamCheckPermissionsForRepoInOrg.html)
-- [https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#check-team-permissions-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamCheckPermissionsForRepoInOrg.html]()
 {% endraw %}

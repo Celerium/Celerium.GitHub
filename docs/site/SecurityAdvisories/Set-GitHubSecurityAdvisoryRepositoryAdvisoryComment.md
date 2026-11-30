@@ -323,6 +323,4 @@ Category: security-advisories / repository-advisories
 
 - [](https://docs.github.com/rest/security-advisories/repository-advisories?apiVersion=2026-03-10#update-a-repository-advisory-comment
 https://celerium.github.io/Celerium.GitHub/site/SecurityAdvisories/Set-GitHubSecurityAdvisoryRepositoryAdvisoryComment.html)
-- [https://docs.github.com/rest/security-advisories/repository-advisories?apiVersion=2026-03-10#update-a-repository-advisory-comment
-https://celerium.github.io/Celerium.GitHub/site/SecurityAdvisories/Set-GitHubSecurityAdvisoryRepositoryAdvisoryComment.html]()
 {% endraw %}

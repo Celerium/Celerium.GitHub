@@ -228,6 +228,4 @@ Category: codespaces / machines
 
 - [](https://docs.github.com/rest/codespaces/machines?apiVersion=2026-03-10#list-available-machine-types-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceRepoMachinesForAuthenticatedUser.html)
-- [https://docs.github.com/rest/codespaces/machines?apiVersion=2026-03-10#list-available-machine-types-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceRepoMachinesForAuthenticatedUser.html]()
 {% endraw %}

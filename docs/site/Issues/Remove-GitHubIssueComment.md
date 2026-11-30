@@ -228,6 +228,4 @@ Category: issues / comments
 
 - [](https://docs.github.com/rest/issues/comments?apiVersion=2026-03-10#delete-an-issue-comment
 https://celerium.github.io/Celerium.GitHub/site/Issues/Remove-GitHubIssueComment.html)
-- [https://docs.github.com/rest/issues/comments?apiVersion=2026-03-10#delete-an-issue-comment
-https://celerium.github.io/Celerium.GitHub/site/Issues/Remove-GitHubIssueComment.html]()
 {% endraw %}

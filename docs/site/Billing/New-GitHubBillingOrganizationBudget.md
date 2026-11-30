@@ -449,6 +449,4 @@ Category: billing / budgets
 
 - [](https://docs.github.com/rest/billing/budgets?apiVersion=2026-03-10#create-a-budget-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Billing/New-GitHubBillingOrganizationBudget.html)
-- [https://docs.github.com/rest/billing/budgets?apiVersion=2026-03-10#create-a-budget-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Billing/New-GitHubBillingOrganizationBudget.html]()
 {% endraw %}

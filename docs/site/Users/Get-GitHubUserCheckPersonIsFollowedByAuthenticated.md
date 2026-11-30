@@ -130,6 +130,4 @@ Boolean endpoint: returns $true for a 204 response & $false for a 404 response
 
 - [](https://docs.github.com/rest/users/followers?apiVersion=2026-03-10#check-if-a-person-is-followed-by-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserCheckPersonIsFollowedByAuthenticated.html)
-- [https://docs.github.com/rest/users/followers?apiVersion=2026-03-10#check-if-a-person-is-followed-by-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserCheckPersonIsFollowedByAuthenticated.html]()
 {% endraw %}

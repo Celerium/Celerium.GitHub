@@ -188,6 +188,4 @@ Category: collaborators / collaborators
 
 - [](https://docs.github.com/rest/collaborators/collaborators?apiVersion=2026-03-10#get-repository-permissions-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Collaborators/Get-GitHubRepositoryCollaboratorPermissionLevel.html)
-- [https://docs.github.com/rest/collaborators/collaborators?apiVersion=2026-03-10#get-repository-permissions-for-a-user
-https://celerium.github.io/Celerium.GitHub/site/Collaborators/Get-GitHubRepositoryCollaboratorPermissionLevel.html]()
 {% endraw %}

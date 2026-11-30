@@ -222,6 +222,4 @@ Category: pulls / pulls
 
 - [](https://docs.github.com/rest/pulls/pulls?apiVersion=2026-03-10#get-the-result-of-an-asynchronous-merge
 https://celerium.github.io/Celerium.GitHub/site/Pulls/Get-GitHubPullRequestMergeAsyncResult.html)
-- [https://docs.github.com/rest/pulls/pulls?apiVersion=2026-03-10#get-the-result-of-an-asynchronous-merge
-https://celerium.github.io/Celerium.GitHub/site/Pulls/Get-GitHubPullRequestMergeAsyncResult.html]()
 {% endraw %}

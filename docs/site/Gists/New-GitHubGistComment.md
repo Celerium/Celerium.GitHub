@@ -249,6 +249,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/gists/comments?apiVersion=2026-03-10#create-a-gist-comment
 https://celerium.github.io/Celerium.GitHub/site/Gists/New-GitHubGistComment.html)
-- [https://docs.github.com/rest/gists/comments?apiVersion=2026-03-10#create-a-gist-comment
-https://celerium.github.io/Celerium.GitHub/site/Gists/New-GitHubGistComment.html]()
 {% endraw %}

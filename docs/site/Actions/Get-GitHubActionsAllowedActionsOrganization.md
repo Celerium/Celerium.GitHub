@@ -135,6 +135,4 @@ Category: actions / permissions
 
 - [](https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#get-allowed-actions-and-reusable-workflows-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsAllowedActionsOrganization.html)
-- [https://docs.github.com/rest/actions/permissions?apiVersion=2026-03-10#get-allowed-actions-and-reusable-workflows-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsAllowedActionsOrganization.html]()
 {% endraw %}

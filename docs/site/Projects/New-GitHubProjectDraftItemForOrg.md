@@ -293,6 +293,4 @@ Category: projects / drafts
 
 - [](https://docs.github.com/rest/projects/drafts?apiVersion=2026-03-10#create-draft-item-for-organization-owned-project
 https://celerium.github.io/Celerium.GitHub/site/Projects/New-GitHubProjectDraftItemForOrg.html)
-- [https://docs.github.com/rest/projects/drafts?apiVersion=2026-03-10#create-draft-item-for-organization-owned-project
-https://celerium.github.io/Celerium.GitHub/site/Projects/New-GitHubProjectDraftItemForOrg.html]()
 {% endraw %}

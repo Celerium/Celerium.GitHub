@@ -19,10 +19,10 @@
     # -- MINOR version when you add functionality in a backwards-compatible manner, and
     # -- PATCH version when you make backwards-compatible bug fixes.
 
-    ModuleVersion = '1.0.0'
+    ModuleVersion = '1.0.1'
 
     # ID used to uniquely identify this module
-    GUID = 'c12f2a20-3350-46d5-ae20-68db5d56dcf2'
+    GUID = 'c12e820a-225b-482d-962f-bc47f7717f90'
 
     # Author of this module
     Author = 'David Schulte'

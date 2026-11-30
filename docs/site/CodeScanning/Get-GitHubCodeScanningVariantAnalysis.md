@@ -185,6 +185,4 @@ Category: code-scanning / code-scanning
 
 - [](https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#get-the-summary-of-a-codeql-variant-analysis
 https://celerium.github.io/Celerium.GitHub/site/CodeScanning/Get-GitHubCodeScanningVariantAnalysis.html)
-- [https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#get-the-summary-of-a-codeql-variant-analysis
-https://celerium.github.io/Celerium.GitHub/site/CodeScanning/Get-GitHubCodeScanningVariantAnalysis.html]()
 {% endraw %}

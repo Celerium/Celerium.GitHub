@@ -369,6 +369,4 @@ Category: copilot / copilot-code-review
 
 - [](https://docs.github.com/rest/copilot/copilot-code-review?apiVersion=2026-03-10#update-copilot-code-review-settings-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Set-GitHubCopilotRepositoryCodeReviewSettings.html)
-- [https://docs.github.com/rest/copilot/copilot-code-review?apiVersion=2026-03-10#update-copilot-code-review-settings-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Copilot/Set-GitHubCopilotRepositoryCodeReviewSettings.html]()
 {% endraw %}

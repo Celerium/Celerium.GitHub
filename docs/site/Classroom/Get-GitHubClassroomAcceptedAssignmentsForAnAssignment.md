@@ -134,6 +134,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/classroom/classroom?apiVersion=2026-03-10#closed---list-accepted-assignments-for-an-assignment
 https://celerium.github.io/Celerium.GitHub/site/Classroom/Get-GitHubClassroomAcceptedAssignmentsForAnAssignment.html)
-- [https://docs.github.com/rest/classroom/classroom?apiVersion=2026-03-10#closed---list-accepted-assignments-for-an-assignment
-https://celerium.github.io/Celerium.GitHub/site/Classroom/Get-GitHubClassroomAcceptedAssignmentsForAnAssignment.html]()
 {% endraw %}

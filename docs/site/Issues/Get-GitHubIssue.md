@@ -209,6 +209,4 @@ Category: issues / issues
 
 - [](https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#get-an-issue
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssue.html)
-- [https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#get-an-issue
-https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssue.html]()
 {% endraw %}

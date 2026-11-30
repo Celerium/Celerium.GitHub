@@ -184,6 +184,4 @@ Category: actions / workflow-runs
 
 - [](https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#get-the-review-history-for-a-workflow-run
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsReviewsForRun.html)
-- [https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#get-the-review-history-for-a-workflow-run
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsReviewsForRun.html]()
 {% endraw %}

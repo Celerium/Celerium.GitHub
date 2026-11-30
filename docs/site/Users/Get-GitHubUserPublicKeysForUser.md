@@ -214,6 +214,4 @@ Category: users / keys
 
 - [](https://docs.github.com/rest/users/keys?apiVersion=2026-03-10#list-public-keys-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserPublicKeysForUser.html)
-- [https://docs.github.com/rest/users/keys?apiVersion=2026-03-10#list-public-keys-for-a-user
-https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserPublicKeysForUser.html]()
 {% endraw %}

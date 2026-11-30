@@ -236,6 +236,4 @@ Category: repos / repos
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#get-all-repository-topics
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryAllTopics.html)
-- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#get-all-repository-topics
-https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryAllTopics.html]()
 {% endraw %}

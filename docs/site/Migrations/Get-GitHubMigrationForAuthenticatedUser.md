@@ -187,6 +187,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/migrations/users?apiVersion=2026-03-10#list-user-migrations
 https://celerium.github.io/Celerium.GitHub/site/Migrations/Get-GitHubMigrationForAuthenticatedUser.html)
-- [https://docs.github.com/rest/migrations/users?apiVersion=2026-03-10#list-user-migrations
-https://celerium.github.io/Celerium.GitHub/site/Migrations/Get-GitHubMigrationForAuthenticatedUser.html]()
 {% endraw %}

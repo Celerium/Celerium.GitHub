@@ -329,6 +329,4 @@ Category: actions / secrets
 
 - [](https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#create-or-update-a-repository-secret
 https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsRepoSecret.html)
-- [https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#create-or-update-a-repository-secret
-https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsRepoSecret.html]()
 {% endraw %}

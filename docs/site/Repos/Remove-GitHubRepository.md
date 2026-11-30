@@ -204,6 +204,4 @@ Category: repos / repos
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#delete-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Repos/Remove-GitHubRepository.html)
-- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#delete-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Repos/Remove-GitHubRepository.html]()
 {% endraw %}

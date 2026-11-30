@@ -210,6 +210,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/copilot/copilot-team-customizations?apiVersion=2026-03-10#delete-copilot-customizations-for-a-team
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Remove-GitHubCopilotTeamCustomizations.html)
-- [https://docs.github.com/rest/copilot/copilot-team-customizations?apiVersion=2026-03-10#delete-copilot-customizations-for-a-team
-https://celerium.github.io/Celerium.GitHub/site/Copilot/Remove-GitHubCopilotTeamCustomizations.html]()
 {% endraw %}

@@ -278,6 +278,4 @@ Category: issues / sub-issues
 
 - [](https://docs.github.com/rest/issues/sub-issues?apiVersion=2026-03-10#list-sub-issues
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueSubIssues.html)
-- [https://docs.github.com/rest/issues/sub-issues?apiVersion=2026-03-10#list-sub-issues
-https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueSubIssues.html]()
 {% endraw %}

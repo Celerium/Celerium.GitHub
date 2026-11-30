@@ -239,6 +239,4 @@ Category: actions / self-hosted-runner-groups
 
 - [](https://docs.github.com/rest/actions/self-hosted-runner-groups?apiVersion=2026-03-10#list-self-hosted-runner-groups-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsSelfHostedRunnerGroupsForOrg.html)
-- [https://docs.github.com/rest/actions/self-hosted-runner-groups?apiVersion=2026-03-10#list-self-hosted-runner-groups-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsSelfHostedRunnerGroupsForOrg.html]()
 {% endraw %}

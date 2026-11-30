@@ -134,6 +134,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/classroom/classroom?apiVersion=2026-03-10#closed---get-a-classroom
 https://celerium.github.io/Celerium.GitHub/site/Classroom/Get-GitHubClassroomAClassroom.html)
-- [https://docs.github.com/rest/classroom/classroom?apiVersion=2026-03-10#closed---get-a-classroom
-https://celerium.github.io/Celerium.GitHub/site/Classroom/Get-GitHubClassroomAClassroom.html]()
 {% endraw %}

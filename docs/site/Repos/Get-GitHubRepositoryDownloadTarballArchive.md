@@ -215,6 +215,4 @@ Category: repos / contents
 
 - [](https://docs.github.com/rest/repos/contents?apiVersion=2026-03-10#download-a-repository-archive-tar
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryDownloadTarballArchive.html)
-- [https://docs.github.com/rest/repos/contents?apiVersion=2026-03-10#download-a-repository-archive-tar
-https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryDownloadTarballArchive.html]()
 {% endraw %}

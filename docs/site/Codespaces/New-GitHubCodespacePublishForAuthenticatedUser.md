@@ -253,6 +253,4 @@ Category: codespaces / codespaces
 
 - [](https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#create-a-repository-from-an-unpublished-codespace
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/New-GitHubCodespacePublishForAuthenticatedUser.html)
-- [https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#create-a-repository-from-an-unpublished-codespace
-https://celerium.github.io/Celerium.GitHub/site/Codespaces/New-GitHubCodespacePublishForAuthenticatedUser.html]()
 {% endraw %}

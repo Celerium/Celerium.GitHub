@@ -402,6 +402,4 @@ Category: agent-automations / agent-automations
 
 - [](https://docs.github.com/rest/agent-automations/agent-automations?apiVersion=2026-03-10#list-tasks-for-an-automation-in-a-repository
 https://celerium.github.io/Celerium.GitHub/site/AgentAutomations/Get-GitHubAgentAutomationRepoAutomationTasks.html)
-- [https://docs.github.com/rest/agent-automations/agent-automations?apiVersion=2026-03-10#list-tasks-for-an-automation-in-a-repository
-https://celerium.github.io/Celerium.GitHub/site/AgentAutomations/Get-GitHubAgentAutomationRepoAutomationTasks.html]()
 {% endraw %}

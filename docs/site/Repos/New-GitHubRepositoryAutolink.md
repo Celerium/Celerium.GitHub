@@ -325,6 +325,4 @@ Category: repos / autolinks
 
 - [](https://docs.github.com/rest/repos/autolinks?apiVersion=2026-03-10#create-an-autolink-reference-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Repos/New-GitHubRepositoryAutolink.html)
-- [https://docs.github.com/rest/repos/autolinks?apiVersion=2026-03-10#create-an-autolink-reference-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Repos/New-GitHubRepositoryAutolink.html]()
 {% endraw %}

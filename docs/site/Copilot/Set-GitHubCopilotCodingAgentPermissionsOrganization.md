@@ -256,6 +256,4 @@ Category: copilot / copilot-coding-agent-management
 
 - [](https://docs.github.com/rest/copilot/copilot-coding-agent-management?apiVersion=2026-03-10#set-copilot-cloud-agent-permissions-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Set-GitHubCopilotCodingAgentPermissionsOrganization.html)
-- [https://docs.github.com/rest/copilot/copilot-coding-agent-management?apiVersion=2026-03-10#set-copilot-cloud-agent-permissions-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Copilot/Set-GitHubCopilotCodingAgentPermissionsOrganization.html]()
 {% endraw %}

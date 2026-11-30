@@ -305,6 +305,4 @@ Category: collaborators / collaborators
 
 - [](https://docs.github.com/rest/collaborators/collaborators?apiVersion=2026-03-10#list-repository-collaborators
 https://celerium.github.io/Celerium.GitHub/site/Collaborators/Get-GitHubRepositoryCollaborators.html)
-- [https://docs.github.com/rest/collaborators/collaborators?apiVersion=2026-03-10#list-repository-collaborators
-https://celerium.github.io/Celerium.GitHub/site/Collaborators/Get-GitHubRepositoryCollaborators.html]()
 {% endraw %}

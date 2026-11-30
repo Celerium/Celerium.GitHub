@@ -225,6 +225,4 @@ Category: deployments / environments
 
 - [](https://docs.github.com/rest/deployments/environments?apiVersion=2026-03-10#delete-an-environment
 https://celerium.github.io/Celerium.GitHub/site/Deployments/Remove-GitHubRepositoryAnEnvironment.html)
-- [https://docs.github.com/rest/deployments/environments?apiVersion=2026-03-10#delete-an-environment
-https://celerium.github.io/Celerium.GitHub/site/Deployments/Remove-GitHubRepositoryAnEnvironment.html]()
 {% endraw %}

@@ -214,6 +214,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/dependabot/repository-access?apiVersion=2026-03-10#lists-the-repositories-dependabot-can-access-in-an-enterprise
 https://celerium.github.io/Celerium.GitHub/site/Dependabot/Get-GitHubDependabotRepositoryAccessForEnterprise.html)
-- [https://docs.github.com/rest/dependabot/repository-access?apiVersion=2026-03-10#lists-the-repositories-dependabot-can-access-in-an-enterprise
-https://celerium.github.io/Celerium.GitHub/site/Dependabot/Get-GitHubDependabotRepositoryAccessForEnterprise.html]()
 {% endraw %}

@@ -234,6 +234,4 @@ Deprecated: this endpoint is deprecated by GitHub
 
 - [](https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#remove-a-repository-from-a-team-legacy
 https://celerium.github.io/Celerium.GitHub/site/Teams/Remove-GitHubTeamRepoLegacy.html)
-- [https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#remove-a-repository-from-a-team-legacy
-https://celerium.github.io/Celerium.GitHub/site/Teams/Remove-GitHubTeamRepoLegacy.html]()
 {% endraw %}

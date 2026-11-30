@@ -353,6 +353,4 @@ Category: users / attestations
 
 - [](https://docs.github.com/rest/users/attestations?apiVersion=2026-03-10#list-attestations-by-bulk-subject-digests
 https://celerium.github.io/Celerium.GitHub/site/Users/New-GitHubUserListAttestationsBulk.html)
-- [https://docs.github.com/rest/users/attestations?apiVersion=2026-03-10#list-attestations-by-bulk-subject-digests
-https://celerium.github.io/Celerium.GitHub/site/Users/New-GitHubUserListAttestationsBulk.html]()
 {% endraw %}

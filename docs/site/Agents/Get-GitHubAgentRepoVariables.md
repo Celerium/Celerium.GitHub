@@ -242,6 +242,4 @@ Category: agents / variables
 
 - [](https://docs.github.com/rest/agents/variables?apiVersion=2026-03-10#list-repository-variables
 https://celerium.github.io/Celerium.GitHub/site/Agents/Get-GitHubAgentRepoVariables.html)
-- [https://docs.github.com/rest/agents/variables?apiVersion=2026-03-10#list-repository-variables
-https://celerium.github.io/Celerium.GitHub/site/Agents/Get-GitHubAgentRepoVariables.html]()
 {% endraw %}

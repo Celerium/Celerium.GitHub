@@ -286,6 +286,4 @@ Category: search / search
 
 - [](https://docs.github.com/rest/search/search?apiVersion=2026-03-10#search-users
 https://celerium.github.io/Celerium.GitHub/site/Search/Get-GitHubSearchUsers.html)
-- [https://docs.github.com/rest/search/search?apiVersion=2026-03-10#search-users
-https://celerium.github.io/Celerium.GitHub/site/Search/Get-GitHubSearchUsers.html]()
 {% endraw %}

@@ -138,6 +138,4 @@ Category: agents / secrets
 
 - [](https://docs.github.com/rest/agents/secrets?apiVersion=2026-03-10#get-an-organization-public-key
 https://celerium.github.io/Celerium.GitHub/site/Agents/Get-GitHubAgentOrgPublicKey.html)
-- [https://docs.github.com/rest/agents/secrets?apiVersion=2026-03-10#get-an-organization-public-key
-https://celerium.github.io/Celerium.GitHub/site/Agents/Get-GitHubAgentOrgPublicKey.html]()
 {% endraw %}

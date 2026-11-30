@@ -233,6 +233,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/actions/cache?apiVersion=2026-03-10#set-github-actions-cache-storage-limit-for-an-enterprise
 https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsCacheStorageLimitForEnterprise.html)
-- [https://docs.github.com/rest/actions/cache?apiVersion=2026-03-10#set-github-actions-cache-storage-limit-for-an-enterprise
-https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsCacheStorageLimitForEnterprise.html]()
 {% endraw %}

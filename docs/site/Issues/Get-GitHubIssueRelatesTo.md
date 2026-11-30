@@ -278,6 +278,4 @@ Category: issues / issues
 
 - [](https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#list-issues-related-to-an-issue
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueRelatesTo.html)
-- [https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#list-issues-related-to-an-issue
-https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueRelatesTo.html]()
 {% endraw %}

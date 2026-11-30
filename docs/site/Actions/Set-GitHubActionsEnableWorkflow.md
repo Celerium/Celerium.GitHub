@@ -232,6 +232,4 @@ Category: actions / workflows
 
 - [](https://docs.github.com/rest/actions/workflows?apiVersion=2026-03-10#enable-a-workflow
 https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsEnableWorkflow.html)
-- [https://docs.github.com/rest/actions/workflows?apiVersion=2026-03-10#enable-a-workflow
-https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsEnableWorkflow.html]()
 {% endraw %}

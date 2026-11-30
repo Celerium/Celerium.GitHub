@@ -134,6 +134,4 @@ Deprecated: this endpoint is deprecated by GitHub
 
 - [](https://docs.github.com/rest/orgs/security-managers?apiVersion=2026-03-10#list-security-manager-teams
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationSecurityManagerTeams.html)
-- [https://docs.github.com/rest/orgs/security-managers?apiVersion=2026-03-10#list-security-manager-teams
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationSecurityManagerTeams.html]()
 {% endraw %}

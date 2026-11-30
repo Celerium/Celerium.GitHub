@@ -322,6 +322,4 @@ Category: actions / artifacts
 
 - [](https://docs.github.com/rest/actions/artifacts?apiVersion=2026-03-10#list-workflow-run-artifacts
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsWorkflowRunArtifacts.html)
-- [https://docs.github.com/rest/actions/artifacts?apiVersion=2026-03-10#list-workflow-run-artifacts
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsWorkflowRunArtifacts.html]()
 {% endraw %}

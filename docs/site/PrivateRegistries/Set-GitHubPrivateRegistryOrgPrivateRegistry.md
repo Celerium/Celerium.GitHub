@@ -818,6 +818,4 @@ Category: private-registries / organization-configurations
 
 - [](https://docs.github.com/rest/private-registries/organization-configurations?apiVersion=2026-03-10#update-a-private-registry-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/PrivateRegistries/Set-GitHubPrivateRegistryOrgPrivateRegistry.html)
-- [https://docs.github.com/rest/private-registries/organization-configurations?apiVersion=2026-03-10#update-a-private-registry-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/PrivateRegistries/Set-GitHubPrivateRegistryOrgPrivateRegistry.html]()
 {% endraw %}

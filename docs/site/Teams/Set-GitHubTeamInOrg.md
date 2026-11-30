@@ -410,6 +410,4 @@ Category: teams / teams
 
 - [](https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#update-a-team
 https://celerium.github.io/Celerium.GitHub/site/Teams/Set-GitHubTeamInOrg.html)
-- [https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#update-a-team
-https://celerium.github.io/Celerium.GitHub/site/Teams/Set-GitHubTeamInOrg.html]()
 {% endraw %}

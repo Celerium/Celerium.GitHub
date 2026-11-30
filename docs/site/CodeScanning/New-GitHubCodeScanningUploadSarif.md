@@ -466,6 +466,4 @@ Category: code-scanning / code-scanning
 
 - [](https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#upload-an-analysis-as-sarif-data
 https://celerium.github.io/Celerium.GitHub/site/CodeScanning/New-GitHubCodeScanningUploadSarif.html)
-- [https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#upload-an-analysis-as-sarif-data
-https://celerium.github.io/Celerium.GitHub/site/CodeScanning/New-GitHubCodeScanningUploadSarif.html]()
 {% endraw %}

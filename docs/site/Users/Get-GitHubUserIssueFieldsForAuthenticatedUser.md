@@ -105,6 +105,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/issue-fields?apiVersion=2026-03-10#list-issue-fields
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserIssueFieldsForAuthenticatedUser.html)
-- [https://docs.github.com/rest/users/issue-fields?apiVersion=2026-03-10#list-issue-fields
-https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserIssueFieldsForAuthenticatedUser.html]()
 {% endraw %}

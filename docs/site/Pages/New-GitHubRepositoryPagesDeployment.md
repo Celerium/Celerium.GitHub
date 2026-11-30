@@ -378,6 +378,4 @@ Category: pages / pages
 
 - [](https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#create-a-github-pages-deployment
 https://celerium.github.io/Celerium.GitHub/site/Pages/New-GitHubRepositoryPagesDeployment.html)
-- [https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#create-a-github-pages-deployment
-https://celerium.github.io/Celerium.GitHub/site/Pages/New-GitHubRepositoryPagesDeployment.html]()
 {% endraw %}

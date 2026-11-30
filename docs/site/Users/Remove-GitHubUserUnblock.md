@@ -175,6 +175,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/blocking?apiVersion=2026-03-10#unblock-a-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Remove-GitHubUserUnblock.html)
-- [https://docs.github.com/rest/users/blocking?apiVersion=2026-03-10#unblock-a-user
-https://celerium.github.io/Celerium.GitHub/site/Users/Remove-GitHubUserUnblock.html]()
 {% endraw %}

@@ -241,6 +241,4 @@ Category: orgs / rules
 
 - [](https://docs.github.com/rest/orgs/rules?apiVersion=2026-03-10#get-organization-ruleset-history
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationOrgRulesetHistory.html)
-- [https://docs.github.com/rest/orgs/rules?apiVersion=2026-03-10#get-organization-ruleset-history
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationOrgRulesetHistory.html]()
 {% endraw %}

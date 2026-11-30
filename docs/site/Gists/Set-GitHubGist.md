@@ -267,6 +267,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/gists/gists?apiVersion=2026-03-10#update-a-gist
 https://celerium.github.io/Celerium.GitHub/site/Gists/Set-GitHubGist.html)
-- [https://docs.github.com/rest/gists/gists?apiVersion=2026-03-10#update-a-gist
-https://celerium.github.io/Celerium.GitHub/site/Gists/Set-GitHubGist.html]()
 {% endraw %}

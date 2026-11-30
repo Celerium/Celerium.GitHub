@@ -432,6 +432,4 @@ Category: git / tags
 
 - [](https://docs.github.com/rest/git/tags?apiVersion=2026-03-10#create-a-tag-object
 https://celerium.github.io/Celerium.GitHub/site/Git/New-GitHubGitTag.html)
-- [https://docs.github.com/rest/git/tags?apiVersion=2026-03-10#create-a-tag-object
-https://celerium.github.io/Celerium.GitHub/site/Git/New-GitHubGitTag.html]()
 {% endraw %}

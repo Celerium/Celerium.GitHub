@@ -275,6 +275,4 @@ Category: checks / suites
 
 - [](https://docs.github.com/rest/checks/suites?apiVersion=2026-03-10#create-a-check-suite
 https://celerium.github.io/Celerium.GitHub/site/Checks/New-GitHubCheckSuite.html)
-- [https://docs.github.com/rest/checks/suites?apiVersion=2026-03-10#create-a-check-suite
-https://celerium.github.io/Celerium.GitHub/site/Checks/New-GitHubCheckSuite.html]()
 {% endraw %}

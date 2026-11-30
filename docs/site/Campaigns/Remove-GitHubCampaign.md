@@ -207,6 +207,4 @@ Category: campaigns / campaigns
 
 - [](https://docs.github.com/rest/campaigns/campaigns?apiVersion=2026-03-10#delete-a-campaign-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Campaigns/Remove-GitHubCampaign.html)
-- [https://docs.github.com/rest/campaigns/campaigns?apiVersion=2026-03-10#delete-a-campaign-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Campaigns/Remove-GitHubCampaign.html]()
 {% endraw %}

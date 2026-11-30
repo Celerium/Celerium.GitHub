@@ -233,6 +233,4 @@ Category: orgs / webhooks
 
 - [](https://docs.github.com/rest/orgs/webhooks?apiVersion=2026-03-10#redeliver-a-delivery-for-an-organization-webhook
 https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationRedeliverWebhookDelivery.html)
-- [https://docs.github.com/rest/orgs/webhooks?apiVersion=2026-03-10#redeliver-a-delivery-for-an-organization-webhook
-https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationRedeliverWebhookDelivery.html]()
 {% endraw %}

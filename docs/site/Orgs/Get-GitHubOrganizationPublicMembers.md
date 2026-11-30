@@ -214,6 +214,4 @@ Category: orgs / members
 
 - [](https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#list-public-organization-members
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationPublicMembers.html)
-- [https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#list-public-organization-members
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationPublicMembers.html]()
 {% endraw %}

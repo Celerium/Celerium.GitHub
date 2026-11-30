@@ -206,6 +206,4 @@ Category: codespaces / codespaces
 
 - [](https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#check-if-permissions-defined-by-a-devcontainer-have-been-accepted-by-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceCheckPermissionsForDevcontainer.html)
-- [https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#check-if-permissions-defined-by-a-devcontainer-have-been-accepted-by-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceCheckPermissionsForDevcontainer.html]()
 {% endraw %}

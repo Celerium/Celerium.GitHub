@@ -132,6 +132,4 @@ Category: interactions / orgs
 
 - [](https://docs.github.com/rest/interactions/orgs?apiVersion=2026-03-10#get-interaction-restrictions-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Interactions/Get-GitHubInteractionRestrictionsForOrg.html)
-- [https://docs.github.com/rest/interactions/orgs?apiVersion=2026-03-10#get-interaction-restrictions-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Interactions/Get-GitHubInteractionRestrictionsForOrg.html]()
 {% endraw %}

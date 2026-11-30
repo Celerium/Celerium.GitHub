@@ -305,6 +305,4 @@ Category: secret-scanning / secret-scanning
 
 - [](https://docs.github.com/rest/secret-scanning/secret-scanning?apiVersion=2026-03-10#create-a-push-protection-bypass
 https://celerium.github.io/Celerium.GitHub/site/SecretScanning/New-GitHubSecretScanningPushProtectionBypass.html)
-- [https://docs.github.com/rest/secret-scanning/secret-scanning?apiVersion=2026-03-10#create-a-push-protection-bypass
-https://celerium.github.io/Celerium.GitHub/site/SecretScanning/New-GitHubSecretScanningPushProtectionBypass.html]()
 {% endraw %}

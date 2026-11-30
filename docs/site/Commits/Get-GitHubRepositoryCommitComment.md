@@ -196,6 +196,4 @@ Category: commits / comments
 
 - [](https://docs.github.com/rest/commits/comments?apiVersion=2026-03-10#get-a-commit-comment
 https://celerium.github.io/Celerium.GitHub/site/Commits/Get-GitHubRepositoryCommitComment.html)
-- [https://docs.github.com/rest/commits/comments?apiVersion=2026-03-10#get-a-commit-comment
-https://celerium.github.io/Celerium.GitHub/site/Commits/Get-GitHubRepositoryCommitComment.html]()
 {% endraw %}

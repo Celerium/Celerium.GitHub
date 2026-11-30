@@ -234,6 +234,4 @@ Category: agents / variables
 
 - [](https://docs.github.com/rest/agents/variables?apiVersion=2026-03-10#remove-selected-repository-from-an-organization-variable
 https://celerium.github.io/Celerium.GitHub/site/Agents/Remove-GitHubAgentSelectedRepoFromOrgVariable.html)
-- [https://docs.github.com/rest/agents/variables?apiVersion=2026-03-10#remove-selected-repository-from-an-organization-variable
-https://celerium.github.io/Celerium.GitHub/site/Agents/Remove-GitHubAgentSelectedRepoFromOrgVariable.html]()
 {% endraw %}

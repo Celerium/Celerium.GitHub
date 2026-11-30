@@ -264,6 +264,4 @@ Category: pulls / reviews
 
 - [](https://docs.github.com/rest/pulls/reviews?apiVersion=2026-03-10#delete-a-pending-review-for-a-pull-request
 https://celerium.github.io/Celerium.GitHub/site/Pulls/Remove-GitHubPullRequestPendingReview.html)
-- [https://docs.github.com/rest/pulls/reviews?apiVersion=2026-03-10#delete-a-pending-review-for-a-pull-request
-https://celerium.github.io/Celerium.GitHub/site/Pulls/Remove-GitHubPullRequestPendingReview.html]()
 {% endraw %}

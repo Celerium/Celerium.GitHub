@@ -251,6 +251,4 @@ Category: actions / cache
 
 - [](https://docs.github.com/rest/actions/cache?apiVersion=2026-03-10#delete-github-actions-caches-for-a-repository-using-a-cache-key
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsCacheByKey.html)
-- [https://docs.github.com/rest/actions/cache?apiVersion=2026-03-10#delete-github-actions-caches-for-a-repository-using-a-cache-key
-https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsCacheByKey.html]()
 {% endraw %}

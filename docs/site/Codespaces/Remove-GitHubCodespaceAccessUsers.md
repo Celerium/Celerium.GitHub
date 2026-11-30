@@ -251,6 +251,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/organizations?apiVersion=2026-03-10#remove-users-from-codespaces-access-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Remove-GitHubCodespaceAccessUsers.html)
-- [https://docs.github.com/rest/codespaces/organizations?apiVersion=2026-03-10#remove-users-from-codespaces-access-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Codespaces/Remove-GitHubCodespaceAccessUsers.html]()
 {% endraw %}

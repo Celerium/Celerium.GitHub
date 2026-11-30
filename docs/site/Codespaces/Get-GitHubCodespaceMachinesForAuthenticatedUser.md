@@ -133,6 +133,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/machines?apiVersion=2026-03-10#list-machine-types-for-a-codespace
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceMachinesForAuthenticatedUser.html)
-- [https://docs.github.com/rest/codespaces/machines?apiVersion=2026-03-10#list-machine-types-for-a-codespace
-https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceMachinesForAuthenticatedUser.html]()
 {% endraw %}

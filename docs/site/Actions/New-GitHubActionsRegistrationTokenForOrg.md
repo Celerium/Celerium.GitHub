@@ -185,6 +185,4 @@ Category: actions / self-hosted-runners
 
 - [](https://docs.github.com/rest/actions/self-hosted-runners?apiVersion=2026-03-10#create-a-registration-token-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsRegistrationTokenForOrg.html)
-- [https://docs.github.com/rest/actions/self-hosted-runners?apiVersion=2026-03-10#create-a-registration-token-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsRegistrationTokenForOrg.html]()
 {% endraw %}

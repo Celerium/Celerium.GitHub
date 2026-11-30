@@ -265,6 +265,4 @@ Category: projects / fields
 
 - [](https://docs.github.com/rest/projects/fields?apiVersion=2026-03-10#list-project-fields-for-organization
 https://celerium.github.io/Celerium.GitHub/site/Projects/Get-GitHubProjectFieldsForOrg.html)
-- [https://docs.github.com/rest/projects/fields?apiVersion=2026-03-10#list-project-fields-for-organization
-https://celerium.github.io/Celerium.GitHub/site/Projects/Get-GitHubProjectFieldsForOrg.html]()
 {% endraw %}

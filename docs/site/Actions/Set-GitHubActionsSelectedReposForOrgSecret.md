@@ -277,6 +277,4 @@ Category: actions / secrets
 
 - [](https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#set-selected-repositories-for-an-organization-secret
 https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsSelectedReposForOrgSecret.html)
-- [https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#set-selected-repositories-for-an-organization-secret
-https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsSelectedReposForOrgSecret.html]()
 {% endraw %}

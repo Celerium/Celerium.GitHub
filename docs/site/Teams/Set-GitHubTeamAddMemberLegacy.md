@@ -219,6 +219,4 @@ Deprecated: this endpoint is deprecated by GitHub
 
 - [](https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#add-team-member-legacy
 https://celerium.github.io/Celerium.GitHub/site/Teams/Set-GitHubTeamAddMemberLegacy.html)
-- [https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#add-team-member-legacy
-https://celerium.github.io/Celerium.GitHub/site/Teams/Set-GitHubTeamAddMemberLegacy.html]()
 {% endraw %}

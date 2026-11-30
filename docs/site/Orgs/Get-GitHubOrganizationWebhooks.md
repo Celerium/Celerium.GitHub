@@ -220,6 +220,4 @@ Category: orgs / webhooks
 
 - [](https://docs.github.com/rest/orgs/webhooks?apiVersion=2026-03-10#list-organization-webhooks
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationWebhooks.html)
-- [https://docs.github.com/rest/orgs/webhooks?apiVersion=2026-03-10#list-organization-webhooks
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationWebhooks.html]()
 {% endraw %}

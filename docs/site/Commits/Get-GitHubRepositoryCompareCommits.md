@@ -342,6 +342,4 @@ Category: commits / commits
 
 - [](https://docs.github.com/rest/commits/commits?apiVersion=2026-03-10#compare-two-commits
 https://celerium.github.io/Celerium.GitHub/site/Commits/Get-GitHubRepositoryCompareCommits.html)
-- [https://docs.github.com/rest/commits/commits?apiVersion=2026-03-10#compare-two-commits
-https://celerium.github.io/Celerium.GitHub/site/Commits/Get-GitHubRepositoryCompareCommits.html]()
 {% endraw %}

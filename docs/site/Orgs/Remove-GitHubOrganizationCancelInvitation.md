@@ -206,6 +206,4 @@ Category: orgs / members
 
 - [](https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#cancel-an-organization-invitation
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationCancelInvitation.html)
-- [https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#cancel-an-organization-invitation
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationCancelInvitation.html]()
 {% endraw %}

@@ -238,6 +238,4 @@ Category: orgs / api-insights
 
 - [](https://docs.github.com/rest/orgs/api-insights?apiVersion=2026-03-10#get-summary-stats-by-actor
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubApiInsightSummaryStatsByActor.html)
-- [https://docs.github.com/rest/orgs/api-insights?apiVersion=2026-03-10#get-summary-stats-by-actor
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubApiInsightSummaryStatsByActor.html]()
 {% endraw %}

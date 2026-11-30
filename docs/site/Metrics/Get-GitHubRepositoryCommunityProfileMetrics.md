@@ -167,6 +167,4 @@ Category: metrics / community
 
 - [](https://docs.github.com/rest/metrics/community?apiVersion=2026-03-10#get-community-profile-metrics
 https://celerium.github.io/Celerium.GitHub/site/Metrics/Get-GitHubRepositoryCommunityProfileMetrics.html)
-- [https://docs.github.com/rest/metrics/community?apiVersion=2026-03-10#get-community-profile-metrics
-https://celerium.github.io/Celerium.GitHub/site/Metrics/Get-GitHubRepositoryCommunityProfileMetrics.html]()
 {% endraw %}

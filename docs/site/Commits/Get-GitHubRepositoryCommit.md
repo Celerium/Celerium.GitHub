@@ -328,6 +328,4 @@ Category: commits / commits
 
 - [](https://docs.github.com/rest/commits/commits?apiVersion=2026-03-10#get-a-commit
 https://celerium.github.io/Celerium.GitHub/site/Commits/Get-GitHubRepositoryCommit.html)
-- [https://docs.github.com/rest/commits/commits?apiVersion=2026-03-10#get-a-commit
-https://celerium.github.io/Celerium.GitHub/site/Commits/Get-GitHubRepositoryCommit.html]()
 {% endraw %}

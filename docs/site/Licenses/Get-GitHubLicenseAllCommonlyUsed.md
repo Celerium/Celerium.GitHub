@@ -210,6 +210,4 @@ Category: licenses / licenses
 
 - [](https://docs.github.com/rest/licenses/licenses?apiVersion=2026-03-10#get-all-commonly-used-licenses
 https://celerium.github.io/Celerium.GitHub/site/Licenses/Get-GitHubLicenseAllCommonlyUsed.html)
-- [https://docs.github.com/rest/licenses/licenses?apiVersion=2026-03-10#get-all-commonly-used-licenses
-https://celerium.github.io/Celerium.GitHub/site/Licenses/Get-GitHubLicenseAllCommonlyUsed.html]()
 {% endraw %}

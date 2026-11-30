@@ -103,6 +103,4 @@ Category: gitignore / gitignore
 
 - [](https://docs.github.com/rest/gitignore/gitignore?apiVersion=2026-03-10#get-all-gitignore-templates
 https://celerium.github.io/Celerium.GitHub/site/Gitignore/Get-GitHubGitignoreAllTemplates.html)
-- [https://docs.github.com/rest/gitignore/gitignore?apiVersion=2026-03-10#get-all-gitignore-templates
-https://celerium.github.io/Celerium.GitHub/site/Gitignore/Get-GitHubGitignoreAllTemplates.html]()
 {% endraw %}

@@ -131,6 +131,4 @@ Category: actions / hosted-runners
 
 - [](https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#get-github-owned-images-for-github-hosted-runners-in-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsHostedRunnersGithubOwnedImagesForOrg.html)
-- [https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#get-github-owned-images-for-github-hosted-runners-in-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsHostedRunnersGithubOwnedImagesForOrg.html]()
 {% endraw %}

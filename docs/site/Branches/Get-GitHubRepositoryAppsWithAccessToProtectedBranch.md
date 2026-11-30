@@ -185,6 +185,4 @@ Category: branches / branch-protection
 
 - [](https://docs.github.com/rest/branches/branch-protection?apiVersion=2026-03-10#get-apps-with-access-to-the-protected-branch
 https://celerium.github.io/Celerium.GitHub/site/Branches/Get-GitHubRepositoryAppsWithAccessToProtectedBranch.html)
-- [https://docs.github.com/rest/branches/branch-protection?apiVersion=2026-03-10#get-apps-with-access-to-the-protected-branch
-https://celerium.github.io/Celerium.GitHub/site/Branches/Get-GitHubRepositoryAppsWithAccessToProtectedBranch.html]()
 {% endraw %}

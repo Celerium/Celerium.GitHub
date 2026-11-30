@@ -260,6 +260,4 @@ Category: projects / projects
 
 - [](https://docs.github.com/rest/projects/projects?apiVersion=2026-03-10#list-projects-for-user
 https://celerium.github.io/Celerium.GitHub/site/Projects/Get-GitHubProjectForUserList.html)
-- [https://docs.github.com/rest/projects/projects?apiVersion=2026-03-10#list-projects-for-user
-https://celerium.github.io/Celerium.GitHub/site/Projects/Get-GitHubProjectForUserList.html]()
 {% endraw %}

@@ -225,6 +225,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/organizations?apiVersion=2026-03-10#delete-a-codespace-from-the-organization
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Remove-GitHubCodespaceFromOrganization.html)
-- [https://docs.github.com/rest/codespaces/organizations?apiVersion=2026-03-10#delete-a-codespace-from-the-organization
-https://celerium.github.io/Celerium.GitHub/site/Codespaces/Remove-GitHubCodespaceFromOrganization.html]()
 {% endraw %}

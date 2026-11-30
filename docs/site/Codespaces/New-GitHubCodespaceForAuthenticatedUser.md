@@ -485,6 +485,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#create-a-codespace-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/New-GitHubCodespaceForAuthenticatedUser.html)
-- [https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#create-a-codespace-for-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Codespaces/New-GitHubCodespaceForAuthenticatedUser.html]()
 {% endraw %}

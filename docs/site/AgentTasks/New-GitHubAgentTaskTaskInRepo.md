@@ -404,6 +404,4 @@ Category: agent-tasks / agent-tasks
 
 - [](https://docs.github.com/rest/agent-tasks/agent-tasks?apiVersion=2026-03-10#start-a-task
 https://celerium.github.io/Celerium.GitHub/site/AgentTasks/New-GitHubAgentTaskTaskInRepo.html)
-- [https://docs.github.com/rest/agent-tasks/agent-tasks?apiVersion=2026-03-10#start-a-task
-https://celerium.github.io/Celerium.GitHub/site/AgentTasks/New-GitHubAgentTaskTaskInRepo.html]()
 {% endraw %}

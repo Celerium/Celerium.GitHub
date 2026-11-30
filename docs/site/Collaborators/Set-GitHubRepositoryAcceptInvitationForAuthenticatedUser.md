@@ -174,6 +174,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/collaborators/invitations?apiVersion=2026-03-10#accept-a-repository-invitation
 https://celerium.github.io/Celerium.GitHub/site/Collaborators/Set-GitHubRepositoryAcceptInvitationForAuthenticatedUser.html)
-- [https://docs.github.com/rest/collaborators/invitations?apiVersion=2026-03-10#accept-a-repository-invitation
-https://celerium.github.io/Celerium.GitHub/site/Collaborators/Set-GitHubRepositoryAcceptInvitationForAuthenticatedUser.html]()
 {% endraw %}

@@ -202,6 +202,4 @@ Category: orgs / members
 
 - [](https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#remove-an-organization-member
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationMember.html)
-- [https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#remove-an-organization-member
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationMember.html]()
 {% endraw %}

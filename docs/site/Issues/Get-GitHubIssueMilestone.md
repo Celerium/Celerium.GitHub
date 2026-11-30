@@ -183,6 +183,4 @@ Category: issues / milestones
 
 - [](https://docs.github.com/rest/issues/milestones?apiVersion=2026-03-10#get-a-milestone
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueMilestone.html)
-- [https://docs.github.com/rest/issues/milestones?apiVersion=2026-03-10#get-a-milestone
-https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueMilestone.html]()
 {% endraw %}

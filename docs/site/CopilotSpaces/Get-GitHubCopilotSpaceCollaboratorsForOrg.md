@@ -169,6 +169,4 @@ Category: copilot-spaces / collaborators
 
 - [](https://docs.github.com/rest/copilot-spaces/collaborators?apiVersion=2026-03-10#list-collaborators-for-an-organization-copilot-space
 https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Get-GitHubCopilotSpaceCollaboratorsForOrg.html)
-- [https://docs.github.com/rest/copilot-spaces/collaborators?apiVersion=2026-03-10#list-collaborators-for-an-organization-copilot-space
-https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Get-GitHubCopilotSpaceCollaboratorsForOrg.html]()
 {% endraw %}

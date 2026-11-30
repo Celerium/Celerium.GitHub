@@ -414,6 +414,4 @@ Category: orgs / personal-access-tokens
 
 - [](https://docs.github.com/rest/orgs/personal-access-tokens?apiVersion=2026-03-10#list-fine-grained-personal-access-tokens-with-access-to-organization-resources
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationPatGrants.html)
-- [https://docs.github.com/rest/orgs/personal-access-tokens?apiVersion=2026-03-10#list-fine-grained-personal-access-tokens-with-access-to-organization-resources
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationPatGrants.html]()
 {% endraw %}

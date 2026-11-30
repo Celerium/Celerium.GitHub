@@ -187,6 +187,4 @@ Category: teams / members
 
 - [](https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#get-team-membership-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamMembershipForUserInOrg.html)
-- [https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#get-team-membership-for-a-user
-https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamMembershipForUserInOrg.html]()
 {% endraw %}

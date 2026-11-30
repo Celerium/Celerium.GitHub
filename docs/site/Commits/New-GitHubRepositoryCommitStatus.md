@@ -368,6 +368,4 @@ Category: commits / statuses
 
 - [](https://docs.github.com/rest/commits/statuses?apiVersion=2026-03-10#create-a-commit-status
 https://celerium.github.io/Celerium.GitHub/site/Commits/New-GitHubRepositoryCommitStatus.html)
-- [https://docs.github.com/rest/commits/statuses?apiVersion=2026-03-10#create-a-commit-status
-https://celerium.github.io/Celerium.GitHub/site/Commits/New-GitHubRepositoryCommitStatus.html]()
 {% endraw %}

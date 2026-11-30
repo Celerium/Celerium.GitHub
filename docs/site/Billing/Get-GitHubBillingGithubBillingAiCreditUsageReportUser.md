@@ -258,6 +258,4 @@ Category: billing / usage
 
 - [](https://docs.github.com/rest/billing/usage?apiVersion=2026-03-10#get-billing-ai-credit-usage-report-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Billing/Get-GitHubBillingGithubBillingAiCreditUsageReportUser.html)
-- [https://docs.github.com/rest/billing/usage?apiVersion=2026-03-10#get-billing-ai-credit-usage-report-for-a-user
-https://celerium.github.io/Celerium.GitHub/site/Billing/Get-GitHubBillingGithubBillingAiCreditUsageReportUser.html]()
 {% endraw %}

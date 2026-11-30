@@ -897,6 +897,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/code-security/configurations?apiVersion=2026-03-10#update-a-custom-code-security-configuration-for-an-enterprise
 https://celerium.github.io/Celerium.GitHub/site/CodeSecurity/Set-GitHubCodeSecurityEnterpriseConfiguration.html)
-- [https://docs.github.com/rest/code-security/configurations?apiVersion=2026-03-10#update-a-custom-code-security-configuration-for-an-enterprise
-https://celerium.github.io/Celerium.GitHub/site/CodeSecurity/Set-GitHubCodeSecurityEnterpriseConfiguration.html]()
 {% endraw %}

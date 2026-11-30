@@ -358,6 +358,4 @@ Category: pulls / reviews
 
 - [](https://docs.github.com/rest/pulls/reviews?apiVersion=2026-03-10#dismiss-a-review-for-a-pull-request
 https://celerium.github.io/Celerium.GitHub/site/Pulls/Set-GitHubPullRequestDismissReview.html)
-- [https://docs.github.com/rest/pulls/reviews?apiVersion=2026-03-10#dismiss-a-review-for-a-pull-request
-https://celerium.github.io/Celerium.GitHub/site/Pulls/Set-GitHubPullRequestDismissReview.html]()
 {% endraw %}

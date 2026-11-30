@@ -275,6 +275,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/organizations?apiVersion=2026-03-10#manage-access-control-for-organization-codespaces
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Set-GitHubCodespaceAccess.html)
-- [https://docs.github.com/rest/codespaces/organizations?apiVersion=2026-03-10#manage-access-control-for-organization-codespaces
-https://celerium.github.io/Celerium.GitHub/site/Codespaces/Set-GitHubCodespaceAccess.html]()
 {% endraw %}

@@ -163,6 +163,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/migrations/users?apiVersion=2026-03-10#get-a-user-migration-status
 https://celerium.github.io/Celerium.GitHub/site/Migrations/Get-GitHubMigrationStatusForAuthenticatedUser.html)
-- [https://docs.github.com/rest/migrations/users?apiVersion=2026-03-10#get-a-user-migration-status
-https://celerium.github.io/Celerium.GitHub/site/Migrations/Get-GitHubMigrationStatusForAuthenticatedUser.html]()
 {% endraw %}

@@ -508,6 +508,4 @@ Category: checks / runs
 
 - [](https://docs.github.com/rest/checks/runs?apiVersion=2026-03-10#create-a-check-run
 https://celerium.github.io/Celerium.GitHub/site/Checks/New-GitHubCheck.html)
-- [https://docs.github.com/rest/checks/runs?apiVersion=2026-03-10#create-a-check-run
-https://celerium.github.io/Celerium.GitHub/site/Checks/New-GitHubCheck.html]()
 {% endraw %}

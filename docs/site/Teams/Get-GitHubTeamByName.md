@@ -158,6 +158,4 @@ Category: teams / teams
 
 - [](https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#get-a-team-by-name
 https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamByName.html)
-- [https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#get-a-team-by-name
-https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamByName.html]()
 {% endraw %}

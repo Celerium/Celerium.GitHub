@@ -158,6 +158,4 @@ Category: releases / releases
 
 - [](https://docs.github.com/rest/releases/releases?apiVersion=2026-03-10#get-the-latest-release
 https://celerium.github.io/Celerium.GitHub/site/Releases/Get-GitHubRepositoryLatestRelease.html)
-- [https://docs.github.com/rest/releases/releases?apiVersion=2026-03-10#get-the-latest-release
-https://celerium.github.io/Celerium.GitHub/site/Releases/Get-GitHubRepositoryLatestRelease.html]()
 {% endraw %}

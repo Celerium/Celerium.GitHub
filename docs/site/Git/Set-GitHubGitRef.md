@@ -313,6 +313,4 @@ Category: git / refs
 
 - [](https://docs.github.com/rest/git/refs?apiVersion=2026-03-10#update-a-reference
 https://celerium.github.io/Celerium.GitHub/site/Git/Set-GitHubGitRef.html)
-- [https://docs.github.com/rest/git/refs?apiVersion=2026-03-10#update-a-reference
-https://celerium.github.io/Celerium.GitHub/site/Git/Set-GitHubGitRef.html]()
 {% endraw %}

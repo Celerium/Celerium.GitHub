@@ -113,6 +113,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/users?apiVersion=2026-03-10#get-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserAuthenticated.html)
-- [https://docs.github.com/rest/users/users?apiVersion=2026-03-10#get-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserAuthenticated.html]()
 {% endraw %}

@@ -202,6 +202,4 @@ Deprecated: this endpoint is deprecated by GitHub
 
 - [](https://docs.github.com/rest/orgs/security-managers?apiVersion=2026-03-10#add-a-security-manager-team
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Set-GitHubOrganizationAddSecurityManagerTeam.html)
-- [https://docs.github.com/rest/orgs/security-managers?apiVersion=2026-03-10#add-a-security-manager-team
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Set-GitHubOrganizationAddSecurityManagerTeam.html]()
 {% endraw %}

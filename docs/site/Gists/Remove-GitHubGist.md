@@ -173,6 +173,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/gists/gists?apiVersion=2026-03-10#delete-a-gist
 https://celerium.github.io/Celerium.GitHub/site/Gists/Remove-GitHubGist.html)
-- [https://docs.github.com/rest/gists/gists?apiVersion=2026-03-10#delete-a-gist
-https://celerium.github.io/Celerium.GitHub/site/Gists/Remove-GitHubGist.html]()
 {% endraw %}

@@ -252,6 +252,4 @@ Category: actions / secrets
 
 - [](https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#delete-an-environment-secret
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsEnvironmentSecret.html)
-- [https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#delete-an-environment-secret
-https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsEnvironmentSecret.html]()
 {% endraw %}

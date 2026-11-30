@@ -264,6 +264,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/copilot/copilot-coding-agent-management?apiVersion=2026-03-10#add-organizations-to-the-enterprise-coding-agent-policy
 https://celerium.github.io/Celerium.GitHub/site/Copilot/New-GitHubCopilotAddOrganizationsToEnterpriseCodingAgentPolicy.html)
-- [https://docs.github.com/rest/copilot/copilot-coding-agent-management?apiVersion=2026-03-10#add-organizations-to-the-enterprise-coding-agent-policy
-https://celerium.github.io/Celerium.GitHub/site/Copilot/New-GitHubCopilotAddOrganizationsToEnterpriseCodingAgentPolicy.html]()
 {% endraw %}

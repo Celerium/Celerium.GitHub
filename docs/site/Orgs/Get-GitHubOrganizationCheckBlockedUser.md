@@ -156,6 +156,4 @@ Boolean endpoint: returns $true for a 204 response & $false for a 404 response
 
 - [](https://docs.github.com/rest/orgs/blocking?apiVersion=2026-03-10#check-if-a-user-is-blocked-by-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationCheckBlockedUser.html)
-- [https://docs.github.com/rest/orgs/blocking?apiVersion=2026-03-10#check-if-a-user-is-blocked-by-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationCheckBlockedUser.html]()
 {% endraw %}

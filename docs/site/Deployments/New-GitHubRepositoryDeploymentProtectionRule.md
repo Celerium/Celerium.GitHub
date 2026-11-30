@@ -285,6 +285,4 @@ Category: deployments / protection-rules
 
 - [](https://docs.github.com/rest/deployments/protection-rules?apiVersion=2026-03-10#create-a-custom-deployment-protection-rule-on-an-environment
 https://celerium.github.io/Celerium.GitHub/site/Deployments/New-GitHubRepositoryDeploymentProtectionRule.html)
-- [https://docs.github.com/rest/deployments/protection-rules?apiVersion=2026-03-10#create-a-custom-deployment-protection-rule-on-an-environment
-https://celerium.github.io/Celerium.GitHub/site/Deployments/New-GitHubRepositoryDeploymentProtectionRule.html]()
 {% endraw %}

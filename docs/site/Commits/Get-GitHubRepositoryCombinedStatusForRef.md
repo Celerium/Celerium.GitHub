@@ -271,6 +271,4 @@ Category: commits / statuses
 
 - [](https://docs.github.com/rest/commits/statuses?apiVersion=2026-03-10#get-the-combined-status-for-a-specific-reference
 https://celerium.github.io/Celerium.GitHub/site/Commits/Get-GitHubRepositoryCombinedStatusForRef.html)
-- [https://docs.github.com/rest/commits/statuses?apiVersion=2026-03-10#get-the-combined-status-for-a-specific-reference
-https://celerium.github.io/Celerium.GitHub/site/Commits/Get-GitHubRepositoryCombinedStatusForRef.html]()
 {% endraw %}

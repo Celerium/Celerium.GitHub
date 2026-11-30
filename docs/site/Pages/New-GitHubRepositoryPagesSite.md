@@ -283,6 +283,4 @@ Category: pages / pages
 
 - [](https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#create-a-apiname-pages-site
 https://celerium.github.io/Celerium.GitHub/site/Pages/New-GitHubRepositoryPagesSite.html)
-- [https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#create-a-apiname-pages-site
-https://celerium.github.io/Celerium.GitHub/site/Pages/New-GitHubRepositoryPagesSite.html]()
 {% endraw %}

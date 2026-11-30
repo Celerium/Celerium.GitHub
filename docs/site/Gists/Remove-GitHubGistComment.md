@@ -201,6 +201,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/gists/comments?apiVersion=2026-03-10#delete-a-gist-comment
 https://celerium.github.io/Celerium.GitHub/site/Gists/Remove-GitHubGistComment.html)
-- [https://docs.github.com/rest/gists/comments?apiVersion=2026-03-10#delete-a-gist-comment
-https://celerium.github.io/Celerium.GitHub/site/Gists/Remove-GitHubGistComment.html]()
 {% endraw %}

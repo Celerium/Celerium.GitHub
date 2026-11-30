@@ -234,6 +234,4 @@ Category: actions / variables
 
 - [](https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#remove-selected-repository-from-an-organization-variable
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsSelectedRepoFromOrgVariable.html)
-- [https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#remove-selected-repository-from-an-organization-variable
-https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsSelectedRepoFromOrgVariable.html]()
 {% endraw %}

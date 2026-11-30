@@ -261,6 +261,4 @@ Category: projects / projects
 
 - [](https://docs.github.com/rest/projects/projects?apiVersion=2026-03-10#list-projects-for-organization
 https://celerium.github.io/Celerium.GitHub/site/Projects/Get-GitHubProjectForOrgList.html)
-- [https://docs.github.com/rest/projects/projects?apiVersion=2026-03-10#list-projects-for-organization
-https://celerium.github.io/Celerium.GitHub/site/Projects/Get-GitHubProjectForOrgList.html]()
 {% endraw %}

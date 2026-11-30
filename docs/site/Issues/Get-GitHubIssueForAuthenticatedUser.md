@@ -372,6 +372,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#list-user-account-issues-assigned-to-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueForAuthenticatedUser.html)
-- [https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#list-user-account-issues-assigned-to-the-authenticated-user
-https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueForAuthenticatedUser.html]()
 {% endraw %}

@@ -133,6 +133,4 @@ Category: orgs / orgs
 
 - [](https://docs.github.com/rest/orgs/orgs?apiVersion=2026-03-10#get-immutable-releases-settings-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationImmutableReleasesSettings.html)
-- [https://docs.github.com/rest/orgs/orgs?apiVersion=2026-03-10#get-immutable-releases-settings-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationImmutableReleasesSettings.html]()
 {% endraw %}

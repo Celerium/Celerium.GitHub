@@ -136,6 +136,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/copilot/copilot-code-review?apiVersion=2026-03-10#get-the-copilot-code-review-policy-for-an-enterprise
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotEnterpriseCodeReviewPolicy.html)
-- [https://docs.github.com/rest/copilot/copilot-code-review?apiVersion=2026-03-10#get-the-copilot-code-review-policy-for-an-enterprise
-https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotEnterpriseCodeReviewPolicy.html]()
 {% endraw %}

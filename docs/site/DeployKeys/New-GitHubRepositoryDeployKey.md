@@ -314,6 +314,4 @@ Category: deploy-keys / deploy-keys
 
 - [](https://docs.github.com/rest/deploy-keys/deploy-keys?apiVersion=2026-03-10#create-a-deploy-key
 https://celerium.github.io/Celerium.GitHub/site/DeployKeys/New-GitHubRepositoryDeployKey.html)
-- [https://docs.github.com/rest/deploy-keys/deploy-keys?apiVersion=2026-03-10#create-a-deploy-key
-https://celerium.github.io/Celerium.GitHub/site/DeployKeys/New-GitHubRepositoryDeployKey.html]()
 {% endraw %}

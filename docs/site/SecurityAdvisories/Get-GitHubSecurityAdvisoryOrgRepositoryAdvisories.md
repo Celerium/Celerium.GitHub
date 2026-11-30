@@ -326,6 +326,4 @@ Category: security-advisories / repository-advisories
 
 - [](https://docs.github.com/rest/security-advisories/repository-advisories?apiVersion=2026-03-10#list-repository-security-advisories-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/SecurityAdvisories/Get-GitHubSecurityAdvisoryOrgRepositoryAdvisories.html)
-- [https://docs.github.com/rest/security-advisories/repository-advisories?apiVersion=2026-03-10#list-repository-security-advisories-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/SecurityAdvisories/Get-GitHubSecurityAdvisoryOrgRepositoryAdvisories.html]()
 {% endraw %}

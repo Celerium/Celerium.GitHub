@@ -220,6 +220,4 @@ Category: agents / variables
 
 - [](https://docs.github.com/rest/agents/variables?apiVersion=2026-03-10#list-organization-variables
 https://celerium.github.io/Celerium.GitHub/site/Agents/Get-GitHubAgentOrgVariables.html)
-- [https://docs.github.com/rest/agents/variables?apiVersion=2026-03-10#list-organization-variables
-https://celerium.github.io/Celerium.GitHub/site/Agents/Get-GitHubAgentOrgVariables.html]()
 {% endraw %}

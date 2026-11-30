@@ -311,6 +311,4 @@ Category: code-security / configurations
 
 - [](https://docs.github.com/rest/code-security/configurations?apiVersion=2026-03-10#attach-a-configuration-to-repositories
 https://celerium.github.io/Celerium.GitHub/site/CodeSecurity/New-GitHubCodeSecurityAttachConfiguration.html)
-- [https://docs.github.com/rest/code-security/configurations?apiVersion=2026-03-10#attach-a-configuration-to-repositories
-https://celerium.github.io/Celerium.GitHub/site/CodeSecurity/New-GitHubCodeSecurityAttachConfiguration.html]()
 {% endraw %}

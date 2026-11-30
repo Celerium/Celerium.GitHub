@@ -238,6 +238,4 @@ Category: deployments / deployments
 
 - [](https://docs.github.com/rest/deployments/deployments?apiVersion=2026-03-10#delete-a-deployment
 https://celerium.github.io/Celerium.GitHub/site/Deployments/Remove-GitHubRepositoryDeployment.html)
-- [https://docs.github.com/rest/deployments/deployments?apiVersion=2026-03-10#delete-a-deployment
-https://celerium.github.io/Celerium.GitHub/site/Deployments/Remove-GitHubRepositoryDeployment.html]()
 {% endraw %}

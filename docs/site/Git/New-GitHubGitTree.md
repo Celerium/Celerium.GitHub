@@ -300,6 +300,4 @@ Category: git / trees
 
 - [](https://docs.github.com/rest/git/trees?apiVersion=2026-03-10#create-a-tree
 https://celerium.github.io/Celerium.GitHub/site/Git/New-GitHubGitTree.html)
-- [https://docs.github.com/rest/git/trees?apiVersion=2026-03-10#create-a-tree
-https://celerium.github.io/Celerium.GitHub/site/Git/New-GitHubGitTree.html]()
 {% endraw %}

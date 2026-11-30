@@ -140,6 +140,4 @@ Category: orgs / organization-roles
 
 - [](https://docs.github.com/rest/orgs/organization-roles?apiVersion=2026-03-10#get-all-organization-roles-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationOrgRoles.html)
-- [https://docs.github.com/rest/orgs/organization-roles?apiVersion=2026-03-10#get-all-organization-roles-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationOrgRoles.html]()
 {% endraw %}

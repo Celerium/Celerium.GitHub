@@ -200,6 +200,4 @@ Category: billing / budgets
 
 - [](https://docs.github.com/rest/billing/budgets?apiVersion=2026-03-10#delete-a-budget-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Billing/Remove-GitHubBillingBudgetOrg.html)
-- [https://docs.github.com/rest/billing/budgets?apiVersion=2026-03-10#delete-a-budget-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Billing/Remove-GitHubBillingBudgetOrg.html]()
 {% endraw %}

@@ -186,6 +186,4 @@ Category: apps / apps
 
 - [](https://docs.github.com/rest/apps/apps?apiVersion=2026-03-10#list-installation-requests-for-the-authenticated-app
 https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppInstallationRequestsForAuthenticatedApp.html)
-- [https://docs.github.com/rest/apps/apps?apiVersion=2026-03-10#list-installation-requests-for-the-authenticated-app
-https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppInstallationRequestsForAuthenticatedApp.html]()
 {% endraw %}

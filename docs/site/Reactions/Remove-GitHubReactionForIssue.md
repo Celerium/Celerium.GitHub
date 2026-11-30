@@ -253,6 +253,4 @@ Category: reactions / reactions
 
 - [](https://docs.github.com/rest/reactions/reactions?apiVersion=2026-03-10#delete-an-issue-reaction
 https://celerium.github.io/Celerium.GitHub/site/Reactions/Remove-GitHubReactionForIssue.html)
-- [https://docs.github.com/rest/reactions/reactions?apiVersion=2026-03-10#delete-an-issue-reaction
-https://celerium.github.io/Celerium.GitHub/site/Reactions/Remove-GitHubReactionForIssue.html]()
 {% endraw %}

@@ -164,6 +164,4 @@ Category: copilot-spaces / resources
 
 - [](https://docs.github.com/rest/copilot-spaces/resources?apiVersion=2026-03-10#list-resources-for-an-organization-copilot-space
 https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Get-GitHubCopilotSpaceResourcesForOrg.html)
-- [https://docs.github.com/rest/copilot-spaces/resources?apiVersion=2026-03-10#list-resources-for-an-organization-copilot-space
-https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Get-GitHubCopilotSpaceResourcesForOrg.html]()
 {% endraw %}

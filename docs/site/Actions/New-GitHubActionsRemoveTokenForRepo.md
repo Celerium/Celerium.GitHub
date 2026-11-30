@@ -209,6 +209,4 @@ Category: actions / self-hosted-runners
 
 - [](https://docs.github.com/rest/actions/self-hosted-runners?apiVersion=2026-03-10#create-a-remove-token-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsRemoveTokenForRepo.html)
-- [https://docs.github.com/rest/actions/self-hosted-runners?apiVersion=2026-03-10#create-a-remove-token-for-a-repository
-https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsRemoveTokenForRepo.html]()
 {% endraw %}

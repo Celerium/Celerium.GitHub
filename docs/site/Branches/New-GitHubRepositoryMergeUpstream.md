@@ -266,6 +266,4 @@ Category: branches / branches
 
 - [](https://docs.github.com/rest/branches/branches?apiVersion=2026-03-10#sync-a-fork-branch-with-the-upstream-repository
 https://celerium.github.io/Celerium.GitHub/site/Branches/New-GitHubRepositoryMergeUpstream.html)
-- [https://docs.github.com/rest/branches/branches?apiVersion=2026-03-10#sync-a-fork-branch-with-the-upstream-repository
-https://celerium.github.io/Celerium.GitHub/site/Branches/New-GitHubRepositoryMergeUpstream.html]()
 {% endraw %}

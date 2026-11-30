@@ -277,6 +277,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/packages/packages?apiVersion=2026-03-10#list-packages-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Packages/Get-GitHubPackageForUserList.html)
-- [https://docs.github.com/rest/packages/packages?apiVersion=2026-03-10#list-packages-for-a-user
-https://celerium.github.io/Celerium.GitHub/site/Packages/Get-GitHubPackageForUserList.html]()
 {% endraw %}

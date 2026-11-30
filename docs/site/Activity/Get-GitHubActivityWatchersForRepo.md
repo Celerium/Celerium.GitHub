@@ -238,6 +238,4 @@ Category: activity / watching
 
 - [](https://docs.github.com/rest/activity/watching?apiVersion=2026-03-10#list-watchers
 https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityWatchersForRepo.html)
-- [https://docs.github.com/rest/activity/watching?apiVersion=2026-03-10#list-watchers
-https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityWatchersForRepo.html]()
 {% endraw %}

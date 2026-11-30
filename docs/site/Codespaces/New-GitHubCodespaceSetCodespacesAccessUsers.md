@@ -251,6 +251,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/organizations?apiVersion=2026-03-10#add-users-to-codespaces-access-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/New-GitHubCodespaceSetCodespacesAccessUsers.html)
-- [https://docs.github.com/rest/codespaces/organizations?apiVersion=2026-03-10#add-users-to-codespaces-access-for-an-organization
-https://celerium.github.io/Celerium.GitHub/site/Codespaces/New-GitHubCodespaceSetCodespacesAccessUsers.html]()
 {% endraw %}

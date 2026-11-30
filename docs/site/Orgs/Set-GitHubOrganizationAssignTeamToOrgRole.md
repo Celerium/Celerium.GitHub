@@ -231,6 +231,4 @@ Category: orgs / organization-roles
 
 - [](https://docs.github.com/rest/orgs/organization-roles?apiVersion=2026-03-10#assign-an-organization-role-to-a-team
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Set-GitHubOrganizationAssignTeamToOrgRole.html)
-- [https://docs.github.com/rest/orgs/organization-roles?apiVersion=2026-03-10#assign-an-organization-role-to-a-team
-https://celerium.github.io/Celerium.GitHub/site/Orgs/Set-GitHubOrganizationAssignTeamToOrgRole.html]()
 {% endraw %}

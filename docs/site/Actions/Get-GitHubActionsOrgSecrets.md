@@ -220,6 +220,4 @@ Category: actions / secrets
 
 - [](https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#list-organization-secrets
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsOrgSecrets.html)
-- [https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#list-organization-secrets
-https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsOrgSecrets.html]()
 {% endraw %}

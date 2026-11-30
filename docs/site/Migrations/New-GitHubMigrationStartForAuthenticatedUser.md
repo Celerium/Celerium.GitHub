@@ -404,6 +404,4 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/migrations/users?apiVersion=2026-03-10#start-a-user-migration
 https://celerium.github.io/Celerium.GitHub/site/Migrations/New-GitHubMigrationStartForAuthenticatedUser.html)
-- [https://docs.github.com/rest/migrations/users?apiVersion=2026-03-10#start-a-user-migration
-https://celerium.github.io/Celerium.GitHub/site/Migrations/New-GitHubMigrationStartForAuthenticatedUser.html]()
 {% endraw %}
