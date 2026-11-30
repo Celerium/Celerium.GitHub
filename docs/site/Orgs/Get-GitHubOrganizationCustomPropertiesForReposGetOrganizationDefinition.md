@@ -156,4 +156,6 @@ Category: orgs / custom-properties
 
 - [](https://docs.github.com/rest/orgs/custom-properties?apiVersion=2026-03-10#get-a-custom-property-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationCustomPropertiesForReposGetOrganizationDefinition.html)
+- [https://docs.github.com/rest/orgs/custom-properties?apiVersion=2026-03-10#get-a-custom-property-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationCustomPropertiesForReposGetOrganizationDefinition.html]()
 {% endraw %}

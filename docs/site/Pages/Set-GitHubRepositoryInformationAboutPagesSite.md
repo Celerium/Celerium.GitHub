@@ -333,4 +333,6 @@ Category: pages / pages
 
 - [](https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#update-information-about-a-apiname-pages-site
 https://celerium.github.io/Celerium.GitHub/site/Pages/Set-GitHubRepositoryInformationAboutPagesSite.html)
+- [https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#update-information-about-a-apiname-pages-site
+https://celerium.github.io/Celerium.GitHub/site/Pages/Set-GitHubRepositoryInformationAboutPagesSite.html]()
 {% endraw %}

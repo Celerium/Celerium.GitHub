@@ -159,4 +159,6 @@ Category: interactions / repos
 
 - [](https://docs.github.com/rest/interactions/repos?apiVersion=2026-03-10#get-pull-request-creation-cap-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Interactions/Get-GitHubInteractionPullRequestCreationCapForRepo.html)
+- [https://docs.github.com/rest/interactions/repos?apiVersion=2026-03-10#get-pull-request-creation-cap-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Interactions/Get-GitHubInteractionPullRequestCreationCapForRepo.html]()
 {% endraw %}

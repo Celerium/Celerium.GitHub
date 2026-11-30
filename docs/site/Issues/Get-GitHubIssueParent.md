@@ -195,4 +195,6 @@ Category: issues / sub-issues
 
 - [](https://docs.github.com/rest/issues/sub-issues?apiVersion=2026-03-10#get-parent-issue
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueParent.html)
+- [https://docs.github.com/rest/issues/sub-issues?apiVersion=2026-03-10#get-parent-issue
+https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueParent.html]()
 {% endraw %}

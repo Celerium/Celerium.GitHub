@@ -361,4 +361,6 @@ Category: copilot-spaces / copilot-spaces
 
 - [](https://docs.github.com/rest/copilot-spaces/copilot-spaces?apiVersion=2026-03-10#set-an-organization-copilot-space
 https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Set-GitHubCopilotSpaceForOrg.html)
+- [https://docs.github.com/rest/copilot-spaces/copilot-spaces?apiVersion=2026-03-10#set-an-organization-copilot-space
+https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Set-GitHubCopilotSpaceForOrg.html]()
 {% endraw %}

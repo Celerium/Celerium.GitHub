@@ -239,4 +239,6 @@ Category: repos / webhooks
 
 - [](https://docs.github.com/rest/repos/webhooks?apiVersion=2026-03-10#list-repository-webhooks
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryWebhooks.html)
+- [https://docs.github.com/rest/repos/webhooks?apiVersion=2026-03-10#list-repository-webhooks
+https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryWebhooks.html]()
 {% endraw %}

@@ -240,4 +240,6 @@ Category: teams / members
 
 - [](https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#list-pending-team-invitations
 https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamPendingInvitationsInOrg.html)
+- [https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#list-pending-team-invitations
+https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamPendingInvitationsInOrg.html]()
 {% endraw %}

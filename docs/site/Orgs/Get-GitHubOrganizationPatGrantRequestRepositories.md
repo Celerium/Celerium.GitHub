@@ -243,4 +243,6 @@ Category: orgs / personal-access-tokens
 
 - [](https://docs.github.com/rest/orgs/personal-access-tokens?apiVersion=2026-03-10#list-repositories-requested-to-be-accessed-by-a-fine-grained-personal-access-token
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationPatGrantRequestRepositories.html)
+- [https://docs.github.com/rest/orgs/personal-access-tokens?apiVersion=2026-03-10#list-repositories-requested-to-be-accessed-by-a-fine-grained-personal-access-token
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationPatGrantRequestRepositories.html]()
 {% endraw %}

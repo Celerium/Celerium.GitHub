@@ -185,4 +185,6 @@ Boolean endpoint: returns $true for a 204 response & $false for a 404 response
 
 - [](https://docs.github.com/rest/pulls/pulls?apiVersion=2026-03-10#check-if-a-pull-request-has-been-merged
 https://celerium.github.io/Celerium.GitHub/site/Pulls/Get-GitHubPullRequestCheckIfMerged.html)
+- [https://docs.github.com/rest/pulls/pulls?apiVersion=2026-03-10#check-if-a-pull-request-has-been-merged
+https://celerium.github.io/Celerium.GitHub/site/Pulls/Get-GitHubPullRequestCheckIfMerged.html]()
 {% endraw %}

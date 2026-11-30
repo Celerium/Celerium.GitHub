@@ -244,4 +244,6 @@ Category: copilot-spaces / copilot-spaces
 
 - [](https://docs.github.com/rest/copilot-spaces/copilot-spaces?apiVersion=2026-03-10#list-organization-copilot-spaces
 https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Get-GitHubCopilotSpaceForOrgList.html)
+- [https://docs.github.com/rest/copilot-spaces/copilot-spaces?apiVersion=2026-03-10#list-organization-copilot-spaces
+https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Get-GitHubCopilotSpaceForOrgList.html]()
 {% endraw %}

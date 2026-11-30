@@ -213,4 +213,6 @@ Category: activity / watching
 
 - [](https://docs.github.com/rest/activity/watching?apiVersion=2026-03-10#list-repositories-watched-by-a-user
 https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityReposWatchedByUser.html)
+- [https://docs.github.com/rest/activity/watching?apiVersion=2026-03-10#list-repositories-watched-by-a-user
+https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityReposWatchedByUser.html]()
 {% endraw %}

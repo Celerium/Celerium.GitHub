@@ -302,4 +302,6 @@ Category: actions / workflow-jobs
 
 - [](https://docs.github.com/rest/actions/workflow-jobs?apiVersion=2026-03-10#list-jobs-for-a-workflow-run
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsJobsForWorkflowRun.html)
+- [https://docs.github.com/rest/actions/workflow-jobs?apiVersion=2026-03-10#list-jobs-for-a-workflow-run
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsJobsForWorkflowRun.html]()
 {% endraw %}

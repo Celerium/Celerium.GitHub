@@ -189,4 +189,6 @@ Category: releases / assets
 
 - [](https://docs.github.com/rest/releases/assets?apiVersion=2026-03-10#get-a-release-asset
 https://celerium.github.io/Celerium.GitHub/site/Releases/Get-GitHubRepositoryReleaseAsset.html)
+- [https://docs.github.com/rest/releases/assets?apiVersion=2026-03-10#get-a-release-asset
+https://celerium.github.io/Celerium.GitHub/site/Releases/Get-GitHubRepositoryReleaseAsset.html]()
 {% endraw %}

@@ -141,4 +141,6 @@ Category: copilot / copilot-user-management
 
 - [](https://docs.github.com/rest/copilot/copilot-user-management?apiVersion=2026-03-10#get-copilot-seat-information-and-settings-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotOrganizationDetails.html)
+- [https://docs.github.com/rest/copilot/copilot-user-management?apiVersion=2026-03-10#get-copilot-seat-information-and-settings-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotOrganizationDetails.html]()
 {% endraw %}

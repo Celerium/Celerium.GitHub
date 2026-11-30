@@ -132,4 +132,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/activity/notifications?apiVersion=2026-03-10#get-a-thread
 https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityThread.html)
+- [https://docs.github.com/rest/activity/notifications?apiVersion=2026-03-10#get-a-thread
+https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityThread.html]()
 {% endraw %}

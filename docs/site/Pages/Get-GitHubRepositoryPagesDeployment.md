@@ -186,4 +186,6 @@ Category: pages / pages
 
 - [](https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#get-the-status-of-a-github-pages-deployment
 https://celerium.github.io/Celerium.GitHub/site/Pages/Get-GitHubRepositoryPagesDeployment.html)
+- [https://docs.github.com/rest/pages/pages?apiVersion=2026-03-10#get-the-status-of-a-github-pages-deployment
+https://celerium.github.io/Celerium.GitHub/site/Pages/Get-GitHubRepositoryPagesDeployment.html]()
 {% endraw %}

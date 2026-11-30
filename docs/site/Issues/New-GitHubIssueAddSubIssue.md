@@ -336,4 +336,6 @@ Category: issues / sub-issues
 
 - [](https://docs.github.com/rest/issues/sub-issues?apiVersion=2026-03-10#add-sub-issue
 https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueAddSubIssue.html)
+- [https://docs.github.com/rest/issues/sub-issues?apiVersion=2026-03-10#add-sub-issue
+https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueAddSubIssue.html]()
 {% endraw %}

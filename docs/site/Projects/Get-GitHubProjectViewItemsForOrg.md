@@ -316,4 +316,6 @@ Category: projects / items
 
 - [](https://docs.github.com/rest/projects/items?apiVersion=2026-03-10#list-items-for-an-organization-project-view
 https://celerium.github.io/Celerium.GitHub/site/Projects/Get-GitHubProjectViewItemsForOrg.html)
+- [https://docs.github.com/rest/projects/items?apiVersion=2026-03-10#list-items-for-an-organization-project-view
+https://celerium.github.io/Celerium.GitHub/site/Projects/Get-GitHubProjectViewItemsForOrg.html]()
 {% endraw %}

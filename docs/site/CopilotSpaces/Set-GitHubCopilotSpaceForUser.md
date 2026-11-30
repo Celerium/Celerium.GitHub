@@ -356,4 +356,6 @@ Category: copilot-spaces / copilot-spaces
 
 - [](https://docs.github.com/rest/copilot-spaces/copilot-spaces?apiVersion=2026-03-10#set-a-copilot-space-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Set-GitHubCopilotSpaceForUser.html)
+- [https://docs.github.com/rest/copilot-spaces/copilot-spaces?apiVersion=2026-03-10#set-a-copilot-space-for-a-user
+https://celerium.github.io/Celerium.GitHub/site/CopilotSpaces/Set-GitHubCopilotSpaceForUser.html]()
 {% endraw %}

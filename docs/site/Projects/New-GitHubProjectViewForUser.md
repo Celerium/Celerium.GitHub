@@ -427,4 +427,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/projects/views?apiVersion=2026-03-10#create-a-view-for-a-user-owned-project
 https://celerium.github.io/Celerium.GitHub/site/Projects/New-GitHubProjectViewForUser.html)
+- [https://docs.github.com/rest/projects/views?apiVersion=2026-03-10#create-a-view-for-a-user-owned-project
+https://celerium.github.io/Celerium.GitHub/site/Projects/New-GitHubProjectViewForUser.html]()
 {% endraw %}

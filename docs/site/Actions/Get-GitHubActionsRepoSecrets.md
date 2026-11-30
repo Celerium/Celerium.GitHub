@@ -243,4 +243,6 @@ Category: actions / secrets
 
 - [](https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#list-repository-secrets
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsRepoSecrets.html)
+- [https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#list-repository-secrets
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsRepoSecrets.html]()
 {% endraw %}

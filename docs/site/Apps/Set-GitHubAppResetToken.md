@@ -246,4 +246,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/apps/oauth-applications?apiVersion=2026-03-10#reset-a-token
 https://celerium.github.io/Celerium.GitHub/site/Apps/Set-GitHubAppResetToken.html)
+- [https://docs.github.com/rest/apps/oauth-applications?apiVersion=2026-03-10#reset-a-token
+https://celerium.github.io/Celerium.GitHub/site/Apps/Set-GitHubAppResetToken.html]()
 {% endraw %}

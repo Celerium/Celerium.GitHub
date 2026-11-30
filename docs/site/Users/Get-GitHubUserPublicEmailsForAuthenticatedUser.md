@@ -191,4 +191,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/emails?apiVersion=2026-03-10#list-public-email-addresses-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserPublicEmailsForAuthenticatedUser.html)
+- [https://docs.github.com/rest/users/emails?apiVersion=2026-03-10#list-public-email-addresses-for-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserPublicEmailsForAuthenticatedUser.html]()
 {% endraw %}

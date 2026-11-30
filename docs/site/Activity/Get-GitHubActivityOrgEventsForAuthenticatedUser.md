@@ -242,4 +242,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/activity/events?apiVersion=2026-03-10#list-organization-events-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityOrgEventsForAuthenticatedUser.html)
+- [https://docs.github.com/rest/activity/events?apiVersion=2026-03-10#list-organization-events-for-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityOrgEventsForAuthenticatedUser.html]()
 {% endraw %}

@@ -551,4 +551,6 @@ Category: orgs / artifact-metadata
 
 - [](https://docs.github.com/rest/orgs/artifact-metadata?apiVersion=2026-03-10#create-an-artifact-deployment-record
 https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationArtifactDeploymentRecord.html)
+- [https://docs.github.com/rest/orgs/artifact-metadata?apiVersion=2026-03-10#create-an-artifact-deployment-record
+https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationArtifactDeploymentRecord.html]()
 {% endraw %}

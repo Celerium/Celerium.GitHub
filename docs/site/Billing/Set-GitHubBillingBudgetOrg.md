@@ -331,4 +331,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/billing/budgets?apiVersion=2026-03-10#update-a-budget-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Billing/Set-GitHubBillingBudgetOrg.html)
+- [https://docs.github.com/rest/billing/budgets?apiVersion=2026-03-10#update-a-budget-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Billing/Set-GitHubBillingBudgetOrg.html]()
 {% endraw %}

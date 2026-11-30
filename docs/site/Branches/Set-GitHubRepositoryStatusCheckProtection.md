@@ -326,4 +326,6 @@ Category: branches / branch-protection
 
 - [](https://docs.github.com/rest/branches/branch-protection?apiVersion=2026-03-10#update-status-check-protection
 https://celerium.github.io/Celerium.GitHub/site/Branches/Set-GitHubRepositoryStatusCheckProtection.html)
+- [https://docs.github.com/rest/branches/branch-protection?apiVersion=2026-03-10#update-status-check-protection
+https://celerium.github.io/Celerium.GitHub/site/Branches/Set-GitHubRepositoryStatusCheckProtection.html]()
 {% endraw %}

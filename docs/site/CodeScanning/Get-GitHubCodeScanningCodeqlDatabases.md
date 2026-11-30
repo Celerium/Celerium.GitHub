@@ -157,4 +157,6 @@ Category: code-scanning / code-scanning
 
 - [](https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#list-codeql-databases-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/CodeScanning/Get-GitHubCodeScanningCodeqlDatabases.html)
+- [https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#list-codeql-databases-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/CodeScanning/Get-GitHubCodeScanningCodeqlDatabases.html]()
 {% endraw %}

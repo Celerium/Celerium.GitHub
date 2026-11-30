@@ -293,4 +293,6 @@ Category: projects / items
 
 - [](https://docs.github.com/rest/projects/items?apiVersion=2026-03-10#update-project-item-for-user
 https://celerium.github.io/Celerium.GitHub/site/Projects/Set-GitHubProjectItemForUser.html)
+- [https://docs.github.com/rest/projects/items?apiVersion=2026-03-10#update-project-item-for-user
+https://celerium.github.io/Celerium.GitHub/site/Projects/Set-GitHubProjectItemForUser.html]()
 {% endraw %}

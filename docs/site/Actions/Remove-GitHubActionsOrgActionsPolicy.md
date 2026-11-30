@@ -203,4 +203,6 @@ Category: actions / policies
 
 - [](https://docs.github.com/rest/actions/policies?apiVersion=2026-03-10#delete-an-organization-actions-policy
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsOrgActionsPolicy.html)
+- [https://docs.github.com/rest/actions/policies?apiVersion=2026-03-10#delete-an-organization-actions-policy
+https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsOrgActionsPolicy.html]()
 {% endraw %}

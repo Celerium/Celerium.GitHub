@@ -298,4 +298,6 @@ Category: git / refs
 
 - [](https://docs.github.com/rest/git/refs?apiVersion=2026-03-10#create-a-reference
 https://celerium.github.io/Celerium.GitHub/site/Git/New-GitHubGitRef.html)
+- [https://docs.github.com/rest/git/refs?apiVersion=2026-03-10#create-a-reference
+https://celerium.github.io/Celerium.GitHub/site/Git/New-GitHubGitRef.html]()
 {% endraw %}

@@ -201,4 +201,6 @@ Category: orgs / custom-properties
 
 - [](https://docs.github.com/rest/orgs/custom-properties?apiVersion=2026-03-10#remove-all-external-custom-property-values-for-a-property-across-all-organization-repositories
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationExternalPropertiesForReposDeleteOrganizationValues.html)
+- [https://docs.github.com/rest/orgs/custom-properties?apiVersion=2026-03-10#remove-all-external-custom-property-values-for-a-property-across-all-organization-repositories
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationExternalPropertiesForReposDeleteOrganizationValues.html]()
 {% endraw %}

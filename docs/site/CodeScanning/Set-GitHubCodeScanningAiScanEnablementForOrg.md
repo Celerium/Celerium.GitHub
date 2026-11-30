@@ -269,4 +269,6 @@ Category: code-scanning / code-scanning
 
 - [](https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#update-the-ai-scan-setting-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/CodeScanning/Set-GitHubCodeScanningAiScanEnablementForOrg.html)
+- [https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#update-the-ai-scan-setting-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/CodeScanning/Set-GitHubCodeScanningAiScanEnablementForOrg.html]()
 {% endraw %}

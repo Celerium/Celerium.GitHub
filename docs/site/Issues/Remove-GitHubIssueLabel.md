@@ -223,4 +223,6 @@ Category: issues / labels
 
 - [](https://docs.github.com/rest/issues/labels?apiVersion=2026-03-10#delete-a-label
 https://celerium.github.io/Celerium.GitHub/site/Issues/Remove-GitHubIssueLabel.html)
+- [https://docs.github.com/rest/issues/labels?apiVersion=2026-03-10#delete-a-label
+https://celerium.github.io/Celerium.GitHub/site/Issues/Remove-GitHubIssueLabel.html]()
 {% endraw %}

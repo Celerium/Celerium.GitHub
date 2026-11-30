@@ -292,4 +292,6 @@ Category: users / attestations
 
 - [](https://docs.github.com/rest/users/attestations?apiVersion=2026-03-10#list-attestations
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserAttestations.html)
+- [https://docs.github.com/rest/users/attestations?apiVersion=2026-03-10#list-attestations
+https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserAttestations.html]()
 {% endraw %}

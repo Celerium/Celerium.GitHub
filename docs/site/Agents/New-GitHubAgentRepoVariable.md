@@ -299,4 +299,6 @@ Category: agents / variables
 
 - [](https://docs.github.com/rest/agents/variables?apiVersion=2026-03-10#create-a-repository-variable
 https://celerium.github.io/Celerium.GitHub/site/Agents/New-GitHubAgentRepoVariable.html)
+- [https://docs.github.com/rest/agents/variables?apiVersion=2026-03-10#create-a-repository-variable
+https://celerium.github.io/Celerium.GitHub/site/Agents/New-GitHubAgentRepoVariable.html]()
 {% endraw %}

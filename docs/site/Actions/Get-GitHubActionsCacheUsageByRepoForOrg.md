@@ -217,4 +217,6 @@ Category: actions / cache
 
 - [](https://docs.github.com/rest/actions/cache?apiVersion=2026-03-10#list-repositories-with-github-actions-cache-usage-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsCacheUsageByRepoForOrg.html)
+- [https://docs.github.com/rest/actions/cache?apiVersion=2026-03-10#list-repositories-with-github-actions-cache-usage-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsCacheUsageByRepoForOrg.html]()
 {% endraw %}

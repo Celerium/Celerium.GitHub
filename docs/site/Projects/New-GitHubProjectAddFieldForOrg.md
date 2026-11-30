@@ -375,4 +375,6 @@ Category: projects / fields
 
 - [](https://docs.github.com/rest/projects/fields?apiVersion=2026-03-10#add-a-field-to-an-organization-owned-project
 https://celerium.github.io/Celerium.GitHub/site/Projects/New-GitHubProjectAddFieldForOrg.html)
+- [https://docs.github.com/rest/projects/fields?apiVersion=2026-03-10#add-a-field-to-an-organization-owned-project
+https://celerium.github.io/Celerium.GitHub/site/Projects/New-GitHubProjectAddFieldForOrg.html]()
 {% endraw %}

@@ -215,4 +215,6 @@ Category: activity / events
 
 - [](https://docs.github.com/rest/activity/events?apiVersion=2026-03-10#list-public-events-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityPublicEventsForUser.html)
+- [https://docs.github.com/rest/activity/events?apiVersion=2026-03-10#list-public-events-for-a-user
+https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityPublicEventsForUser.html]()
 {% endraw %}

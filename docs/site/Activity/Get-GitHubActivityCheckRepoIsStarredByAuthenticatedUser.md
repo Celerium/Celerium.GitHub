@@ -158,4 +158,6 @@ Boolean endpoint: returns $true for a 204 response & $false for a 404 response
 
 - [](https://docs.github.com/rest/activity/starring?apiVersion=2026-03-10#check-if-a-repository-is-starred-by-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityCheckRepoIsStarredByAuthenticatedUser.html)
+- [https://docs.github.com/rest/activity/starring?apiVersion=2026-03-10#check-if-a-repository-is-starred-by-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityCheckRepoIsStarredByAuthenticatedUser.html]()
 {% endraw %}

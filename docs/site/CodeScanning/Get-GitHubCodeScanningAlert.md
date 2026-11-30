@@ -186,4 +186,6 @@ Category: code-scanning / code-scanning
 
 - [](https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#get-a-code-scanning-alert
 https://celerium.github.io/Celerium.GitHub/site/CodeScanning/Get-GitHubCodeScanningAlert.html)
+- [https://docs.github.com/rest/code-scanning/code-scanning?apiVersion=2026-03-10#get-a-code-scanning-alert
+https://celerium.github.io/Celerium.GitHub/site/CodeScanning/Get-GitHubCodeScanningAlert.html]()
 {% endraw %}

@@ -352,4 +352,6 @@ Category: secret-scanning / custom-patterns
 
 - [](https://docs.github.com/rest/secret-scanning/custom-patterns?apiVersion=2026-03-10#list-repository-custom-patterns
 https://celerium.github.io/Celerium.GitHub/site/SecretScanning/Get-GitHubSecretScanningRepoCustomPatterns.html)
+- [https://docs.github.com/rest/secret-scanning/custom-patterns?apiVersion=2026-03-10#list-repository-custom-patterns
+https://celerium.github.io/Celerium.GitHub/site/SecretScanning/Get-GitHubSecretScanningRepoCustomPatterns.html]()
 {% endraw %}

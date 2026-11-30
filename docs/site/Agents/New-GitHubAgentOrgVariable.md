@@ -333,4 +333,6 @@ Category: agents / variables
 
 - [](https://docs.github.com/rest/agents/variables?apiVersion=2026-03-10#create-an-organization-variable
 https://celerium.github.io/Celerium.GitHub/site/Agents/New-GitHubAgentOrgVariable.html)
+- [https://docs.github.com/rest/agents/variables?apiVersion=2026-03-10#create-an-organization-variable
+https://celerium.github.io/Celerium.GitHub/site/Agents/New-GitHubAgentOrgVariable.html]()
 {% endraw %}

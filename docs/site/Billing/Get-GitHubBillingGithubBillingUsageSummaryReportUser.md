@@ -284,4 +284,6 @@ Category: billing / usage
 
 - [](https://docs.github.com/rest/billing/usage?apiVersion=2026-03-10#get-billing-usage-summary-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Billing/Get-GitHubBillingGithubBillingUsageSummaryReportUser.html)
+- [https://docs.github.com/rest/billing/usage?apiVersion=2026-03-10#get-billing-usage-summary-for-a-user
+https://celerium.github.io/Celerium.GitHub/site/Billing/Get-GitHubBillingGithubBillingUsageSummaryReportUser.html]()
 {% endraw %}

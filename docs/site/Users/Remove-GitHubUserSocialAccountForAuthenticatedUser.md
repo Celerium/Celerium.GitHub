@@ -218,4 +218,6 @@ Category: users / social-accounts
 
 - [](https://docs.github.com/rest/users/social-accounts?apiVersion=2026-03-10#delete-social-accounts-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Remove-GitHubUserSocialAccountForAuthenticatedUser.html)
+- [https://docs.github.com/rest/users/social-accounts?apiVersion=2026-03-10#delete-social-accounts-for-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Users/Remove-GitHubUserSocialAccountForAuthenticatedUser.html]()
 {% endraw %}

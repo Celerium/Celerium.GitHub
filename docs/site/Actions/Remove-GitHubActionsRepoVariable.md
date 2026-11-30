@@ -227,4 +227,6 @@ Category: actions / variables
 
 - [](https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#delete-a-repository-variable
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsRepoVariable.html)
+- [https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#delete-a-repository-variable
+https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsRepoVariable.html]()
 {% endraw %}

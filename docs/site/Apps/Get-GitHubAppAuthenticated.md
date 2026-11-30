@@ -107,4 +107,6 @@ Category: apps / apps
 
 - [](https://docs.github.com/rest/apps/apps?apiVersion=2026-03-10#get-the-authenticated-app
 https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppAuthenticated.html)
+- [https://docs.github.com/rest/apps/apps?apiVersion=2026-03-10#get-the-authenticated-app
+https://celerium.github.io/Celerium.GitHub/site/Apps/Get-GitHubAppAuthenticated.html]()
 {% endraw %}

@@ -184,4 +184,6 @@ Category: actions / hosted-runners
 
 - [](https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#get-an-image-version-of-a-custom-image-for-github-actions-hosted-runners
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsCustomImageVersionForOrg.html)
+- [https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#get-an-image-version-of-a-custom-image-for-github-actions-hosted-runners
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsCustomImageVersionForOrg.html]()
 {% endraw %}

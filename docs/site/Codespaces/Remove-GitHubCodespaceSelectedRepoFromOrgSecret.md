@@ -232,4 +232,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/organization-secrets?apiVersion=2026-03-10#remove-selected-repository-from-an-organization-secret
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Remove-GitHubCodespaceSelectedRepoFromOrgSecret.html)
+- [https://docs.github.com/rest/codespaces/organization-secrets?apiVersion=2026-03-10#remove-selected-repository-from-an-organization-secret
+https://celerium.github.io/Celerium.GitHub/site/Codespaces/Remove-GitHubCodespaceSelectedRepoFromOrgSecret.html]()
 {% endraw %}

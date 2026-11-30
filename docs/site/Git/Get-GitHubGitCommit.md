@@ -230,4 +230,6 @@ Category: git / commits
 
 - [](https://docs.github.com/rest/git/commits?apiVersion=2026-03-10#get-a-commit-object
 https://celerium.github.io/Celerium.GitHub/site/Git/Get-GitHubGitCommit.html)
+- [https://docs.github.com/rest/git/commits?apiVersion=2026-03-10#get-a-commit-object
+https://celerium.github.io/Celerium.GitHub/site/Git/Get-GitHubGitCommit.html]()
 {% endraw %}

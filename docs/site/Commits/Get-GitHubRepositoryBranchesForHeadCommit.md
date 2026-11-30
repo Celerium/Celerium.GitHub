@@ -182,4 +182,6 @@ Category: commits / commits
 
 - [](https://docs.github.com/rest/commits/commits?apiVersion=2026-03-10#list-branches-for-head-commit
 https://celerium.github.io/Celerium.GitHub/site/Commits/Get-GitHubRepositoryBranchesForHeadCommit.html)
+- [https://docs.github.com/rest/commits/commits?apiVersion=2026-03-10#list-branches-for-head-commit
+https://celerium.github.io/Celerium.GitHub/site/Commits/Get-GitHubRepositoryBranchesForHeadCommit.html]()
 {% endraw %}

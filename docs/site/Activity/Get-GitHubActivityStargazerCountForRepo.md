@@ -156,4 +156,6 @@ Category: activity / starring
 
 - [](https://docs.github.com/rest/activity/starring?apiVersion=2026-03-10#get-stargazer-count
 https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityStargazerCountForRepo.html)
+- [https://docs.github.com/rest/activity/starring?apiVersion=2026-03-10#get-stargazer-count
+https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityStargazerCountForRepo.html]()
 {% endraw %}

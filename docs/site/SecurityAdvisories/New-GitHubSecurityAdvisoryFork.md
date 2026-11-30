@@ -229,4 +229,6 @@ Category: security-advisories / repository-advisories
 
 - [](https://docs.github.com/rest/security-advisories/repository-advisories?apiVersion=2026-03-10#create-a-temporary-private-fork
 https://celerium.github.io/Celerium.GitHub/site/SecurityAdvisories/New-GitHubSecurityAdvisoryFork.html)
+- [https://docs.github.com/rest/security-advisories/repository-advisories?apiVersion=2026-03-10#create-a-temporary-private-fork
+https://celerium.github.io/Celerium.GitHub/site/SecurityAdvisories/New-GitHubSecurityAdvisoryFork.html]()
 {% endraw %}

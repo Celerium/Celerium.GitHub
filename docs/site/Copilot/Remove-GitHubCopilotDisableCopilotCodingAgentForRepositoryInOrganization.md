@@ -211,4 +211,6 @@ Category: copilot / copilot-coding-agent-management
 
 - [](https://docs.github.com/rest/copilot/copilot-coding-agent-management?apiVersion=2026-03-10#disable-a-repository-for-copilot-cloud-agent-in-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Remove-GitHubCopilotDisableCopilotCodingAgentForRepositoryInOrganization.html)
+- [https://docs.github.com/rest/copilot/copilot-coding-agent-management?apiVersion=2026-03-10#disable-a-repository-for-copilot-cloud-agent-in-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Copilot/Remove-GitHubCopilotDisableCopilotCodingAgentForRepositoryInOrganization.html]()
 {% endraw %}

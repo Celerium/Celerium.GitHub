@@ -277,4 +277,6 @@ Category: branches / branch-protection
 
 - [](https://docs.github.com/rest/branches/branch-protection?apiVersion=2026-03-10#set-status-check-contexts
 https://celerium.github.io/Celerium.GitHub/site/Branches/Set-GitHubRepositoryStatusCheckContexts.html)
+- [https://docs.github.com/rest/branches/branch-protection?apiVersion=2026-03-10#set-status-check-contexts
+https://celerium.github.io/Celerium.GitHub/site/Branches/Set-GitHubRepositoryStatusCheckContexts.html]()
 {% endraw %}

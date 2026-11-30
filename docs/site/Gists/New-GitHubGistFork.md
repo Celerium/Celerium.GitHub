@@ -173,4 +173,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/gists/gists?apiVersion=2026-03-10#fork-a-gist
 https://celerium.github.io/Celerium.GitHub/site/Gists/New-GitHubGistFork.html)
+- [https://docs.github.com/rest/gists/gists?apiVersion=2026-03-10#fork-a-gist
+https://celerium.github.io/Celerium.GitHub/site/Gists/New-GitHubGistFork.html]()
 {% endraw %}

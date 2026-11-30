@@ -202,4 +202,6 @@ Category: teams / teams
 
 - [](https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#delete-a-team
 https://celerium.github.io/Celerium.GitHub/site/Teams/Remove-GitHubTeamInOrg.html)
+- [https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#delete-a-team
+https://celerium.github.io/Celerium.GitHub/site/Teams/Remove-GitHubTeamInOrg.html]()
 {% endraw %}

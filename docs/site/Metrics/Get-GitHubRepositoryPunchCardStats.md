@@ -162,4 +162,6 @@ Category: metrics / statistics
 
 - [](https://docs.github.com/rest/metrics/statistics?apiVersion=2026-03-10#get-the-hourly-commit-count-for-each-day
 https://celerium.github.io/Celerium.GitHub/site/Metrics/Get-GitHubRepositoryPunchCardStats.html)
+- [https://docs.github.com/rest/metrics/statistics?apiVersion=2026-03-10#get-the-hourly-commit-count-for-each-day
+https://celerium.github.io/Celerium.GitHub/site/Metrics/Get-GitHubRepositoryPunchCardStats.html]()
 {% endraw %}

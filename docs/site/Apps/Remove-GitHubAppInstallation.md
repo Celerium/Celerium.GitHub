@@ -178,4 +178,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/apps/apps?apiVersion=2026-03-10#delete-an-installation-for-the-authenticated-app
 https://celerium.github.io/Celerium.GitHub/site/Apps/Remove-GitHubAppInstallation.html)
+- [https://docs.github.com/rest/apps/apps?apiVersion=2026-03-10#delete-an-installation-for-the-authenticated-app
+https://celerium.github.io/Celerium.GitHub/site/Apps/Remove-GitHubAppInstallation.html]()
 {% endraw %}

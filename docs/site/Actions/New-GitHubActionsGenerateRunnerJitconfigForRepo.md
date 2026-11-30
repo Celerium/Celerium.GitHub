@@ -359,4 +359,6 @@ Category: actions / self-hosted-runners
 
 - [](https://docs.github.com/rest/actions/self-hosted-runners?apiVersion=2026-03-10#create-configuration-for-a-just-in-time-runner-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsGenerateRunnerJitconfigForRepo.html)
+- [https://docs.github.com/rest/actions/self-hosted-runners?apiVersion=2026-03-10#create-configuration-for-a-just-in-time-runner-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsGenerateRunnerJitconfigForRepo.html]()
 {% endraw %}

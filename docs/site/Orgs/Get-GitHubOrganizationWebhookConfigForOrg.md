@@ -166,4 +166,6 @@ Category: orgs / webhooks
 
 - [](https://docs.github.com/rest/orgs/webhooks?apiVersion=2026-03-10#get-a-webhook-configuration-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationWebhookConfigForOrg.html)
+- [https://docs.github.com/rest/orgs/webhooks?apiVersion=2026-03-10#get-a-webhook-configuration-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationWebhookConfigForOrg.html]()
 {% endraw %}

@@ -187,4 +187,6 @@ Category: actions / secrets
 
 - [](https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#get-an-environment-public-key
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsEnvironmentPublicKey.html)
+- [https://docs.github.com/rest/actions/secrets?apiVersion=2026-03-10#get-an-environment-public-key
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsEnvironmentPublicKey.html]()
 {% endraw %}

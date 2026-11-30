@@ -256,4 +256,6 @@ Category: deployments / protection-rules
 
 - [](https://docs.github.com/rest/deployments/protection-rules?apiVersion=2026-03-10#disable-a-custom-protection-rule-for-an-environment
 https://celerium.github.io/Celerium.GitHub/site/Deployments/Remove-GitHubRepositoryDisableDeploymentProtectionRule.html)
+- [https://docs.github.com/rest/deployments/protection-rules?apiVersion=2026-03-10#disable-a-custom-protection-rule-for-an-environment
+https://celerium.github.io/Celerium.GitHub/site/Deployments/Remove-GitHubRepositoryDisableDeploymentProtectionRule.html]()
 {% endraw %}

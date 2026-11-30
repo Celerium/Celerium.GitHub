@@ -211,4 +211,6 @@ Category: orgs / webhooks
 
 - [](https://docs.github.com/rest/orgs/webhooks?apiVersion=2026-03-10#ping-an-organization-webhook
 https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationPingWebhook.html)
+- [https://docs.github.com/rest/orgs/webhooks?apiVersion=2026-03-10#ping-an-organization-webhook
+https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationPingWebhook.html]()
 {% endraw %}

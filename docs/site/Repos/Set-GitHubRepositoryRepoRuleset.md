@@ -395,4 +395,6 @@ Category: repos / rules
 
 - [](https://docs.github.com/rest/repos/rules?apiVersion=2026-03-10#update-a-repository-ruleset
 https://celerium.github.io/Celerium.GitHub/site/Repos/Set-GitHubRepositoryRepoRuleset.html)
+- [https://docs.github.com/rest/repos/rules?apiVersion=2026-03-10#update-a-repository-ruleset
+https://celerium.github.io/Celerium.GitHub/site/Repos/Set-GitHubRepositoryRepoRuleset.html]()
 {% endraw %}

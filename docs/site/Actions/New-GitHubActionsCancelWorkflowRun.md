@@ -229,4 +229,6 @@ Category: actions / workflow-runs
 
 - [](https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#cancel-a-workflow-run
 https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsCancelWorkflowRun.html)
+- [https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#cancel-a-workflow-run
+https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsCancelWorkflowRun.html]()
 {% endraw %}

@@ -297,4 +297,6 @@ Category: issues / issue-field-values
 
 - [](https://docs.github.com/rest/issues/issue-field-values?apiVersion=2026-03-10#add-issue-field-values-to-an-issue
 https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueAddIssueFieldValues.html)
+- [https://docs.github.com/rest/issues/issue-field-values?apiVersion=2026-03-10#add-issue-field-values-to-an-issue
+https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueAddIssueFieldValues.html]()
 {% endraw %}

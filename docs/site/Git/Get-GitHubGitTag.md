@@ -226,4 +226,6 @@ Category: git / tags
 
 - [](https://docs.github.com/rest/git/tags?apiVersion=2026-03-10#get-a-tag
 https://celerium.github.io/Celerium.GitHub/site/Git/Get-GitHubGitTag.html)
+- [https://docs.github.com/rest/git/tags?apiVersion=2026-03-10#get-a-tag
+https://celerium.github.io/Celerium.GitHub/site/Git/Get-GitHubGitTag.html]()
 {% endraw %}

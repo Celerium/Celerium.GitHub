@@ -349,4 +349,6 @@ Category: actions / workflow-runs
 
 - [](https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#review-custom-deployment-protection-rules-for-a-workflow-run
 https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsReviewCustomGatesForRun.html)
+- [https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#review-custom-deployment-protection-rules-for-a-workflow-run
+https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsReviewCustomGatesForRun.html]()
 {% endraw %}

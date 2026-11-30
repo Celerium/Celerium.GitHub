@@ -212,4 +212,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#list-codespaces-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceForAuthenticatedUserList.html)
+- [https://docs.github.com/rest/codespaces/codespaces?apiVersion=2026-03-10#list-codespaces-for-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceForAuthenticatedUserList.html]()
 {% endraw %}

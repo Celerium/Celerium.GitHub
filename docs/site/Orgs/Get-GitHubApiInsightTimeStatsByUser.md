@@ -230,4 +230,6 @@ Category: orgs / api-insights
 
 - [](https://docs.github.com/rest/orgs/api-insights?apiVersion=2026-03-10#get-time-stats-by-user
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubApiInsightTimeStatsByUser.html)
+- [https://docs.github.com/rest/orgs/api-insights?apiVersion=2026-03-10#get-time-stats-by-user
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubApiInsightTimeStatsByUser.html]()
 {% endraw %}

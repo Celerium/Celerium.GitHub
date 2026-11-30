@@ -267,4 +267,6 @@ Category: repos / repos
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#replace-all-repository-topics
 https://celerium.github.io/Celerium.GitHub/site/Repos/Set-GitHubRepositoryReplaceAllTopics.html)
+- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#replace-all-repository-topics
+https://celerium.github.io/Celerium.GitHub/site/Repos/Set-GitHubRepositoryReplaceAllTopics.html]()
 {% endraw %}

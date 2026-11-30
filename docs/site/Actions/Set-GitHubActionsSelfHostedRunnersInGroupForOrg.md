@@ -271,4 +271,6 @@ Category: actions / self-hosted-runner-groups
 
 - [](https://docs.github.com/rest/actions/self-hosted-runner-groups?apiVersion=2026-03-10#set-self-hosted-runners-in-a-group-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsSelfHostedRunnersInGroupForOrg.html)
+- [https://docs.github.com/rest/actions/self-hosted-runner-groups?apiVersion=2026-03-10#set-self-hosted-runners-in-a-group-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsSelfHostedRunnersInGroupForOrg.html]()
 {% endraw %}

@@ -224,4 +224,6 @@ Category: copilot / copilot-user-management
 
 - [](https://docs.github.com/rest/copilot/copilot-user-management?apiVersion=2026-03-10#list-all-copilot-seat-assignments-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotSeats.html)
+- [https://docs.github.com/rest/copilot/copilot-user-management?apiVersion=2026-03-10#list-all-copilot-seat-assignments-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotSeats.html]()
 {% endraw %}

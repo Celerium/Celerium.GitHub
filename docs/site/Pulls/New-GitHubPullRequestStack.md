@@ -272,4 +272,6 @@ Category: pulls / stacks
 
 - [](https://docs.github.com/rest/pulls/stacks?apiVersion=2026-03-10#create-a-pull-request-stack
 https://celerium.github.io/Celerium.GitHub/site/Pulls/New-GitHubPullRequestStack.html)
+- [https://docs.github.com/rest/pulls/stacks?apiVersion=2026-03-10#create-a-pull-request-stack
+https://celerium.github.io/Celerium.GitHub/site/Pulls/New-GitHubPullRequestStack.html]()
 {% endraw %}

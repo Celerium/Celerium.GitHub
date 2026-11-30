@@ -218,4 +218,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/emails?apiVersion=2026-03-10#set-primary-email-visibility-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Set-GitHubUserPrimaryEmailVisibilityForAuthenticatedUser.html)
+- [https://docs.github.com/rest/users/emails?apiVersion=2026-03-10#set-primary-email-visibility-for-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Users/Set-GitHubUserPrimaryEmailVisibilityForAuthenticatedUser.html]()
 {% endraw %}

@@ -219,4 +219,6 @@ Category: actions / variables
 
 - [](https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#list-organization-variables
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsOrgVariables.html)
+- [https://docs.github.com/rest/actions/variables?apiVersion=2026-03-10#list-organization-variables
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsOrgVariables.html]()
 {% endraw %}

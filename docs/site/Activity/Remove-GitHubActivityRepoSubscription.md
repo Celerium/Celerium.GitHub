@@ -202,4 +202,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/activity/watching?apiVersion=2026-03-10#delete-a-repository-subscription
 https://celerium.github.io/Celerium.GitHub/site/Activity/Remove-GitHubActivityRepoSubscription.html)
+- [https://docs.github.com/rest/activity/watching?apiVersion=2026-03-10#delete-a-repository-subscription
+https://celerium.github.io/Celerium.GitHub/site/Activity/Remove-GitHubActivityRepoSubscription.html]()
 {% endraw %}

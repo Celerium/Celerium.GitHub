@@ -220,4 +220,6 @@ Category: actions / workflow-runs
 
 - [](https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#download-workflow-run-logs
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsDownloadWorkflowRunLogs.html)
+- [https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#download-workflow-run-logs
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsDownloadWorkflowRunLogs.html]()
 {% endraw %}

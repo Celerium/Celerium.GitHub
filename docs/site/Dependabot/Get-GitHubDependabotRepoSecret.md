@@ -181,4 +181,6 @@ Category: dependabot / secrets
 
 - [](https://docs.github.com/rest/dependabot/secrets?apiVersion=2026-03-10#get-a-repository-secret
 https://celerium.github.io/Celerium.GitHub/site/Dependabot/Get-GitHubDependabotRepoSecret.html)
+- [https://docs.github.com/rest/dependabot/secrets?apiVersion=2026-03-10#get-a-repository-secret
+https://celerium.github.io/Celerium.GitHub/site/Dependabot/Get-GitHubDependabotRepoSecret.html]()
 {% endraw %}

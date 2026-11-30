@@ -130,4 +130,6 @@ Category: codes-of-conduct / codes-of-conduct
 
 - [](https://docs.github.com/rest/codes-of-conduct/codes-of-conduct?apiVersion=2026-03-10#get-a-code-of-conduct
 https://celerium.github.io/Celerium.GitHub/site/CodesOfConduct/Get-GitHubCodeOfConductConductCode.html)
+- [https://docs.github.com/rest/codes-of-conduct/codes-of-conduct?apiVersion=2026-03-10#get-a-code-of-conduct
+https://celerium.github.io/Celerium.GitHub/site/CodesOfConduct/Get-GitHubCodeOfConductConductCode.html]()
 {% endraw %}

@@ -219,4 +219,6 @@ Category: activity / events
 
 - [](https://docs.github.com/rest/activity/events?apiVersion=2026-03-10#list-events-received-by-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityReceivedEventsForUser.html)
+- [https://docs.github.com/rest/activity/events?apiVersion=2026-03-10#list-events-received-by-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Activity/Get-GitHubActivityReceivedEventsForUser.html]()
 {% endraw %}

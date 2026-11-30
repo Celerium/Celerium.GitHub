@@ -300,4 +300,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/secrets?apiVersion=2026-03-10#create-or-update-a-secret-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Set-GitHubCodespaceSecretForAuthenticatedUser.html)
+- [https://docs.github.com/rest/codespaces/secrets?apiVersion=2026-03-10#create-or-update-a-secret-for-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Codespaces/Set-GitHubCodespaceSecretForAuthenticatedUser.html]()
 {% endraw %}

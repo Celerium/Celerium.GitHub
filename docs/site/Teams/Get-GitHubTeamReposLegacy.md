@@ -216,4 +216,6 @@ Deprecated: this endpoint is deprecated by GitHub
 
 - [](https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#list-team-repositories-legacy
 https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamReposLegacy.html)
+- [https://docs.github.com/rest/teams/teams?apiVersion=2026-03-10#list-team-repositories-legacy
+https://celerium.github.io/Celerium.GitHub/site/Teams/Get-GitHubTeamReposLegacy.html]()
 {% endraw %}

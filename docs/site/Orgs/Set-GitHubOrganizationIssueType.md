@@ -352,4 +352,6 @@ Category: orgs / issue-types
 
 - [](https://docs.github.com/rest/orgs/issue-types?apiVersion=2026-03-10#update-issue-type-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Set-GitHubOrganizationIssueType.html)
+- [https://docs.github.com/rest/orgs/issue-types?apiVersion=2026-03-10#update-issue-type-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Set-GitHubOrganizationIssueType.html]()
 {% endraw %}

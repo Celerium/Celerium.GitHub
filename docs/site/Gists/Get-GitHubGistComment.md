@@ -164,4 +164,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/gists/comments?apiVersion=2026-03-10#get-a-gist-comment
 https://celerium.github.io/Celerium.GitHub/site/Gists/Get-GitHubGistComment.html)
+- [https://docs.github.com/rest/gists/comments?apiVersion=2026-03-10#get-a-gist-comment
+https://celerium.github.io/Celerium.GitHub/site/Gists/Get-GitHubGistComment.html]()
 {% endraw %}

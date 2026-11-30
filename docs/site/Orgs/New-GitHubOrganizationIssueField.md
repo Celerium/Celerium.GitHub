@@ -359,4 +359,6 @@ Category: orgs / issue-fields
 
 - [](https://docs.github.com/rest/orgs/issue-fields?apiVersion=2026-03-10#create-issue-field-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationIssueField.html)
+- [https://docs.github.com/rest/orgs/issue-fields?apiVersion=2026-03-10#create-issue-field-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Orgs/New-GitHubOrganizationIssueField.html]()
 {% endraw %}

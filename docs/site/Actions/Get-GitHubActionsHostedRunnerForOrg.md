@@ -160,4 +160,6 @@ Category: actions / hosted-runners
 
 - [](https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#get-a-github-hosted-runner-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsHostedRunnerForOrg.html)
+- [https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#get-a-github-hosted-runner-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsHostedRunnerForOrg.html]()
 {% endraw %}

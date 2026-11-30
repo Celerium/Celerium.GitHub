@@ -253,4 +253,6 @@ Category: reactions / reactions
 
 - [](https://docs.github.com/rest/reactions/reactions?apiVersion=2026-03-10#delete-a-commit-comment-reaction
 https://celerium.github.io/Celerium.GitHub/site/Reactions/Remove-GitHubReactionForCommitComment.html)
+- [https://docs.github.com/rest/reactions/reactions?apiVersion=2026-03-10#delete-a-commit-comment-reaction
+https://celerium.github.io/Celerium.GitHub/site/Reactions/Remove-GitHubReactionForCommitComment.html]()
 {% endraw %}

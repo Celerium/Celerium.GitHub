@@ -216,4 +216,6 @@ Category: repos / contents
 
 - [](https://docs.github.com/rest/repos/contents?apiVersion=2026-03-10#download-a-repository-archive-zip
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryDownloadZipballArchive.html)
+- [https://docs.github.com/rest/repos/contents?apiVersion=2026-03-10#download-a-repository-archive-zip
+https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryDownloadZipballArchive.html]()
 {% endraw %}

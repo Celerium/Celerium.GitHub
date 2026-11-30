@@ -184,4 +184,6 @@ Boolean endpoint: returns $true for a 204 response & $false for a 404 response
 
 - [](https://docs.github.com/rest/issues/assignees?apiVersion=2026-03-10#check-if-a-user-can-be-assigned
 https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueCheckUserCanBeAssigned.html)
+- [https://docs.github.com/rest/issues/assignees?apiVersion=2026-03-10#check-if-a-user-can-be-assigned
+https://celerium.github.io/Celerium.GitHub/site/Issues/Get-GitHubIssueCheckUserCanBeAssigned.html]()
 {% endraw %}

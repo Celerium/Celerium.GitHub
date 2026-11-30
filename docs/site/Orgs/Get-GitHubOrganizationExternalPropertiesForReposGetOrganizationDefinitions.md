@@ -134,4 +134,6 @@ Category: orgs / custom-properties
 
 - [](https://docs.github.com/rest/orgs/custom-properties?apiVersion=2026-03-10#get-all-external-custom-properties-for-a-github-app-installation-in-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationExternalPropertiesForReposGetOrganizationDefinitions.html)
+- [https://docs.github.com/rest/orgs/custom-properties?apiVersion=2026-03-10#get-all-external-custom-properties-for-a-github-app-installation-in-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationExternalPropertiesForReposGetOrganizationDefinitions.html]()
 {% endraw %}

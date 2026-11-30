@@ -234,4 +234,6 @@ Category: agents / secrets
 
 - [](https://docs.github.com/rest/agents/secrets?apiVersion=2026-03-10#add-selected-repository-to-an-organization-secret
 https://celerium.github.io/Celerium.GitHub/site/Agents/Set-GitHubAgentAddSelectedRepoToOrgSecret.html)
+- [https://docs.github.com/rest/agents/secrets?apiVersion=2026-03-10#add-selected-repository-to-an-organization-secret
+https://celerium.github.io/Celerium.GitHub/site/Agents/Set-GitHubAgentAddSelectedRepoToOrgSecret.html]()
 {% endraw %}

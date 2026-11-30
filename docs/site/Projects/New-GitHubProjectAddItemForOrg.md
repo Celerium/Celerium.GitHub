@@ -345,4 +345,6 @@ Category: projects / items
 
 - [](https://docs.github.com/rest/projects/items?apiVersion=2026-03-10#add-item-to-organization-owned-project
 https://celerium.github.io/Celerium.GitHub/site/Projects/New-GitHubProjectAddItemForOrg.html)
+- [https://docs.github.com/rest/projects/items?apiVersion=2026-03-10#add-item-to-organization-owned-project
+https://celerium.github.io/Celerium.GitHub/site/Projects/New-GitHubProjectAddItemForOrg.html]()
 {% endraw %}

@@ -181,4 +181,6 @@ Category: codespaces / repository-secrets
 
 - [](https://docs.github.com/rest/codespaces/repository-secrets?apiVersion=2026-03-10#get-a-repository-secret
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceRepoSecret.html)
+- [https://docs.github.com/rest/codespaces/repository-secrets?apiVersion=2026-03-10#get-a-repository-secret
+https://celerium.github.io/Celerium.GitHub/site/Codespaces/Get-GitHubCodespaceRepoSecret.html]()
 {% endraw %}

@@ -309,4 +309,6 @@ Category: issues / comments
 
 - [](https://docs.github.com/rest/issues/comments?apiVersion=2026-03-10#update-an-issue-comment
 https://celerium.github.io/Celerium.GitHub/site/Issues/Set-GitHubIssueComment.html)
+- [https://docs.github.com/rest/issues/comments?apiVersion=2026-03-10#update-an-issue-comment
+https://celerium.github.io/Celerium.GitHub/site/Issues/Set-GitHubIssueComment.html]()
 {% endraw %}

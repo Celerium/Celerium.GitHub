@@ -273,4 +273,6 @@ Category: actions / self-hosted-runner-groups
 
 - [](https://docs.github.com/rest/actions/self-hosted-runner-groups?apiVersion=2026-03-10#set-repository-access-for-a-self-hosted-runner-group-in-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsRepoAccessToSelfHostedRunnerGroupInOrg.html)
+- [https://docs.github.com/rest/actions/self-hosted-runner-groups?apiVersion=2026-03-10#set-repository-access-for-a-self-hosted-runner-group-in-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Actions/Set-GitHubActionsRepoAccessToSelfHostedRunnerGroupInOrg.html]()
 {% endraw %}

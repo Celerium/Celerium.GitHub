@@ -157,4 +157,6 @@ Category: repos / custom-properties
 
 - [](https://docs.github.com/rest/repos/custom-properties?apiVersion=2026-03-10#get-all-custom-property-values-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryCustomPropertiesForReposGetRepositoryValues.html)
+- [https://docs.github.com/rest/repos/custom-properties?apiVersion=2026-03-10#get-all-custom-property-values-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Repos/Get-GitHubRepositoryCustomPropertiesForReposGetRepositoryValues.html]()
 {% endraw %}

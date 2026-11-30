@@ -187,4 +187,6 @@ Category: licenses / licenses
 
 - [](https://docs.github.com/rest/licenses/licenses?apiVersion=2026-03-10#get-the-license-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Licenses/Get-GitHubLicenseForRepo.html)
+- [https://docs.github.com/rest/licenses/licenses?apiVersion=2026-03-10#get-the-license-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Licenses/Get-GitHubLicenseForRepo.html]()
 {% endraw %}

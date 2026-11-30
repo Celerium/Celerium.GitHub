@@ -202,4 +202,6 @@ Category: apps / installations
 
 - [](https://docs.github.com/rest/apps/installations?apiVersion=2026-03-10#remove-a-repository-from-an-app-installation
 https://celerium.github.io/Celerium.GitHub/site/Apps/Remove-GitHubAppRepoFromInstallationForAuthenticatedUser.html)
+- [https://docs.github.com/rest/apps/installations?apiVersion=2026-03-10#remove-a-repository-from-an-app-installation
+https://celerium.github.io/Celerium.GitHub/site/Apps/Remove-GitHubAppRepoFromInstallationForAuthenticatedUser.html]()
 {% endraw %}

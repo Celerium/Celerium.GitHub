@@ -214,4 +214,6 @@ Category: orgs / members
 
 - [](https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#list-failed-organization-invitations
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationFailedInvitations.html)
+- [https://docs.github.com/rest/orgs/members?apiVersion=2026-03-10#list-failed-organization-invitations
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Get-GitHubOrganizationFailedInvitations.html]()
 {% endraw %}

@@ -228,4 +228,6 @@ Category: actions / hosted-runners
 
 - [](https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#delete-an-image-version-of-custom-image-from-the-organization
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsCustomImageVersionFromOrg.html)
+- [https://docs.github.com/rest/actions/hosted-runners?apiVersion=2026-03-10#delete-an-image-version-of-custom-image-from-the-organization
+https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsCustomImageVersionFromOrg.html]()
 {% endraw %}

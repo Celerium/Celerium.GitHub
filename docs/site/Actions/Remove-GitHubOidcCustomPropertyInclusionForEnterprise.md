@@ -201,4 +201,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/actions/oidc?apiVersion=2026-03-10#delete-an-oidc-custom-property-inclusion-for-an-enterprise
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubOidcCustomPropertyInclusionForEnterprise.html)
+- [https://docs.github.com/rest/actions/oidc?apiVersion=2026-03-10#delete-an-oidc-custom-property-inclusion-for-an-enterprise
+https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubOidcCustomPropertyInclusionForEnterprise.html]()
 {% endraw %}

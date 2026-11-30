@@ -225,4 +225,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/codespaces/organizations?apiVersion=2026-03-10#stop-a-codespace-for-an-organization-user
 https://celerium.github.io/Celerium.GitHub/site/Codespaces/New-GitHubCodespaceStopInOrganization.html)
+- [https://docs.github.com/rest/codespaces/organizations?apiVersion=2026-03-10#stop-a-codespace-for-an-organization-user
+https://celerium.github.io/Celerium.GitHub/site/Codespaces/New-GitHubCodespaceStopInOrganization.html]()
 {% endraw %}

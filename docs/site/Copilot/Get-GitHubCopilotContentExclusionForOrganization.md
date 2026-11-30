@@ -146,4 +146,6 @@ Category: copilot / copilot-content-exclusion-management
 
 - [](https://docs.github.com/rest/copilot/copilot-content-exclusion-management?apiVersion=2026-03-10#get-copilot-content-exclusion-rules-for-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotContentExclusionForOrganization.html)
+- [https://docs.github.com/rest/copilot/copilot-content-exclusion-management?apiVersion=2026-03-10#get-copilot-content-exclusion-rules-for-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Copilot/Get-GitHubCopilotContentExclusionForOrganization.html]()
 {% endraw %}

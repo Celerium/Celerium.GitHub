@@ -243,4 +243,6 @@ Category: actions / workflow-runs
 
 - [](https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#download-workflow-run-attempt-logs
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsDownloadWorkflowRunAttemptLogs.html)
+- [https://docs.github.com/rest/actions/workflow-runs?apiVersion=2026-03-10#download-workflow-run-attempt-logs
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsDownloadWorkflowRunAttemptLogs.html]()
 {% endraw %}

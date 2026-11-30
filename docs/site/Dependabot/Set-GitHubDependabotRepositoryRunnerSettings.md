@@ -341,4 +341,6 @@ Category: dependabot / runner-settings
 
 - [](https://docs.github.com/rest/dependabot/runner-settings?apiVersion=2026-03-10#set-repository-dependabot-runner-settings
 https://celerium.github.io/Celerium.GitHub/site/Dependabot/Set-GitHubDependabotRepositoryRunnerSettings.html)
+- [https://docs.github.com/rest/dependabot/runner-settings?apiVersion=2026-03-10#set-repository-dependabot-runner-settings
+https://celerium.github.io/Celerium.GitHub/site/Dependabot/Set-GitHubDependabotRepositoryRunnerSettings.html]()
 {% endraw %}

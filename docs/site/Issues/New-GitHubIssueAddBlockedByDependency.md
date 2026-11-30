@@ -312,4 +312,6 @@ Category: issues / issue-dependencies
 
 - [](https://docs.github.com/rest/issues/issue-dependencies?apiVersion=2026-03-10#add-a-dependency-an-issue-is-blocked-by
 https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueAddBlockedByDependency.html)
+- [https://docs.github.com/rest/issues/issue-dependencies?apiVersion=2026-03-10#add-a-dependency-an-issue-is-blocked-by
+https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueAddBlockedByDependency.html]()
 {% endraw %}

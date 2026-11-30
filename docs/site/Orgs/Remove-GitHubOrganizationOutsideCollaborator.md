@@ -199,4 +199,6 @@ Category: orgs / outside-collaborators
 
 - [](https://docs.github.com/rest/orgs/outside-collaborators?apiVersion=2026-03-10#remove-outside-collaborator-from-an-organization
 https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationOutsideCollaborator.html)
+- [https://docs.github.com/rest/orgs/outside-collaborators?apiVersion=2026-03-10#remove-outside-collaborator-from-an-organization
+https://celerium.github.io/Celerium.GitHub/site/Orgs/Remove-GitHubOrganizationOutsideCollaborator.html]()
 {% endraw %}

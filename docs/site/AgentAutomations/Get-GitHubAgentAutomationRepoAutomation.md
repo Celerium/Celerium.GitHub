@@ -208,4 +208,6 @@ Category: agent-automations / agent-automations
 
 - [](https://docs.github.com/rest/agent-automations/agent-automations?apiVersion=2026-03-10#get-an-automation
 https://celerium.github.io/Celerium.GitHub/site/AgentAutomations/Get-GitHubAgentAutomationRepoAutomation.html)
+- [https://docs.github.com/rest/agent-automations/agent-automations?apiVersion=2026-03-10#get-an-automation
+https://celerium.github.io/Celerium.GitHub/site/AgentAutomations/Get-GitHubAgentAutomationRepoAutomation.html]()
 {% endraw %}

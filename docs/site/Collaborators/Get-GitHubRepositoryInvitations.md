@@ -238,4 +238,6 @@ Category: collaborators / invitations
 
 - [](https://docs.github.com/rest/collaborators/invitations?apiVersion=2026-03-10#list-repository-invitations
 https://celerium.github.io/Celerium.GitHub/site/Collaborators/Get-GitHubRepositoryInvitations.html)
+- [https://docs.github.com/rest/collaborators/invitations?apiVersion=2026-03-10#list-repository-invitations
+https://celerium.github.io/Celerium.GitHub/site/Collaborators/Get-GitHubRepositoryInvitations.html]()
 {% endraw %}

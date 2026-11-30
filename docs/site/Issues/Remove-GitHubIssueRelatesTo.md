@@ -267,4 +267,6 @@ Category: issues / issues
 
 - [](https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#remove-a-related-issue
 https://celerium.github.io/Celerium.GitHub/site/Issues/Remove-GitHubIssueRelatesTo.html)
+- [https://docs.github.com/rest/issues/issues?apiVersion=2026-03-10#remove-a-related-issue
+https://celerium.github.io/Celerium.GitHub/site/Issues/Remove-GitHubIssueRelatesTo.html]()
 {% endraw %}

@@ -202,4 +202,6 @@ Category: repos / repos
 
 - [](https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#disable-dependabot-security-updates
 https://celerium.github.io/Celerium.GitHub/site/Repos/Remove-GitHubRepositoryDisableAutomatedSecurityFixes.html)
+- [https://docs.github.com/rest/repos/repos?apiVersion=2026-03-10#disable-dependabot-security-updates
+https://celerium.github.io/Celerium.GitHub/site/Repos/Remove-GitHubRepositoryDisableAutomatedSecurityFixes.html]()
 {% endraw %}

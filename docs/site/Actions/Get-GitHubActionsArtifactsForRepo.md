@@ -266,4 +266,6 @@ Category: actions / artifacts
 
 - [](https://docs.github.com/rest/actions/artifacts?apiVersion=2026-03-10#list-artifacts-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsArtifactsForRepo.html)
+- [https://docs.github.com/rest/actions/artifacts?apiVersion=2026-03-10#list-artifacts-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsArtifactsForRepo.html]()
 {% endraw %}

@@ -290,4 +290,6 @@ Category: apps / apps
 
 - [](https://docs.github.com/rest/apps/apps?apiVersion=2026-03-10#create-an-installation-access-token-for-an-app
 https://celerium.github.io/Celerium.GitHub/site/Apps/New-GitHubAppInstallationAccessToken.html)
+- [https://docs.github.com/rest/apps/apps?apiVersion=2026-03-10#create-an-installation-access-token-for-an-app
+https://celerium.github.io/Celerium.GitHub/site/Apps/New-GitHubAppInstallationAccessToken.html]()
 {% endraw %}

@@ -259,4 +259,6 @@ Category: actions / self-hosted-runners
 
 - [](https://docs.github.com/rest/actions/self-hosted-runners?apiVersion=2026-03-10#remove-a-custom-label-from-a-self-hosted-runner-for-a-repository
 https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsCustomLabelFromSelfHostedRunnerForRepo.html)
+- [https://docs.github.com/rest/actions/self-hosted-runners?apiVersion=2026-03-10#remove-a-custom-label-from-a-self-hosted-runner-for-a-repository
+https://celerium.github.io/Celerium.GitHub/site/Actions/Remove-GitHubActionsCustomLabelFromSelfHostedRunnerForRepo.html]()
 {% endraw %}

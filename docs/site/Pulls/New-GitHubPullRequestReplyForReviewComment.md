@@ -340,4 +340,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/pulls/comments?apiVersion=2026-03-10#create-a-reply-for-a-review-comment
 https://celerium.github.io/Celerium.GitHub/site/Pulls/New-GitHubPullRequestReplyForReviewComment.html)
+- [https://docs.github.com/rest/pulls/comments?apiVersion=2026-03-10#create-a-reply-for-a-review-comment
+https://celerium.github.io/Celerium.GitHub/site/Pulls/New-GitHubPullRequestReplyForReviewComment.html]()
 {% endraw %}

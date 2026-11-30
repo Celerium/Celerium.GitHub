@@ -477,4 +477,6 @@ Category: releases / releases
 
 - [](https://docs.github.com/rest/releases/releases?apiVersion=2026-03-10#create-a-release
 https://celerium.github.io/Celerium.GitHub/site/Releases/New-GitHubRepositoryRelease.html)
+- [https://docs.github.com/rest/releases/releases?apiVersion=2026-03-10#create-a-release
+https://celerium.github.io/Celerium.GitHub/site/Releases/New-GitHubRepositoryRelease.html]()
 {% endraw %}

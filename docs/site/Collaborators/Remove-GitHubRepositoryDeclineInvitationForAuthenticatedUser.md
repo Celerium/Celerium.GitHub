@@ -174,4 +174,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/collaborators/invitations?apiVersion=2026-03-10#decline-a-repository-invitation
 https://celerium.github.io/Celerium.GitHub/site/Collaborators/Remove-GitHubRepositoryDeclineInvitationForAuthenticatedUser.html)
+- [https://docs.github.com/rest/collaborators/invitations?apiVersion=2026-03-10#decline-a-repository-invitation
+https://celerium.github.io/Celerium.GitHub/site/Collaborators/Remove-GitHubRepositoryDeclineInvitationForAuthenticatedUser.html]()
 {% endraw %}

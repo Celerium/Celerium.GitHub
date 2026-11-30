@@ -338,4 +338,6 @@ Category: issues / milestones
 
 - [](https://docs.github.com/rest/issues/milestones?apiVersion=2026-03-10#create-a-milestone
 https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueMilestone.html)
+- [https://docs.github.com/rest/issues/milestones?apiVersion=2026-03-10#create-a-milestone
+https://celerium.github.io/Celerium.GitHub/site/Issues/New-GitHubIssueMilestone.html]()
 {% endraw %}

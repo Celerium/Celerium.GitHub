@@ -257,4 +257,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/copilot/copilot-coding-agent-management?apiVersion=2026-03-10#set-the-coding-agent-policy-for-an-enterprise
 https://celerium.github.io/Celerium.GitHub/site/Copilot/Set-GitHubCopilotEnterpriseCodingAgentPolicy.html)
+- [https://docs.github.com/rest/copilot/copilot-coding-agent-management?apiVersion=2026-03-10#set-the-coding-agent-policy-for-an-enterprise
+https://celerium.github.io/Celerium.GitHub/site/Copilot/Set-GitHubCopilotEnterpriseCodingAgentPolicy.html]()
 {% endraw %}

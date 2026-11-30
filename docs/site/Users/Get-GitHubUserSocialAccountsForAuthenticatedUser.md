@@ -187,4 +187,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/users/social-accounts?apiVersion=2026-03-10#list-social-accounts-for-the-authenticated-user
 https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserSocialAccountsForAuthenticatedUser.html)
+- [https://docs.github.com/rest/users/social-accounts?apiVersion=2026-03-10#list-social-accounts-for-the-authenticated-user
+https://celerium.github.io/Celerium.GitHub/site/Users/Get-GitHubUserSocialAccountsForAuthenticatedUser.html]()
 {% endraw %}

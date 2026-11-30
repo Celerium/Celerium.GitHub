@@ -297,4 +297,6 @@ Category: reactions / reactions
 
 - [](https://docs.github.com/rest/reactions/reactions?apiVersion=2026-03-10#create-reaction-for-a-pull-request-review-comment
 https://celerium.github.io/Celerium.GitHub/site/Reactions/New-GitHubReactionForPullRequestReviewComment.html)
+- [https://docs.github.com/rest/reactions/reactions?apiVersion=2026-03-10#create-reaction-for-a-pull-request-review-comment
+https://celerium.github.io/Celerium.GitHub/site/Reactions/New-GitHubReactionForPullRequestReviewComment.html]()
 {% endraw %}

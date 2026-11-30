@@ -323,4 +323,6 @@ Category: actions / policies
 
 - [](https://docs.github.com/rest/actions/policies?apiVersion=2026-03-10#create-an-organization-actions-policy
 https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsOrgActionsPolicy.html)
+- [https://docs.github.com/rest/actions/policies?apiVersion=2026-03-10#create-an-organization-actions-policy
+https://celerium.github.io/Celerium.GitHub/site/Actions/New-GitHubActionsOrgActionsPolicy.html]()
 {% endraw %}

@@ -293,4 +293,6 @@ Category: interactions / orgs
 
 - [](https://docs.github.com/rest/interactions/orgs?apiVersion=2026-03-10#update-pull-request-creation-cap-for-an-org
 https://celerium.github.io/Celerium.GitHub/site/Interactions/Set-GitHubInteractionPullRequestCreationCapForOrg.html)
+- [https://docs.github.com/rest/interactions/orgs?apiVersion=2026-03-10#update-pull-request-creation-cap-for-an-org
+https://celerium.github.io/Celerium.GitHub/site/Interactions/Set-GitHubInteractionPullRequestCreationCapForOrg.html]()
 {% endraw %}

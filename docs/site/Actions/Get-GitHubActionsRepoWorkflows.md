@@ -242,4 +242,6 @@ Category: actions / workflows
 
 - [](https://docs.github.com/rest/actions/workflows?apiVersion=2026-03-10#list-repository-workflows
 https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsRepoWorkflows.html)
+- [https://docs.github.com/rest/actions/workflows?apiVersion=2026-03-10#list-repository-workflows
+https://celerium.github.io/Celerium.GitHub/site/Actions/Get-GitHubActionsRepoWorkflows.html]()
 {% endraw %}

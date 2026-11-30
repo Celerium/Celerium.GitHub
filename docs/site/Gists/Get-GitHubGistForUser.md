@@ -238,4 +238,6 @@ Not enabled for GitHub Apps
 
 - [](https://docs.github.com/rest/gists/gists?apiVersion=2026-03-10#list-gists-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Gists/Get-GitHubGistForUser.html)
+- [https://docs.github.com/rest/gists/gists?apiVersion=2026-03-10#list-gists-for-a-user
+https://celerium.github.io/Celerium.GitHub/site/Gists/Get-GitHubGistForUser.html]()
 {% endraw %}

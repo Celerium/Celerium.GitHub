@@ -243,4 +243,6 @@ Category: collaborators / collaborators
 
 - [](https://docs.github.com/rest/collaborators/collaborators?apiVersion=2026-03-10#remove-a-repository-collaborator
 https://celerium.github.io/Celerium.GitHub/site/Collaborators/Remove-GitHubRepositoryCollaborator.html)
+- [https://docs.github.com/rest/collaborators/collaborators?apiVersion=2026-03-10#remove-a-repository-collaborator
+https://celerium.github.io/Celerium.GitHub/site/Collaborators/Remove-GitHubRepositoryCollaborator.html]()
 {% endraw %}

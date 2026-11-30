@@ -295,4 +295,6 @@ Category: teams / members
 
 - [](https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#add-or-update-team-membership-for-a-user
 https://celerium.github.io/Celerium.GitHub/site/Teams/Set-GitHubTeamAddOrUpdateMembershipForUserInOrg.html)
+- [https://docs.github.com/rest/teams/members?apiVersion=2026-03-10#add-or-update-team-membership-for-a-user
+https://celerium.github.io/Celerium.GitHub/site/Teams/Set-GitHubTeamAddOrUpdateMembershipForUserInOrg.html]()
 {% endraw %}
